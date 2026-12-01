@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#jwt-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리와 외부 API 관리를 우클릭으로 오간다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-392" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1626,6 +1637,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#jwt-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리와 외부 API 관리를 우클릭으로 오간다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-392" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1714,6 +1736,12 @@
 </ul>
 </li>
 <li>시험: <code>CmsJwtMgt/__tests__/topButtons.spec.ts</code> 5건. 저장 정상 경로를 뺀 4건은 수정 전 코드에서 실패한다.</li>
+</ul>
+<h2 id="jwt-api">JWT 토큰 관리와 외부 API 관리를 우클릭으로 오간다 (핫픽스)<a class="headerlink" href="#jwt-api" title="Permanent link">&para;</a></h2>
+<ul>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>) 목록에서 토큰 행을 우클릭하면 맨 위에 External API Management 가 나온다. 외부 API 관리 화면을 열어 전체를 조회하고 그 토큰의 API 행을 고른다. 그리드 기본 메뉴(복사, 내보내기 등)는 그 아래에 그대로 둔다.</li>
+<li>외부 API 관리(<code>CmsApiMgt</code>) 목록에서 API 행을 우클릭하면 맨 위에 JWT Token Management 가 나온다. JWT 토큰 관리 화면을 열어 그 API 로 발급된 토큰을 조회한다. 탭에 남아 있던 다른 조건(이메일 등)은 기본값으로 되돌린다. API_ID 를 아직 넣지 않은 새 행이면 막는다.</li>
+<li>이동은 기존 화면 간 인자 전달(<code>sendPageArgs</code>, <code>onReceiveArgs</code>)을 쓴다. 이동 키 <code>CmsApiMgt</code>, <code>CmsJwtMgt</code> 는 메뉴 약어(<code>MENU_ABBR</code>)와 대소문자까지 같아야 한다. 다르면 우클릭해도 아무 일이 일어나지 않는다.</li>
 </ul>
 <h2 id="pr-392">공통 메일 팝업: 받는 사람을 모두 나누고, 이메일이 아니면 보내지 않는다 (PR #392)<a class="headerlink" href="#pr-392" title="Permanent link">&para;</a></h2>
 <ul>
