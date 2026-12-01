@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-394" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        오류 창을 닫은 뒤 스피너가 남아 화면이 막히던 것 (PR #394)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-393" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1626,6 +1637,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-394" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        오류 창을 닫은 뒤 스피너가 남아 화면이 막히던 것 (PR #394)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-393" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1724,6 +1746,24 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="pr-394">오류 창을 닫은 뒤 스피너가 남아 화면이 막히던 것 (PR #394)<a class="headerlink" href="#pr-394" title="Permanent link">&para;</a></h2>
+<ul>
+<li>EIR 발급 중 SIPG 토큰 요청이 504(<code>upstream request timeout</code>)로 끝나면, 백엔드가 502 + <code>MSG000430</code> 으로 응답한다(운영 로그에 2026-11-27 1건). 안내 창은 뜨지만, 창을 닫아도 로딩 스피너가 계속 돌아 새로고침해야 했다(코드로 확인).</li>
+<li>원인: 여러 요청을 한 번에 감싸는 화면은 스피너를 직접 켜고(<code>$loadingBar.start()</code>) 끝에서 끈다. 그런데 공통 HTTP 처리가 안내 창을 띄운 뒤 끝나지 않는 Promise 를 돌려주는 경로(서버 unknown 오류, 공통 프로시저 날짜 차단, 계정 불일치 409, IP 차단 429)에서는 화면 코드가 거기서 멈춰 끄는 줄에 닿지 못했다.</li>
+<li>변경: 화면이 직접 켠 몫을 <code>screenCount</code> 로 따로 세고, 위 네 경로에서 멈출 때 그 몫만 내린다(진행 바도 지운다).<ul>
+<li>돌고 있는 다른 요청의 몫은 건드리지 않아, 그 요청이 끝날 때 원래대로 꺼진다.</li>
+<li>화면이 나중에 끄려 해도 이미 내린 몫은 다시 빼지 않는다.</li>
+</ul>
+</li>
+<li>해당 화면: EIR 수출, 수입 발급(발급, 취소), CRS 파일 업로드 팝업, 공통 첨부 그리드(<code>EAttachFileGrid</code>) 업로드, CRS 엑셀 견적 업로드(분할 저장, 직접 켜던 것을 화면 몫으로 바꿨다).</li>
+<li>그대로인 것<ul>
+<li>멈춘 화면의 나머지 처리는 종전처럼 돌지 않는다. EIR 은 발급 뒤 목록 다시 조회가 돌지 않아, 최신 상태는 다시 조회해서 본다.</li>
+<li>CRS 파일 업로드 팝업은 한 장이 이 경로로 멈추면 나머지 장은 계속 올라가지만, 실패 목록 안내, 탭 닫기 경고 해제, 그 견적의 포털 반영이 돌지 않는다(종전과 같다. 종전엔 화면이 막혀 새로고침해야 했다).</li>
+<li>끝나지 않는 Promise 가 아니라 reject 로 끝나는 오류를 화면이 받지 않으면 스피너가 남는 경우는 이번 범위 밖이다.</li>
+</ul>
+</li>
+<li>시험: <code>util/http/__tests__/screenLoading.spec.ts</code> 8건. 내리는 처리를 빼면 6건이 실패한다.</li>
+</ul>
 <h2 id="pr-393">토큰 관리 화면: 목록을 왼쪽으로, 신규, 발급, 저장, 폐기를 상단 버튼으로 (PR #393)<a class="headerlink" href="#pr-393" title="Permanent link">&para;</a></h2>
 <ul>
 <li>토큰 관리 화면(<code>CmsJwtMgt</code>)에서 JWT LIST 를 왼쪽, JWT EDIT(ISSUE) 폼을 오른쪽으로 바꿨다(사용자 요청). 목록에서 고르면 오른쪽 폼에 뜬다.</li>
@@ -1739,8 +1779,9 @@
 </ul>
 <h2 id="jwt-api">JWT 토큰 관리와 외부 API 관리를 우클릭으로 오간다 (핫픽스)<a class="headerlink" href="#jwt-api" title="Permanent link">&para;</a></h2>
 <ul>
-<li>JWT 토큰 관리(<code>CmsJwtMgt</code>) 목록에서 토큰 행을 우클릭하면 맨 위에 External API Management 가 나온다. 외부 API 관리 화면을 열어 전체를 조회하고 그 토큰의 API 행을 고른다. 그리드 기본 메뉴(복사, 내보내기 등)는 그 아래에 그대로 둔다.</li>
-<li>외부 API 관리(<code>CmsApiMgt</code>) 목록에서 API 행을 우클릭하면 맨 위에 JWT Token Management 가 나온다. JWT 토큰 관리 화면을 열어 그 API 로 발급된 토큰을 조회한다. 탭에 남아 있던 다른 조건(이메일 등)은 기본값으로 되돌린다. API_ID 를 아직 넣지 않은 새 행이면 막는다.</li>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>) 목록을 우클릭하면 맨 위에 External API Management 가 나온다. 외부 API 관리 화면을 열어 전체를 조회하고, 토큰 행에서 눌렀으면 그 토큰의 API 행을 고른다. 그리드 기본 메뉴(복사, 내보내기 등)는 그 아래에 그대로 둔다.</li>
+<li>외부 API 관리(<code>CmsApiMgt</code>) 목록을 우클릭하면 맨 위에 JWT Token Management 가 나온다. JWT 토큰 관리 화면을 열어 조회한다. API 행에서 눌렀으면 그 API 로 발급된 토큰만, 빈 곳이나 API_ID 를 아직 넣지 않은 새 행이면 사용 중인 토큰 전체다. 탭에 남아 있던 다른 조건(이메일 등)은 기본값으로 되돌린다.</li>
+<li>이동 메뉴는 어디서 우클릭해도 누를 수 있다(처음 올린 판은 행이 없으면 막아서, 조회 전 빈 목록에서는 이동할 수 없었다). 받는 화면은 늘 조회까지 한다.</li>
 <li>이동은 기존 화면 간 인자 전달(<code>sendPageArgs</code>, <code>onReceiveArgs</code>)을 쓴다. 이동 키 <code>CmsApiMgt</code>, <code>CmsJwtMgt</code> 는 메뉴 약어(<code>MENU_ABBR</code>)와 대소문자까지 같아야 한다. 다르면 우클릭해도 아무 일이 일어나지 않는다.</li>
 </ul>
 <h2 id="pr-392">공통 메일 팝업: 받는 사람을 모두 나누고, 이메일이 아니면 보내지 않는다 (PR #392)<a class="headerlink" href="#pr-392" title="Permanent link">&para;</a></h2>
