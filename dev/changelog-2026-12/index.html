@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-393" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        토큰 관리 화면: 목록을 왼쪽으로, 신규, 발급, 저장, 폐기를 상단 버튼으로 (PR #393)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-392" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1604,6 +1615,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-393" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        토큰 관리 화면: 목록을 왼쪽으로, 신규, 발급, 저장, 폐기를 상단 버튼으로 (PR #393)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-392" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1680,6 +1702,19 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="pr-393">토큰 관리 화면: 목록을 왼쪽으로, 신규, 발급, 저장, 폐기를 상단 버튼으로 (PR #393)<a class="headerlink" href="#pr-393" title="Permanent link">&para;</a></h2>
+<ul>
+<li>토큰 관리 화면(<code>CmsJwtMgt</code>)에서 JWT LIST 를 왼쪽, JWT EDIT(ISSUE) 폼을 오른쪽으로 바꿨다(사용자 요청). 목록에서 고르면 오른쪽 폼에 뜬다.</li>
+<li>카드 안에 있던 신규, ISSUE, 저장(폼 카드), REVOKE(목록 카드)를 상단 버튼(<code>btn-new</code>, <code>btn-issue</code>, <code>btn-save</code>, <code>btn-revoke</code>)으로 옮겼다. 버튼은 메뉴 버튼 등록(<code>TB_CMS_ROLE_BUTTON</code>)에서 나오므로 운영에 행을 넣어야 보인다.</li>
+<li>상단 버튼은 폼 상태와 상관없이 늘 보여 처리마다 상태를 먼저 본다.<ul>
+<li><strong>ISSUE</strong>: 목록에서 토큰을 고른 상태면 <code>MSG000463</code>(새로 발급하려면 신규를 먼저 누르세요)을 띄우고 발급하지 않는다. 그대로 두면 읽기 전용 칸의 값으로 같은 토큰이 하나 더 발급된다.</li>
+<li><strong>저장</strong>: 고른 토큰이 없으면 <code>MSG000009</code>(선택된 행이 없습니다). <code>btn-save</code> 를 받게 되면서 Alt+Q 단축키도 여기로 온다.</li>
+<li><strong>REVOKE</strong>: 목록의 선택 표시가 아니라 <strong>폼에 띄운 토큰</strong>을 폐기한다. 저장과 같은 대상을 보게 해 폼에 보이는 토큰과 폐기 대상이 어긋나지 않게 했다. 고른 토큰이 없으면 <code>MSG000009</code>, 이미 폐기된 토큰이면 <code>MSG000451</code>. 폐기하면 폼을 비운다.</li>
+<li><strong>신규</strong>: 폼을 비우고 목록 선택 표시를 내린다. <code>btn-new</code> 를 받게 되면서 Alt+W 단축키도 같은 동작을 한다(쓰던 발급 폼도 비워진다).</li>
+</ul>
+</li>
+<li>시험: <code>CmsJwtMgt/__tests__/topButtons.spec.ts</code> 5건. 저장 정상 경로를 뺀 4건은 수정 전 코드에서 실패한다.</li>
+</ul>
 <h2 id="pr-392">공통 메일 팝업: 받는 사람을 모두 나누고, 이메일이 아니면 보내지 않는다 (PR #392)<a class="headerlink" href="#pr-392" title="Permanent link">&para;</a></h2>
 <ul>
 <li>2026-11-27 FdsOrdMgt 에서 받는 사람(To)에 메일 본문 표 글자(<code>TP/SZ Count 22GP 50</code>)가 붙여 넣어진 채 발송돼, Microsoft Graph 가 메일 전체를 거절했다(<code>Recipient … is not resolved</code>). 함께 적힌 정상 주소에도 가지 않았다. FDS 주문 메일 양식은 To 를 비워 두고 사용자가 직접 넣는다.</li>
