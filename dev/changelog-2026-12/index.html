@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-393" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1648,6 +1659,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-393" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1763,6 +1785,12 @@
 </ul>
 </li>
 <li>시험: <code>util/http/__tests__/screenLoading.spec.ts</code> 8건. 내리는 처리를 빼면 6건이 실패한다.</li>
+</ul>
+<h2 id="_1">새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul>
+<li>증상: 우클릭 등으로 다른 화면을 열 때(<code>sendPageArgs</code>), 새로고침 직후 첫 이동에서만 받는 화면이 넘겨받은 조건으로 조회하지 않았다. 두 번째 이동부터는 정상이었다. JWT 토큰 관리와 외부 API 관리 사이 이동에서 발견했고, 오더 관리와 운임 관리 사이 등 다른 화면 간 이동도 같다.</li>
+<li>원인: 화면 간 이동은 홈을 거쳐 간다. 새로고침 뒤에는 홈 대시보드가 이때 처음 만들어지는데, 대시보드에 든 공지 화면(<code>MdmNotice</code>)이 받는 화면과 같은 순간에 만들어지며 받는 화면의 메뉴를 자기 메뉴로 잡는다. 그 화면이 받는 화면 앞으로 온 인자를 먼저 꺼내 버려서, 받는 화면의 <code>onReceiveArgs</code> 가 불리지 않았다.</li>
+<li>수정: <code>mixins/page</code> 의 <code>deliverPageArgs</code> 가 받는 함수(<code>onReceiveArgs</code>)가 있는 화면에서만 인자를 꺼낸다. 시험 <code>deliverPageArgs.spec.ts</code> 를 더했다(수정 전 코드에서 실패하는 것을 확인했다).</li>
 </ul>
 <h2 id="pr-393">토큰 관리 화면: 목록을 왼쪽으로, 신규, 발급, 저장, 폐기를 상단 버튼으로 (PR #393)<a class="headerlink" href="#pr-393" title="Permanent link">&para;</a></h2>
 <ul>
