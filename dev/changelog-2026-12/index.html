@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#azure-pr-398" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Azure 로그의 조회 버튼을 메뉴 버튼 하나로 맞춘다 (PR #398)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-pr-396" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1692,6 +1703,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#azure-pr-398" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Azure 로그의 조회 버튼을 메뉴 버튼 하나로 맞춘다 (PR #398)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-pr-396" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1849,6 +1871,17 @@
 </li>
 <li>배포 순서: 백엔드 PR #347 의 배포가 성공한 뒤 머지한다. 먼저 나가면 옛 백엔드가 API 목록을 못 읽어 API 없는 토큰이 발급된다.</li>
 <li>시험: 칸 합치기(<code>rowSpan.spec</code>), 발급 본문과 API 없음, 폐기 문구(<code>topButtons.spec</code>), 호출 칸(<code>callColumn.spec</code>).</li>
+</ul>
+<h2 id="azure-pr-398">Azure 로그의 조회 버튼을 메뉴 버튼 하나로 맞춘다 (PR #398)<a class="headerlink" href="#azure-pr-398" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Azure 로그(<code>CmsAzureLog</code>)는 메뉴 DB 버튼이 없어 화면이 SEARCH 버튼을 직접 넣고 있었다. 운영에 메뉴 조회 버튼(<code>btn-search</code>)을 등록하자 SEARCH 가 두 개 보여, 화면이 넣던 버튼을 뺐다.</li>
+<li>통합 로그 조회(<code>CmsLogInquiry</code>)의 Azure 탭은 메뉴 버튼(초기화, 조회)을 숨기고 화면의 아이콘 없는 SEARCH 만 보였다. 이제 메뉴 버튼 중 조회만 보인다. Azure 로그에는 초기화 동작이 없어 초기화는 숨긴다.<ul>
+<li>레이아웃 탭 옵션 <code>hideMainButtons</code>(전부 숨김)를 <code>mainButtonIds</code>(이 <code>BTN_ID</code> 만 보임)로 바꿨다. 쓰던 곳은 이 탭 하나였다.</li>
+</ul>
+</li>
+<li>조회 버튼은 이제 역할마다 등록한 행으로만 보인다(종전 SEARCH 는 권한과 무관하게 보였다). 이 메뉴 권한이 있는 역할에는 <code>btn-search</code> 행이 있어야 한다. 운영과 .100 모두 등록했다.</li>
+<li>에러율 카드 설명을 "시스템 실패(4xx, 5xx 응답)"로 고쳤다. 200 인데 처리 중 예외가 기록된 요청은 실패로 세지 않는다(백엔드 PR #348).</li>
+<li>시험: <code>tabOptions.spec</code>(고른 버튼만 보인다).</li>
 </ul>
 <h2 id="jwt-api-pr-396">JWT 토큰 관리를 공통 프로시저로 부르고, 외부 API 관리에 사용 현황과 저장 확인창을 더한다 (PR #396)<a class="headerlink" href="#jwt-api-pr-396" title="Permanent link">&para;</a></h2>
 <ul>
