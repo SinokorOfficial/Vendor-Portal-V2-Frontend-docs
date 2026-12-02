@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-396" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리를 공통 프로시저로 부르고, 외부 API 관리에 사용 현황과 저장 확인창을 더한다 (PR #396)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-394" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1659,6 +1670,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-396" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리를 공통 프로시저로 부르고, 외부 API 관리에 사용 현황과 저장 확인창을 더한다 (PR #396)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-394" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1790,6 +1812,22 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="jwt-api-pr-396">JWT 토큰 관리를 공통 프로시저로 부르고, 외부 API 관리에 사용 현황과 저장 확인창을 더한다 (PR #396)<a class="headerlink" href="#jwt-api-pr-396" title="Permanent link">&para;</a></h2>
+<ul>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>)의 목록, 발급목적과 비고 수정, 폐기, 발급 대상 API 목록을 공통 프로시저 관문으로 부른다(<code>dataset.js</code> 의 <code>PKG_API.SP_GET_JWT_LIST</code>, <code>SP_SET_JWT_MEMO</code>, <code>SP_SET_JWT_REVOKE</code>, <code>SP_GET_API_LIST</code>). 발급과 발급 메일은 종전 엔드포인트 그대로다.<ul>
+<li>선사 조건 칸의 키는 <code>LINER</code> 다. 관문이 <code>COMP_CD</code> 를 화면 위쪽에서 고른 선사로 덮어써서 같은 이름으로는 다른 선사를 고를 수 없다.</li>
+<li>백엔드 PR #344 가 먼저 나가야 한다(새 프로시저를 관리자 전용 목록에 넣는다). 이 PR 배포 뒤 패키지 관리 화면에서 [허용 목록 갱신]을 누른다. 누르지 않으면 다음 03:00 까지 조회, 수정, 폐기가 막힌다.</li>
+</ul>
+</li>
+<li>외부 API 관리(<code>CmsApiMgt</code>):<ul>
+<li>읽기 전용 컬럼 셋을 더했다. 사용 중 토큰 수, 최근 30일 호출 수, 그중 토큰으로 온 수다. 토큰 요구를 켜기 전에 호출자가 토큰으로 옮겨 갔는지 본다.</li>
+<li>행 삭제 버튼과 우클릭의 행 삭제를 뺐다. 저장된 API 는 지우지 않고(저장 프로시저도 거절한다) 사용 여부를 N 으로 끈다. 잘못 추가한 새 행은 조회나 초기화로 버린다.</li>
+<li>저장할 때 호출에 바로 닿는 변경을 확인창에 한 줄씩 보여 준다. 토큰 요구 켜기와 끄기, 사용 끄기와 다시 켜기, 토큰 요구 중이거나 사용 안 함인 API 의 주소 바꾸기다. 켜기와 끄기에는 사용 현황 숫자를 붙인다. 이런 변경이 없으면 종전처럼 "저장하시겠습니까?" 만 묻는다.</li>
+<li>새 행은 행이 없던 상태(토큰 없이 열림, 사용 중)에서 바뀌는 것으로 본다. 행이 없는 주소는 토큰 없이 열려 있기 때문이다.</li>
+</ul>
+</li>
+<li>시험: JWT 토큰 관리의 관문 호출(조회, 수정, 폐기), 외부 API 관리의 저장 확인창(<code>saveConfirm.spec.ts</code>), 행 삭제 공용 시험에서 <code>CmsApiMgt</code> 를 뺐다(16곳).</li>
+</ul>
 <h2 id="pr-394">오류 창을 닫은 뒤 스피너가 남아 화면이 막히던 것 (PR #394)<a class="headerlink" href="#pr-394" title="Permanent link">&para;</a></h2>
 <ul>
 <li>EIR 발급 중 SIPG 토큰 요청이 504(<code>upstream request timeout</code>)로 끝나면, 백엔드가 502 + <code>MSG000430</code> 으로 응답한다(운영 로그에 2026-11-27 1건). 안내 창은 뜨지만, 창을 닫아도 로딩 스피너가 계속 돌아 새로고침해야 했다(코드로 확인).</li>
