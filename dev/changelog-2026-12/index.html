@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-jwt-api-ip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 칸 되살리기, JWT 토큰 관리 API 드롭다운과 병합 가로줄, IP 차단 동작 설명 툴팁 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#azure-pr-398" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1703,6 +1714,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-jwt-api-ip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 칸 되살리기, JWT 토큰 관리 API 드롭다운과 병합 가로줄, IP 차단 동작 설명 툴팁 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#azure-pr-398" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1871,6 +1893,20 @@
 </li>
 <li>배포 순서: 백엔드 PR #347 의 배포가 성공한 뒤 머지한다. 먼저 나가면 옛 백엔드가 API 목록을 못 읽어 API 없는 토큰이 발급된다.</li>
 <li>시험: 칸 합치기(<code>rowSpan.spec</code>), 발급 본문과 API 없음, 폐기 문구(<code>topButtons.spec</code>), 호출 칸(<code>callColumn.spec</code>).</li>
+</ul>
+<h2 id="api-jwt-api-ip">외부 API 관리 칸 되살리기, JWT 토큰 관리 API 드롭다운과 병합 가로줄, IP 차단 동작 설명 툴팁 (핫픽스)<a class="headerlink" href="#api-jwt-api-ip" title="Permanent link">&para;</a></h2>
+<ul>
+<li>외부 API 관리(<code>CmsApiMgt</code>): PR #397 에서 뺀 등록자, 등록일, 수정자, 수정일 칸을 되살렸다. 사용자 답을 잘못 읽고 뺀 것이었다(칸 정의와 자리는 그 전 그대로). <code>API_PARAM</code> 을 빼고 호출(코드) 칸을 둔 것은 그대로다.</li>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>)<ul>
+<li>발급 폼의 API 고르기를 체크박스 줄에서 드롭다운 하나로 바꿨다(DevExtreme <code>DropDownBox</code> 안에 체크박스 목록 <code>List</code>, 전체 선택 있음). API 가 늘어도 폼이 길어지지 않는다. 닫히면 고른 API_ID 를 이어 보인다.</li>
+<li>목록에서 위아래로 합친 칸이 아래 줄들의 가로줄까지 덮어 토큰 사이 경계가 사라지던 것을, 합친 칸 맨 아래에 같은 색 선을 다시 그어 고쳤다.</li>
+</ul>
+</li>
+<li>IP 차단 관리(<code>CmsIpBlockMgt</code>) 설정 탭: 동작(OFF, LOG, BLOCK) 설명을 칸 옆 글에서 ? 아이콘 툴팁으로 옮겼다. BLOCK 은 동작 칸과 툴팁 모두 delete 색(<code>$color-delete-text</code>)이다.<ul>
+<li>클래스는 DevExtreme 선택 상자를 감싼 칸에 단다. 위젯에 바로 달면 바뀔 때 Vue 가 클래스를 통째로 다시 써서 <code>dx-*</code> 클래스까지 지운다(상자 모양이 깨진다).</li>
+</ul>
+</li>
+<li>시험: API 드롭다운에서 고른 값을 폼에 담고 같은 값이면 손대지 않는지(<code>topButtons.spec</code>). 실화면에서 드롭다운 고르기, 합친 칸 가로줄, 툴팁과 BLOCK 색을 확인했다.</li>
 </ul>
 <h2 id="azure-pr-398">Azure 로그의 조회 버튼을 메뉴 버튼 하나로 맞춘다 (PR #398)<a class="headerlink" href="#azure-pr-398" title="Permanent link">&para;</a></h2>
 <ul>
