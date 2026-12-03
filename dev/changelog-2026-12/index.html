@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-400" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리: 발급한 뒤에도 선사와 API 를 더하고 빼고 안내 메일을 보낸다, 체크박스 읽기 전용 수정 (PR #400)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-pr-399" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1725,6 +1736,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-400" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JWT 토큰 관리: 발급한 뒤에도 선사와 API 를 더하고 빼고 안내 메일을 보낸다, 체크박스 읽기 전용 수정 (PR #400)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-pr-399" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1922,6 +1944,24 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="jwt-api-pr-400">JWT 토큰 관리: 발급한 뒤에도 선사와 API 를 더하고 빼고 안내 메일을 보낸다, 체크박스 읽기 전용 수정 (PR #400)<a class="headerlink" href="#jwt-api-pr-400" title="Permanent link">&para;</a></h2>
+<ul>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>), 사용자 요청<ul>
+<li>목록에서 고른 토큰이 살아 있으면(LIVE, PENDING) 선사 체크와 API 태그박스를 연다(<code>scopeLocked</code>). 폐기, 만료된 토큰은 종전처럼 잠근다. 이메일, 기간은 토큰 안에 있어 그대로 잠근다.</li>
+<li>SAVE: 선사나 API 를 바꿨으면 메모(<code>SP_SET_JWT_MEMO</code>)를 먼저 저장하고 범위(백엔드 <code>updateScope</code>)를 저장한다. 메모 프로시저는 <code>JWT_SN</code> 으로 토큰을 찾는데 범위를 바꾸면 그 줄이 지워질 수 있어서다.</li>
+<li>선사와 API 는 하나 이상 남아야 한다(<code>MSG000012</code>). 빼는 것이 있으면 확인창에 그것을 짚는다(<code>MSG000464</code> 새 문구, 저장하는 순간 그 조합은 거절된다). 더하기만이면 <code>MSG000001</code>.</li>
+<li>저장 뒤 폼을 서버가 준 남은 첫 줄(<code>JWT_SN</code>)과 지금 범위(<code>SAVED</code>)로 맞추고, 발급 때처럼 안내 메일 창을 띄운다.</li>
+<li>체크는 이제 저장 전 값일 수 있어 폐기 확인 문구는 저장된 범위(<code>SAVED</code>)로 센다.</li>
+</ul>
+</li>
+<li>발급 결과 창(<code>CmsJwtIssuedPopup</code>)에 범위 변경 모드(<code>param.CHANGE</code>)를 더했다. 토큰 칸과 복사 버튼 없이 더한 것 <code>+</code>, 뺀 것 <code>-</code> 를 보이고, KO, EN 은 범위 변경 안내 메일(백엔드 <code>sendScopeChange</code>)을 보낸다.<ul>
+<li>메일 발송이 실패하면 서버 문구를 띄운다. 종전에는 <code>.catch</code> 가 없어 발급 메일 실패(<code>MSG000453</code> 토큰을 복사해 직접 전달)도 화면에 뜨지 않았다(요청 계층은 업무 오류를 띄우지 않고 넘긴다).</li>
+</ul>
+</li>
+<li><code>dx-check-box</code> 의 <code>:read-only</code> 가 위젯까지 가지 않던 것을 고쳤다(<code>DxCheckBoxProxy</code>). <code>read-only</code> 는 essential 믹스인의 prop 으로 들어오는데 이 래퍼만 <code>$attrs</code> 를 넘겨 위젯은 늘 읽기 전용이 아니었다 — 이 화면에서 토큰을 고른 상태의 선사 체크가 실제로는 눌렸다. 다른 사용처는 개발 템플릿의 인쇄 옵션(<code>DynamicPrintCheckOption</code>)뿐이다.</li>
+<li>문구: <code>MSG000464</code> 를 새로 쓴다(.3, .100 등록 필요). 배포 순서는 문구 → 백엔드 PR #349 → 이 PR.</li>
+<li>시험: <code>scopeChange.spec</code>(잠금, 그대로면 메모만, 메모 먼저 그다음 범위와 폼 맞춤과 안내 창, 빼면 확인 문구, 하나 이상, 메모 실패면 범위 안 씀, 폐기 문구는 저장된 범위, 창의 +, - 와 메일 요청, 발송 실패 문구), <code>checkBoxProxy.spec</code>(읽기 전용이 위젯에 들어가고 바뀐다, 고치기 전 래퍼로는 실패). .100 실화면에서 고른 토큰의 선사, API 더하기와 빼기, 확인창, 안내 창, 만료 토큰 잠금, 신규 폼은 그대로 눌림, 폐기를 확인했다(메일 버튼은 누르지 않았다).</li>
+</ul>
 <h2 id="jwt-api-pr-399">도움말 ? / ! 아이콘과 툴팁(그리드 툴팁 포함)을 하나로 맞추고, JWT 토큰 관리의 API 고르기를 태그박스로 바꾼다 (PR #399)<a class="headerlink" href="#jwt-api-pr-399" title="Permanent link">&para;</a></h2>
 <ul>
 <li>공통 <code>EIconTooltip</code>(사용자 요청: 화면마다 다르던 ? / ! 아이콘과 툴팁을 하나로)<ul>
