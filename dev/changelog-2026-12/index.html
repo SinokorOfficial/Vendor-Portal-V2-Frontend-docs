@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 머리글 설명 칸에 ! 배지를 단다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-api-pr-397-infra-130" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1725,6 +1736,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 머리글 설명 칸에 ! 배지를 단다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-api-pr-397-infra-130" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1930,6 +1952,12 @@
 </ul>
 </li>
 <li>시험: <code>EIconTooltip</code> 의 종류별 모양, class 전달, 슬롯(<code>iconTooltip.spec</code>). 실화면에서 바꾼 화면마다 아이콘 모양과 툴팁(흰 바탕, 글꼴, BLOCK 빨간 줄, 상태코드 표 폭), ! 배지 세로 위치, 그리드 머리글과 셀 툴팁을, JWT 토큰 관리 태그박스(고르기, x 로 빼기, 전체 선택과 +N 묶음, 검색, 토큰 고름 읽기 전용(API 하나, 둘), 다시 신규)를 확인했다.</li>
+</ul>
+<h2 id="api">외부 API 관리 머리글 설명 칸에 ! 배지를 단다 (핫픽스)<a class="headerlink" href="#api" title="Permanent link">&para;</a></h2>
+<ul>
+<li>외부 API 관리(<code>CmsApiMgt</code>) 그리드에서 설명(<code>headerTooltip</code>)이 있는 네 칸(호출(코드), 사용 중 토큰, 30일 호출, 그중 토큰)에 <code>AgNoticeHeader</code> 로 제목 뒤 ! 배지를 붙였다. 설명이 있는지 모양으로 알 수 없던 것을 같은 달 PR #399 의 도움말 아이콘 기준에 맞췄다.</li>
+<li>사용 중 토큰, 30일 호출, 그중 토큰 칸은 폭을 90 에서 120 으로 넓혔다. 90 이면 배지 자리만큼 한글 제목이 잘린다(한글 글꼴로 실측: 제목 자리 48px, "사용 중 토큰" 61px 필요).</li>
+<li>시험: 실화면에서 네 칸의 배지, 제목 잘림 없음, 머리글 툴팁(흰 바탕)을 확인했다.</li>
 </ul>
 <h2 id="jwt-api-api-pr-397-infra-130">JWT 토큰 관리에서 API 를 여럿 골라 발급하고, 외부 API 관리의 호출 칸을 코드에서 읽는다 (PR #397, Infra #130)<a class="headerlink" href="#jwt-api-api-pr-397-infra-130" title="Permanent link">&para;</a></h2>
 <ul>
