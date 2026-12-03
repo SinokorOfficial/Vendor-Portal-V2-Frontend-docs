@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-399" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도움말 ? / ! 아이콘과 툴팁(그리드 툴팁 포함)을 하나로 맞추고, JWT 토큰 관리의 API 고르기를 태그박스로 바꾼다 (PR #399)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-api-pr-397-infra-130" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1703,6 +1714,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#jwt-api-pr-399" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도움말 ? / ! 아이콘과 툴팁(그리드 툴팁 포함)을 하나로 맞추고, JWT 토큰 관리의 API 고르기를 태그박스로 바꾼다 (PR #399)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-api-api-pr-397-infra-130" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1878,6 +1900,37 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="jwt-api-pr-399">도움말 ? / ! 아이콘과 툴팁(그리드 툴팁 포함)을 하나로 맞추고, JWT 토큰 관리의 API 고르기를 태그박스로 바꾼다 (PR #399)<a class="headerlink" href="#jwt-api-pr-399" title="Permanent link">&para;</a></h2>
+<ul>
+<li>공통 <code>EIconTooltip</code>(사용자 요청: 화면마다 다르던 ? / ! 아이콘과 툴팁을 하나로)<ul>
+<li><code>type="help"</code>(기본)는 파일 정합성 관리의 ? 아이콘(<code>mdi-help-circle-outline</code>, <code>normal</code> 색 16px), <code>type="notice"</code> 는 Azure 로그 요약 카드의 ! 배지(파란 채운 원 14px)다. 화면에서 아이콘 이름, 색, 크기를 주던 <code>icon</code>, <code>color</code>, <code>iconProps</code> 는 없앴다.</li>
+<li>툴팁은 IP 차단 관리 동작 설명처럼 흰 바탕, 회색 글씨로 바꾸고 기본으로 삼았다. 앱 글꼴(NotoSansKR)을 다시 준다. 툴팁은 <code>body</code> 아래 오버레이라 <code>.v-application</code> 의 글꼴이 닿지 않아 Roboto 로 잡히고, 한글이 시스템 글꼴로 보였다. 최대 폭은 560px 이다(Vuetify 가 인라인 max-width 를 넣어 <code>!important</code>).</li>
+<li>기본 슬롯을 받는다(줄마다 꾸밀 때). 슬롯 내용에는 화면의 scoped 스타일이 그대로 닿는다.</li>
+<li>화면이 준 <code>class</code>(<code>ml-1</code> 등)가 아이콘에 붙는다. 예전에는 <code>inheritAttrs: false</code> 인데 <code>$attrs</code> 를 넘기지 않아 버려졌다(파일 정합성 관리의 <code>ml-1</code> 이 안 먹던 원인).</li>
+<li><code>ELabel</code> 의 <code>help</code> 아이콘도 기본 모양으로 맞추고, 쓰는 곳이 없던 <code>helpColor</code> 를 뺐다.</li>
+</ul>
+</li>
+<li>바꾼 화면<ul>
+<li>? 아이콘: 파일 정합성 관리, 회사 관리(<code>MdmCorpMgt</code>, 말풍선 아이콘이던 것), IP 차단 관리(직접 쓰던 <code>v-tooltip</code>, 회색 18px), FDS Move Inspect(빨간 아이콘과 브라우저 툴팁이던 것), 개발 템플릿.</li>
+<li>! 배지: 역할별 권한 관리(주황 테두리 아이콘이던 것), Azure 로그(요약 카드 9개와 의존성 · 이벤트 탭의 상태코드 안내), 개발 템플릿.<ul>
+<li>Azure 로그 요약 카드는 카드 전체에 걸린 브라우저 툴팁(<code>title</code>)과 CSS 배지 대신, 제목 옆 ! 배지에 마우스를 올리면 설명이 뜬다.</li>
+<li>상태코드 안내는 <code>dx-popover</code> 대신 같은 툴팁의 슬롯에 표를 넣었다. 표의 <code>width: 100%</code> 를 뺐다. 내용 폭에 맞춰지는 툴팁 안에서는 100% 표가 최소 폭으로 줄어 줄이 다 꺾인다.</li>
+</ul>
+</li>
+<li>사용자 관리(<code>CmsUserMgt</code>) 회사(CORP) 탭 그리드: 거래처코드, Location 머리글 앞의 <code>ℹ️</code> 이모지를 없애고, 새 <code>AgNoticeHeader</code>(<code>AgEssentialHeader</code> 와 같은 머리글 템플릿 방식)로 이름 뒤에 같은 ! 배지를 붙였다.</li>
+<li>! 배지 세로 위치: <code>vertical-align: middle</code> 은 줄 중심이 아니라 글자 x-높이 중심에 맞춰, 한글 글꼴에서 1px 남짓 아래로 처졌다(역할별 권한 관리의 복사 버튼 옆에서 보였다). <code>vertical-align: 1.5px</code> 로 옆 글자 중심, 버튼 글자 중심과 맞췄다(실측). flex 안(그리드 머리글)에서는 무시된다.</li>
+</ul>
+</li>
+<li>그리드 툴팁(모든 그리드): 공통 그리드 옵션(<code>gridOptions.ts</code>)에서 브라우저 툴팁을 끄고(<code>enableBrowserTooltips: false</code>) AG Grid 툴팁을 0.5초 뒤에 띄운다(<code>tooltipShowDelay</code>, 기본 2초). 브라우저 툴팁은 모양을 바꿀 수 없어서다. 모양은 위 툴팁과 같은 흰 바탕(<code>global.scss</code> 의 <code>.ag-theme-balham .ag-tooltip</code>, <code>\n</code> 줄바꿈). 셀 값 툴팁(<code>tooltipValueGetter</code>)과 머리글 설명(<code>headerTooltip</code>) 모두 바뀐다.</li>
+<li>JWT 토큰 관리(<code>CmsJwtMgt</code>): API 고르기를 어제 핫픽스의 드롭다운(체크박스 목록)에서 태그박스로 바꿨다(사용자 요청).<ul>
+<li>고른 API 는 코드 태그로 보이고 x 로 하나씩 뺀다. 펼친 목록은 이름과 체크박스(전체 선택 포함)이고 코드나 이름으로 찾는다. 태그는 코드 순이다.</li>
+<li>4개를 넘으면 태그 3개만 보이고 나머지는 <code>+N</code> 으로 묶는다(기본 글자 영어 "N more" 를 <code>multi-tag-preparing</code> 에서 바꾼다). API 가 늘어도 칸 높이는 그대로다.</li>
+<li>목록에서 토큰을 고르면 읽기 전용이다. 태그는 보이고 열리지 않는다(바꾸려면 다시 발급). 읽기 전용에서도 그려지는 태그의 x 는 눌러도 빠지지 않아 숨겼다.</li>
+<li>공통 래퍼 <code>dx-tag-box</code> 는 태그와 목록에 같은 글자(<code>display-expr</code>)를 쓰게 고정돼 있어, 태그는 코드, 목록은 이름으로 보이도록 위젯(<code>devextreme-vue/tag-box</code>)을 직접 쓴다.</li>
+</ul>
+</li>
+<li>시험: <code>EIconTooltip</code> 의 종류별 모양, class 전달, 슬롯(<code>iconTooltip.spec</code>). 실화면에서 바꾼 화면마다 아이콘 모양과 툴팁(흰 바탕, 글꼴, BLOCK 빨간 줄, 상태코드 표 폭), ! 배지 세로 위치, 그리드 머리글과 셀 툴팁을, JWT 토큰 관리 태그박스(고르기, x 로 빼기, 전체 선택과 +N 묶음, 검색, 토큰 고름 읽기 전용(API 하나, 둘), 다시 신규)를 확인했다.</li>
+</ul>
 <h2 id="jwt-api-api-pr-397-infra-130">JWT 토큰 관리에서 API 를 여럿 골라 발급하고, 외부 API 관리의 호출 칸을 코드에서 읽는다 (PR #397, Infra #130)<a class="headerlink" href="#jwt-api-api-pr-397-infra-130" title="Permanent link">&para;</a></h2>
 <ul>
 <li>JWT 토큰 관리(<code>CmsJwtMgt</code>)<ul>
