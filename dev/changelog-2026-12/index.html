@@ -1411,6 +1411,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-api-api-pr-403-infra-134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리에 코드에만 있는 API 를 띄우고, 코드 API 의 주소는 코드 값으로 고정한다 (PR #403, Infra #134)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#api-pr-401-infra-134" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1868,6 +1879,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-api-api-pr-403-infra-134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리에 코드에만 있는 API 를 띄우고, 코드 API 의 주소는 코드 값으로 고정한다 (PR #403, Infra #134)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#api-pr-401-infra-134" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2138,6 +2160,21 @@
 <li>이제 직접 지정을 고르면 날짜 칸만 나타나고, 비어 있으면 최근 7일로 채워 둔다. 날짜를 고르고 [조회] 나 Enter 로 조회한다. 이미 고른 날짜는 덮어쓰지 않는다.</li>
 <li>최근 1시간, 24시간 같은 정해진 기간은 종전대로 고르자마자 조회한다.</li>
 <li>시험: <code>windowChange.spec</code> 에 직접 지정(조회 안 함, 기본 날짜, 고른 날짜 유지), 정해진 기간(바로 조회), 직접 지정 조회 범위(시작일 00:00 ~ 종료일 23:59)를 두었다.</li>
+</ul>
+<h2 id="api-api-api-pr-403-infra-134">외부 API 관리에 코드에만 있는 API 를 띄우고, 코드 API 의 주소는 코드 값으로 고정한다 (PR #403, Infra #134)<a class="headerlink" href="#api-api-api-pr-403-infra-134" title="Permanent link">&para;</a></h2>
+<ul>
+<li>코드(<code>@PartnerApi</code>)에는 있는데 <code>TB_CMS_API</code> 행이 없는 API 를 그리드 아래 회색 고정 행으로 보인다. 고정 행이라 저장, 건수, 정렬, 엑셀에 들지 않고 편집도 안 된다.<ul>
+<li>우클릭 [등록]: API_ID 와 주소를 코드 값으로 채운 새 행을 만든다. 토큰 요구는 켠 채로 둔다(새 API 는 토큰 전용으로 연다는 백엔드 보안 문서 규칙). 이름과 설명을 적어 저장한다.</li>
+<li>코드의 주소가 이미 다른 API_ID 로 등록돼 있으면 [등록]을 막는다. 한 주소에 API_ID 가 둘이면 그 주소 전체의 토큰 요구가 바뀐다.</li>
+<li>조회를 마치고 호출 모양(<code>apiSpec</code>)을 받은 뒤에만 센다. [초기화]하면 지운다.</li>
+</ul>
+</li>
+<li>코드에 있는 API 는 주소(<code>API_URL</code>) 칸을 잠근다. 코드에 없는 API 만 주소를 고친다. 새 행에 코드의 API_ID 를 적으면 주소가 코드 값으로 채워진다.<ul>
+<li>이미 주소가 코드와 다른 행(빨간 글씨)은 우클릭 "주소를 코드 값으로 맞추기" 로 고친다. 저장 확인창이 주소 변경을 알린다.</li>
+</ul>
+</li>
+<li>호출(코드) 칸 주석의 "주소가 어긋나면 토큰 없이 열릴 수 있다" 를 고쳤다. 백엔드 PR #354 부터 어긋난 코드 주소는 닫혀 있다.</li>
+<li>시험(<code>unregistered.spec.ts</code>)은 화면의 그리드 옵션으로 jsdom 에 진짜 AG Grid 를 올려, 고정 행 편집 막힘과 주소 칸 잠금을 실제 편집 시도로 확인한다.</li>
 </ul>
 <h2 id="api-pr-401-infra-134">외부 API 관리 저장 확인창을 "행이 없는 주소는 닫혀 있다" 에 맞춘다 (PR #401, Infra #134)<a class="headerlink" href="#api-pr-401-infra-134" title="Permanent link">&para;</a></h2>
 <ul>
