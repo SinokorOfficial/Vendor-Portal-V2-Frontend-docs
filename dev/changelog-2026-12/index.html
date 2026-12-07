@@ -1400,6 +1400,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-pr-401-infra-134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 저장 확인창을 "행이 없는 주소는 닫혀 있다" 에 맞춘다 (PR #401, Infra #134)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1835,6 +1846,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-pr-401-infra-134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 저장 확인창을 "행이 없는 주소는 닫혀 있다" 에 맞춘다 (PR #401, Infra #134)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2085,6 +2107,12 @@
 <li>이제 직접 지정을 고르면 날짜 칸만 나타나고, 비어 있으면 최근 7일로 채워 둔다. 날짜를 고르고 [조회] 나 Enter 로 조회한다. 이미 고른 날짜는 덮어쓰지 않는다.</li>
 <li>최근 1시간, 24시간 같은 정해진 기간은 종전대로 고르자마자 조회한다.</li>
 <li>시험: <code>windowChange.spec</code> 에 직접 지정(조회 안 함, 기본 날짜, 고른 날짜 유지), 정해진 기간(바로 조회), 직접 지정 조회 범위(시작일 00:00 ~ 종료일 23:59)를 두었다.</li>
+</ul>
+<h2 id="api-pr-401-infra-134">외부 API 관리 저장 확인창을 "행이 없는 주소는 닫혀 있다" 에 맞춘다 (PR #401, Infra #134)<a class="headerlink" href="#api-pr-401-infra-134" title="Permanent link">&para;</a></h2>
+<ul>
+<li>백엔드가 <code>TB_CMS_API</code> 에 행이 없는 파트너 경로를 닫게 바뀌었다(백엔드 PR #354). 확인창이 종전 동작(행이 없으면 토큰 없이 열림)을 기준으로 쓰여 있어 고쳤다.</li>
+<li>새 행: 저장하는 순간 그 주소가 열린다고 알린다. 토큰 요구가 켜져 있으면 "발급한 토큰으로만", 꺼져 있으면 "누구나", 사용 안 함이면 "호출은 계속 거절" 로 적는다. 종전엔 토큰 없이 열린 상태에서 바뀌는 것으로 보고, 토큰 요구가 꺼진 새 행은 알리지 않았다.</li>
+<li>주소 변경: 토큰 요구, 사용 여부와 상관없이 "옛 주소로 오는 호출은 바로 거절된다" 고 알린다. 종전엔 막아 둔 API 만 "옛 주소가 풀린다" 고 알렸다.</li>
 </ul>
 <h2 id="ip_2">IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)<a class="headerlink" href="#ip_2" title="Permanent link">&para;</a></h2>
 <ul>
