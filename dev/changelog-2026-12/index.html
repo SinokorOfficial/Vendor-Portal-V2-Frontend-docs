@@ -1433,6 +1433,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-30-pr-404" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 "30일 호출" 설명을 공통 호출 로그에 맞춘다 (PR #404)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1901,6 +1912,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-30-pr-404" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        외부 API 관리 "30일 호출" 설명을 공통 호출 로그에 맞춘다 (PR #404)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2181,6 +2203,12 @@
 <li>백엔드가 <code>TB_CMS_API</code> 에 행이 없는 파트너 경로를 닫게 바뀌었다(백엔드 PR #354). 확인창이 종전 동작(행이 없으면 토큰 없이 열림)을 기준으로 쓰여 있어 고쳤다.</li>
 <li>새 행: 저장하는 순간 그 주소가 열린다고 알린다. 토큰 요구가 켜져 있으면 "발급한 토큰으로만", 꺼져 있으면 "누구나", 사용 안 함이면 "호출은 계속 거절" 로 적는다. 종전엔 토큰 없이 열린 상태에서 바뀌는 것으로 보고, 토큰 요구가 꺼진 새 행은 알리지 않았다.</li>
 <li>주소 변경: 토큰 요구, 사용 여부와 상관없이 "옛 주소로 오는 호출은 바로 거절된다" 고 알린다. 종전엔 막아 둔 API 만 "옛 주소가 풀린다" 고 알렸다.</li>
+</ul>
+<h2 id="api-30-pr-404">외부 API 관리 "30일 호출" 설명을 공통 호출 로그에 맞춘다 (PR #404)<a class="headerlink" href="#api-30-pr-404" title="Permanent link">&para;</a></h2>
+<ul>
+<li>백엔드 PR #357 부터 호출 로그는 공통 처리가 API 까지 온 호출을 결과와 상관없이 남긴다(토큰 없이 와서 돌려보낸 API003, 예외로 끝난 호출 등). 머리글 툴팁의 "로그를 남기는 호출만 센다" 를 고쳤다.</li>
+<li>EIR002 는 종전처럼 취소할 EIR 이 있을 때만 남는다(호출의 6할이 취소할 EIR 없음이라 남기지 않는다, 사용자 결정). 툴팁에 그대로 적었다.</li>
+<li>꺼진 API 로 거절된 호출과 토큰에서(보안 층) 거절된 호출은 세지 않는다.</li>
 </ul>
 <h2 id="ip_2">IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)<a class="headerlink" href="#ip_2" title="Permanent link">&para;</a></h2>
 <ul>
