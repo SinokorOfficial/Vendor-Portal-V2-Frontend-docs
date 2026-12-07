@@ -1359,6 +1359,17 @@
   <a href="#ip" class="md-nav__link">
     <span class="md-ellipsis">
       
+        IP 차단 관리 차단 목록의 사용자, 등록자, 해제자 칸을 가운데 정렬한다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ip_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)
       
     </span>
@@ -1750,6 +1761,17 @@
   <a href="#ip" class="md-nav__link">
     <span class="md-ellipsis">
       
+        IP 차단 관리 차단 목록의 사용자, 등록자, 해제자 칸을 가운데 정렬한다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ip_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)
       
     </span>
@@ -1966,7 +1988,12 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
-<h2 id="ip">IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)<a class="headerlink" href="#ip" title="Permanent link">&para;</a></h2>
+<h2 id="ip">IP 차단 관리 차단 목록의 사용자, 등록자, 해제자 칸을 가운데 정렬한다 (핫픽스)<a class="headerlink" href="#ip" title="Permanent link">&para;</a></h2>
+<ul>
+<li>IP 차단 관리(<code>CmsIpBlockMgt</code>) 차단 목록 탭의 사용자, 등록자, 해제자 칸을 가운데 정렬로 바꿨다. 같은 화면 다른 탭의 계정, 등록자, 수정자 칸과 맞췄다.</li>
+<li>같은 날 DB 쪽(<code>PKG_IP.SP_SET_IP_BLOCK_AUTO</code>)에서 자동 차단 행의 차단 사유에도 SYSTEM 을 넣게 했다(.100, .3 반영). 화면 코드는 바뀌지 않고 차단 사유 칸에 SYSTEM 이 보인다.</li>
+</ul>
+<h2 id="ip_1">IP 차단 관리 저장 버튼 문구를 다국어 키로 바꾼다 (핫픽스)<a class="headerlink" href="#ip_1" title="Permanent link">&para;</a></h2>
 <ul>
 <li>IP 차단 관리(<code>CmsIpBlockMgt</code>)의 저장 버튼 문구가 한글 "저장" 으로 박혀 있어 언어 설정을 따르지 않았다. 다른 화면의 저장 버튼과 같이 <code>$lang('SAVE')</code> 로 바꿨다.</li>
 </ul>
