@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#10-12-pdf-pr-406" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 매뉴얼을 10 ~ 12월 화면 변경에 맞추고, 화면별 PDF 매뉴얼의 흔적을 지운다 (PR #406)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1868,6 +1879,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#10-12-pdf-pr-406" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 매뉴얼을 10 ~ 12월 화면 변경에 맞추고, 화면별 PDF 매뉴얼의 흔적을 지운다 (PR #406)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ip" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2208,6 +2230,37 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="10-12-pdf-pr-406">사용자 매뉴얼을 10 ~ 12월 화면 변경에 맞추고, 화면별 PDF 매뉴얼의 흔적을 지운다 (PR #406)<a class="headerlink" href="#10-12-pdf-pr-406" title="Permanent link">&para;</a></h2>
+<p>사용자 매뉴얼(MkDocs <code>docs/</code>)과 앱 안 매뉴얼(<code>/manual</code>, 한국어, 영어, 중국어)은 10월 21일 현행화 뒤로 그대로였다. 그 뒤 사용자 화면에 들어간 변경 가운데 쓰는 사람이 알아야 할 것을 옮긴다.</p>
+<p><strong>공통</strong></p>
+<ul>
+<li>표 붙여넣기: 엑셀에서 복사해 <code>Ctrl+V</code> 로 넣는 법과, 일부 화면은 칸 길이보다 긴 값을 비운다는 것</li>
+<li>파일 첨부: 끌어다 놓기와 폴더 아이콘, Download 와 Viewer, 여러 개 체크해 zip 하나로 받기(수리 견적, 견적 승인, 첨부 팝업), 휴지통을 누르면 삭제를 한 번 묻는다는 것. 앱 안 매뉴얼에는 시작하기에 "파일 첨부" 항목을 새로 넣었다</li>
+<li>내 정보: 연락처의 이메일을 여러 개 등록할 수 있고 비밀번호 찾기 메일은 그 주소로 간다는 것</li>
+<li>FAQ: "Access blocked" 차단 안내 창이 뜰 때 할 일(자동 차단과 관리자 차단, 풀리는 시각이 없는 경우), 비밀번호 찾기 메일 주소를 바꾸는 곳, 엑셀 업로드 상한(2만 행, 3MB, 컨테이너 이동 업로드 600KB)과 "잠시 후 다시" 안내</li>
+<li>메일 보내기 팝업: 받는 사람을 쉼표, 세미콜론, 공백으로 여러 명 쓰고, 이메일이 아닌 값이 있으면 보내지 않는다는 것(사용자 문서에만)</li>
+</ul>
+<p><strong>CRS</strong></p>
+<ul>
+<li>견적: 비고 1,000바이트 제한, 저장과 첨부 뒤에는 그 견적 행만 다시 읽는다는 것, DUP 칸의 뜻(같은 업체, 같은 컨테이너, 견적일 앞뒤 한 달)</li>
+<li>견적 엑셀 업로드: 확정된 견적은 덮어쓰지 않고 Error Msg 에 사유가 남는 것, 하나도 저장되지 않으면 경고가 나오는 것, 사진 업로드 중 탭을 닫으면 브라우저가 경고하는 것(사용자 문서에만. 앱 안 매뉴얼은 이 화면을 싣지 않는다)</li>
+<li>견적 승인: 월 하나와 업체를 골라 조회한다는 것(사용자 문서에만. 앱 안 매뉴얼은 견적 승인 항목을 싣지 않는다)</li>
+</ul>
+<p><strong>EIR</strong></p>
+<ul>
+<li>"잠시 후 다시 시도해 주세요" 는 같은 때 들어온 발행과 번호가 겹쳐 그 건이 만들어지지 않았다는 뜻이고, 발행 현황에서 확인한 뒤 다시 발행한다는 것(사용자 문서에만)</li>
+</ul>
+<p><strong>FDS</strong></p>
+<ul>
+<li>컨테이너 이동 업로드: 붙여넣는 줄 수만큼 행이 생기는 것, 같은 무브(컨테이너, 무브, 날짜, 시간)가 두 줄이면 저장하지 않는 것</li>
+</ul>
+<p><strong>화면별 PDF 매뉴얼의 흔적</strong></p>
+<p>레거시는 화면마다 NAS 에 올린 PDF 매뉴얼(<code>TB_CMS_ATFILE</code> 의 <code>/FORM/</code> 행, <code>tesTallyManual</code>, <code>eirManual</code> 등 6개 키)을 헤더 MANUAL 버튼으로 열었다. V2 는 7월에 <code>/manual</code> 로 바꿨고, PDF 를 올리던 관리자 버튼도 10월 12일에 빠졌다. 남아 있던 것은 주석뿐이라 지운다.</p>
+<ul>
+<li><code>EHeader</code>: 주석으로 꺼 둔 옛 MANUAL 버튼, 내용 없이 남은 함수 머리말, 머리 주석의 "화면별 PDF 매뉴얼" 설명</li>
+<li><code>EirExportIssue</code>, <code>EirImportIssue</code>, <code>EirIssueStatus</code>: 머리 주석의 <code>eirManual</code> 줄과 "파일 매뉴얼 업로드, 다운로드" 설명</li>
+</ul>
+<p>스크린샷은 새로 찍지 않았다.</p>
 <h2 id="ip">IP 차단 관리 수동 차단은 팝업으로, 해제는 차단 목록에서 사유를 적고 저장한다 (핫픽스)<a class="headerlink" href="#ip" title="Permanent link">&para;</a></h2>
 <ul>
 <li>IP 차단 관리(<code>CmsIpBlockMgt</code>) 차단 목록 탭의 옆 카드(수동 차단, 해제)를 없애고 차단 목록 그리드가 탭 전체 폭을 쓴다. 체크박스 칸도 뺐다.</li>
