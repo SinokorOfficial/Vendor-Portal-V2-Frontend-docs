@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-pr-409" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API 호출 로그 화면에 상태코드 칸을 둔다 (PR #409)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#admin-pr-407" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1923,6 +1934,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#api-pr-409" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API 호출 로그 화면에 상태코드 칸을 둔다 (PR #409)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#admin-pr-407" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2318,6 +2340,15 @@
 <ul>
 <li><code>src/pages/manual/index.vue</code>: <code>moduleSections</code> 에 <code>audience</code> 가 있는 장 세 개를 추가하고, computed <code>audiences</code> 로 세션 역할에 맞는 장만 연다(역할이 없으면 닫힘). 기존 메뉴 경로 필터는 그대로 함께 적용된다. 표는 <code>head</code>(머리글)와 세 칸 이상 행을 그릴 수 있게 넓혔다. 기존 두 칸 표는 그대로 보인다</li>
 <li><code>src/pages/manual/manual-i18n-mgmt.ts</code>(새 파일): 세 장의 본문. <code>manual-i18n.ts</code> 끝에서 언어별로 합친다</li>
+</ul>
+<h2 id="api-pr-409">API 호출 로그 화면에 상태코드 칸을 둔다 (PR #409)<a class="headerlink" href="#api-pr-409" title="Permanent link">&para;</a></h2>
+<ul>
+<li>API 호출 로그(<code>CmsApiLog</code>)의 TIME 뒤에 <code>STATUS</code> 칸을 두어 호출자가 받은 HTTP 상태코드를 보인다. 4xx, 5xx 는 빨간 글자다.<ul>
+<li>값은 백엔드가 호출 로그의 <code>HTTP_STATUS</code> 에 남기고 <code>PKG_API.sp_get_api_log</code> 가 내보낸다(백엔드 PR #363). 그 전 줄은 빈다.</li>
+<li>거절을 200 과 <code>MSG</code> 로 돌려주는 API(토큰 없음, 첨부 없음)도 있어 4xx, 5xx 로 끝난 호출만 가린다.</li>
+</ul>
+</li>
+<li>DB 와 백엔드가 먼저 반영돼야 값이 찬다. 먼저 배포돼도 칸이 빌 뿐 화면은 그대로 돈다.</li>
 </ul>
 <h2 id="admin-pr-407">사용자 관리: 수리장 관리자의 관계 회사 두 벌, 포트와 권한 탭은 ADMIN 만, 역할 팝업에 역할 설명 (PR #407)<a class="headerlink" href="#admin-pr-407" title="Permanent link">&para;</a></h2>
 <p><strong>관계 회사 두 벌(6줄)</strong> — 수리장 관리자(CRS00)로 사용자 관리를 열면 새 사용자의 회사 그리드에 SNKO, HALK, HSLI 가 두 번씩 들어갔다.</p>
