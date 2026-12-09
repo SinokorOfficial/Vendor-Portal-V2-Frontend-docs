@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#admin-pr-408" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        앱 안 매뉴얼에 ADMIN 과 모듈 관리자가 보는 사용자 관리, 회사 관리 장을 넣는다 (PR #408)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#admin-pr-407" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1901,6 +1912,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#admin-pr-408" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        앱 안 매뉴얼에 ADMIN 과 모듈 관리자가 보는 사용자 관리, 회사 관리 장을 넣는다 (PR #408)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#admin-pr-407" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2274,6 +2296,29 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="admin-pr-408">앱 안 매뉴얼에 ADMIN 과 모듈 관리자가 보는 사용자 관리, 회사 관리 장을 넣는다 (PR #408)<a class="headerlink" href="#admin-pr-408" title="Permanent link">&para;</a></h2>
+<p>앱 안 매뉴얼(<code>/manual</code>)에 사용자 관리(<code>CmsUserMgt</code>)와 회사 관리(<code>MdmCorpMgt</code>) 장을 새로 넣는다. 지금까지 관리자 화면은 매뉴얼에 없었다. 새 업체와 그 사용자를 만들 때 무엇을 어떤 순서로 넣어야 하는지가 화면만 봐서는 드러나지 않아 적는다. 한국어, 영어, 중국어 모두 넣었다.</p>
+<p><strong>누가 무엇을 보나</strong></p>
+<ul>
+<li>ADMIN: ADMIN 장(새 업체 사용자 만들기 순서, 회사 관리, Liner List, 사용자 기본 정보, 회사 탭, 역할 탭과 포트, 권한 탭)</li>
+<li>TES00, EIR00, CFS00: 모듈 관리자 장. 구성은 같고, 내 모듈이면서 내 포트인 회사만 다룬다는 점과 줄 수 있는 역할이 다르다</li>
+<li>CRS00: 수리장 관리자 장(사용자 관리만, 소속 회사 REPAIR 고정, 선사별 수리장 코드)</li>
+<li>그 밖의 역할, 세션에 역할이 없을 때: 보이지 않는다</li>
+</ul>
+<p>ADMIN 이면 ADMIN 장만 본다. 역할 필터는 화면 표시만 거른다. 매뉴얼 본문은 번들에 그대로 들어가므로 비밀번호 값 같은 비밀은 적지 않는다.</p>
+<p><strong>내용에서 짚은 것</strong></p>
+<ul>
+<li>표마다 "필수"(비우면 저장이 막힘)와 "필요"(저장은 되지만 비우면 목록에서 빠지거나 업무 화면이 빔)를 나눴다. 필요에 해당하는 것: 회사의 Main Port(모듈 관리자의 사용자 목록, 회사 트리, 회사 팝업이 소속 회사 포트로 회사를 거르므로 비우면 그 사무소 관리자에게 안 보인다), 회사 탭의 거래처코드(선사를 고를 때마다 요청에 실려 업체 데이터를 거른다), Location(Movement, CFS 사용자), 메인 행의 시작일과 종료일(계정 유효기간)</li>
+<li>새 업체는 회사 관리에서 회사부터 만든다. 회사의 Liner List 가 사용자 회사 탭으로 그대로 복사되기 때문이다</li>
+<li>새 사용자는 처음 로그인할 때 비밀번호 변경 창이 뜨지 않으므로 MY INFO 에서 바꾸도록 안내하라고 적었다</li>
+</ul>
+<p><strong>스크린샷</strong></p>
+<p>역할별로 8장(<code>public/manual-screenshots/mgmt-*.png</code>, 1440×900)을 넣었다. 로그인하지 않고 API 응답을 예시 데이터로 채워 실제 화면 컴포넌트를 띄워 찍었다. 그래서 실제 사용자 정보가 없고, 장 설명에 "그림의 값은 예시"라고 적었다.</p>
+<p><strong>코드</strong></p>
+<ul>
+<li><code>src/pages/manual/index.vue</code>: <code>moduleSections</code> 에 <code>audience</code> 가 있는 장 세 개를 추가하고, computed <code>audiences</code> 로 세션 역할에 맞는 장만 연다(역할이 없으면 닫힘). 기존 메뉴 경로 필터는 그대로 함께 적용된다. 표는 <code>head</code>(머리글)와 세 칸 이상 행을 그릴 수 있게 넓혔다. 기존 두 칸 표는 그대로 보인다</li>
+<li><code>src/pages/manual/manual-i18n-mgmt.ts</code>(새 파일): 세 장의 본문. <code>manual-i18n.ts</code> 끝에서 언어별로 합친다</li>
+</ul>
 <h2 id="admin-pr-407">사용자 관리: 수리장 관리자의 관계 회사 두 벌, 포트와 권한 탭은 ADMIN 만, 역할 팝업에 역할 설명 (PR #407)<a class="headerlink" href="#admin-pr-407" title="Permanent link">&para;</a></h2>
 <p><strong>관계 회사 두 벌(6줄)</strong> — 수리장 관리자(CRS00)로 사용자 관리를 열면 새 사용자의 회사 그리드에 SNKO, HALK, HSLI 가 두 번씩 들어갔다.</p>
 <ul>
