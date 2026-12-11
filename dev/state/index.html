@@ -1809,7 +1809,7 @@
 <tr>
 <td><code>pageArgs</code></td>
 <td><code>pageArgs.ts</code></td>
-<td>화면 간 인자 전달(비반응 클로저: <code>receiveArgs</code>/<code>consumeArgs</code> + 송신 선사 <code>receiveArgsMeta</code>/<code>consumeArgsMeta</code>)</td>
+<td>화면 간 인자 전달(비반응 클로저: <code>receiveArgs</code>/<code>consumeArgs</code> + 송신 선사 <code>receiveArgsMeta</code>/<code>consumeArgsMeta</code>). 꺼내는 것은 <code>onReceiveArgs</code> 가 있는 화면뿐이다(<code>mixins/page</code> 의 <code>deliverPageArgs</code>, 2026-12-01 — 받는 함수 없는 화면이 먼저 만들어져 인자를 가로채던 것을 막음)</td>
 </tr>
 </tbody>
 </table>
