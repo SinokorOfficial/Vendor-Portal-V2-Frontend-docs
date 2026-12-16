@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cfs-cfs-order-1-pr-415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CFS 적입 내역 — 주문 행에서 CFS Order 리포트 열기, 레이아웃 1차 (PR #415)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-pr-414" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1978,6 +1989,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cfs-cfs-order-1-pr-415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CFS 적입 내역 — 주문 행에서 CFS Order 리포트 열기, 레이아웃 1차 (PR #415)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#jwt-pr-414" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2428,6 +2450,15 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="cfs-cfs-order-1-pr-415">CFS 적입 내역 — 주문 행에서 CFS Order 리포트 열기, 레이아웃 1차 (PR #415)<a class="headerlink" href="#cfs-cfs-order-1-pr-415" title="Permanent link">&para;</a></h2>
+<ul>
+<li>주문 그리드의 접수여부와 변경이력 사이에 머리글 없는 버튼 열을 넣었다(File 버튼과 같은 모양, <code>green-fill</code>, 프린터 아이콘). 누르면 HTML 리포트 뷰어(<code>CmsHtmlReportPopup</code>)에 <code>CfsOrder</code> 리포트가 뜬다.</li>
+<li>리포트는 <code>src/pages/cfs/reports/CfsOrderReport.vue</code> 다. 선사 로고와 출력 일시, <code>CFS Order</code> 제목, 항목 9줄, CONTAINER INFORMATION 표 17열이 A4 한 장에 들어간다.<ul>
+<li>컨테이너 표는 줄이 몇 개뿐이라 셸의 페이지 분할을 타지 않도록 <code>LIST</code> 가 아니라 <code>MAIN.CNTR_LIST</code> 로 받는다.</li>
+</ul>
+</li>
+<li>값은 아직 주문 행(<code>PKG_CFS.SP_GET_ORDER</code>) 값을 임시로 연결했다. Door Order No., COMMODITY, 컨테이너 표는 비어 있다. 리포트용 조회가 정해지면 <code>fnPrintCfsOrder</code> 에서 채운다.</li>
+</ul>
 <h2 id="jwt-pr-414">JWT 토큰 관리 목록을 토큰마다 한 줄로 보인다 (PR #414)<a class="headerlink" href="#jwt-pr-414" title="Permanent link">&para;</a></h2>
 <ul>
 <li>종전엔 대장 줄(선사 x API)마다 한 줄을 보이고 같은 토큰의 칸을 위아래로 합쳤다. 합친 칸 옆의 API 칸에는 줄마다 가로선이 남아 어디까지가 한 토큰인지 눈에 잘 안 들어왔고, 칸 전체를 칠한 선사 칸이 이메일과 상태보다 먼저 보였다.</li>
