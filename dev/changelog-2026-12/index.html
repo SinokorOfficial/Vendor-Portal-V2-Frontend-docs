@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cfs-pr-417" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CFS 주문 — 접수/취소 버튼 값이 다음 저장에 남지 않게 (PR #417)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cfs-cfs-order-1-pr-415" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2000,6 +2011,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cfs-pr-417" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CFS 주문 — 접수/취소 버튼 값이 다음 저장에 남지 않게 (PR #417)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cfs-cfs-order-1-pr-415" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2472,6 +2494,13 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="cfs-pr-417">CFS 주문 — 접수/취소 버튼 값이 다음 저장에 남지 않게 (PR #417)<a class="headerlink" href="#cfs-pr-417" title="Permanent link">&para;</a></h2>
+<ul>
+<li>주문 목록의 접수/취소 버튼은 화면에 접수 값(<code>recieveYn</code>)을 남기고 저장을 부른다. 이 값이 비워지지 않아, 다음에 상단 저장 버튼을 누르면 같은 접수나 취소가 다시 실렸다.</li>
+<li>저장이 거절되면 그리드 행 자체에 접수 상태와 변경 표시(<code>BATCH_FLAG</code>)가 바뀐 채 남아, 다음 저장에 그 행이 다시 실렸다.</li>
+<li>이제 저장은 접수 값을 한 번만 쓰고 바로 비운다. 주문 행은 사본에 담아 보내므로, 거절돼도 그리드 행은 그대로다.</li>
+<li>배경: 같은 날 <code>PKG_CFS</code> 를 고쳐 컨테이너 없이 보내는 접수/취소가 통과하게 됐다(전에는 컨테이너가 없으면 늘 거절). 그래서 남은 버튼 값이 실제 접수나 취소로 이어질 수 있었다.</li>
+</ul>
 <h2 id="cfs-cfs-order-1-pr-415">CFS 적입 내역 — 주문 행에서 CFS Order 리포트 열기, 레이아웃 1차 (PR #415)<a class="headerlink" href="#cfs-cfs-order-1-pr-415" title="Permanent link">&para;</a></h2>
 <ul>
 <li>주문 그리드의 접수여부와 변경이력 사이에 머리글 없는 버튼 열을 넣었다(File 버튼과 같은 모양, <code>green-fill</code>, 프린터 아이콘). 누르면 HTML 리포트 뷰어(<code>CmsHtmlReportPopup</code>)에 <code>CfsOrder</code> 리포트가 뜬다.</li>
