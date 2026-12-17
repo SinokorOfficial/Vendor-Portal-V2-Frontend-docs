@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#remark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        운임 관리 Remark 칸을 왼쪽 정렬한다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cfs-pr-417" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2011,6 +2022,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#remark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        운임 관리 Remark 칸을 왼쪽 정렬한다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cfs-pr-417" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2494,6 +2516,11 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="remark">운임 관리 Remark 칸을 왼쪽 정렬한다 (핫픽스)<a class="headerlink" href="#remark" title="Permanent link">&para;</a></h2>
+<ul>
+<li>운임 관리(<code>FdsFeederageMgt</code>) 그리드의 Remark 칸을 가운데 정렬에서 왼쪽 정렬로 바꿨다.</li>
+<li>part B/L 커미션 줄은 Remark 끝에 <code>[PART of &lt;본 오더 번호&gt;]</code> 가 붙어 다른 줄보다 길다(DB 쪽 <code>PKG_FDS.SP_GET_FRT</code> 변경). 가운데 정렬이면 줄마다 시작 위치가 달라 읽기 어려웠다.</li>
+</ul>
 <h2 id="cfs-pr-417">CFS 주문 — 접수/취소 버튼 값이 다음 저장에 남지 않게 (PR #417)<a class="headerlink" href="#cfs-pr-417" title="Permanent link">&para;</a></h2>
 <ul>
 <li>주문 목록의 접수/취소 버튼은 화면에 접수 값(<code>recieveYn</code>)을 남기고 저장을 부른다. 이 값이 비워지지 않아, 다음에 상단 저장 버튼을 누르면 같은 접수나 취소가 다시 실렸다.</li>
