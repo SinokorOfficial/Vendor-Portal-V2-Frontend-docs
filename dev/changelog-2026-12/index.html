@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-418" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 관리 상세에 등록일과 수정일을 보인다 (PR #418)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remark" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2022,6 +2033,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#pr-418" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 관리 상세에 등록일과 수정일을 보인다 (PR #418)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remark" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2516,6 +2538,12 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="pr-418">사용자 관리 상세에 등록일과 수정일을 보인다 (PR #418)<a class="headerlink" href="#pr-418" title="Permanent link">&para;</a></h2>
+<ul>
+<li>사용자 관리(<code>CmsUserMgt</code>) 사용자 상세의 유저 구분 오른쪽 빈 칸에 등록일과 수정일을 <code>등록일 / 수정일</code> 한 칸으로 보인다(읽기 전용). 라벨은 기존 다국어 키 <code>REG_TM</code>, <code>UDT_TM</code> 을 이어 붙였다.</li>
+<li>이 줄은 원래 ADMIN 역할에게만 보이는 줄이라 등록일과 수정일도 ADMIN 만 본다.</li>
+<li>값은 백엔드 PR #370 이 상세 조회에 더한 <code>REG_TM</code>, <code>UDT_TM</code> 이다. 백엔드가 먼저 배포돼야 값이 나오고, 그 전에는 빈칸이다.</li>
+</ul>
 <h2 id="remark">운임 관리 Remark 칸을 왼쪽 정렬한다 (핫픽스)<a class="headerlink" href="#remark" title="Permanent link">&para;</a></h2>
 <ul>
 <li>운임 관리(<code>FdsFeederageMgt</code>) 그리드의 Remark 칸을 가운데 정렬에서 왼쪽 정렬로 바꿨다.</li>
