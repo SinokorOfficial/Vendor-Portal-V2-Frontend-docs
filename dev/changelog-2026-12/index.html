@@ -1356,6 +1356,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 관리 등록일 / 수정일을 글자로만 보인다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ier-oer-bkno-pr-420" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1587,7 +1598,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         이미지 뷰어 메인 사진이 창 크기에 맞춰 가운데에 놓인다 (핫픽스)
@@ -1609,7 +1620,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         관측성 화면 기간을 직접 지정으로 바꿀 때 바로 조회하지 않는다 (핫픽스)
@@ -1774,7 +1785,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)
@@ -2066,6 +2077,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 관리 등록일 / 수정일을 글자로만 보인다 (핫픽스)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ier-oer-bkno-pr-420" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2297,7 +2319,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         이미지 뷰어 메인 사진이 창 크기에 맞춰 가운데에 놓인다 (핫픽스)
@@ -2319,7 +2341,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         관측성 화면 기간을 직접 지정으로 바꿀 때 바로 조회하지 않는다 (핫픽스)
@@ -2484,7 +2506,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)
@@ -2604,6 +2626,10 @@
 
 
 <h1 id="2026-12">2026-12 변경 이력<a class="headerlink" href="#2026-12" title="Permanent link">&para;</a></h1>
+<h2 id="_1">사용자 관리 등록일 / 수정일을 글자로만 보인다 (핫픽스)<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul>
+<li>사용자 관리(<code>CmsUserMgt</code>) 사용자 상세의 등록일 / 수정일을 읽기 전용 입력칸에서 칸 안의 글자로 바꿨다. 고칠 수 없는 값이라 입력칸처럼 보일 필요가 없다.</li>
+</ul>
 <h2 id="ier-oer-bkno-pr-420">컨테이너 무브 저장에서 IER, OER 은 BKNO 를 필수로 보지 않는다 (PR #420)<a class="headerlink" href="#ier-oer-bkno-pr-420" title="Permanent link">&para;</a></h2>
 <ul>
 <li>컨테이너 무브(<code>MvsCntrMove</code>) 저장 검사에서 BKNO 를 공통 필수 목록(<code>validateColumns</code>)에서 뺐다. 대신 새로 넣거나 고친 행 가운데 무브 코드가 IER, OER 이 아닌데 BKNO 가 비면 같은 문구(MSG000017)로 막는다. 무브 코드는 대문자로 바꿔 비교한다.</li>
@@ -2823,7 +2849,7 @@
 <li>전역 스타일이 html 세로 스크롤바를 늘 켜 둬서 창 오른쪽에 빈 스크롤바 칸이 보였다. 이 팝업에서만 끈다.</li>
 <li>시험: 실브라우저에서 1235×989, 1920×1080, 1366×768 로 쟀다. 큰 사진은 위 44px, 사진과 썸네일 사이 16px, 화살표가 사진 세로 가운데와 1px 이내, 스크롤 없음. 화살표를 다음 두 번, 이전 한 번 눌러 "2 / 7" 이 되는 것을 확인했다.</li>
 </ul>
-<h2 id="_1">이미지 뷰어 메인 사진이 창 크기에 맞춰 가운데에 놓인다 (핫픽스)<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<h2 id="_2">이미지 뷰어 메인 사진이 창 크기에 맞춰 가운데에 놓인다 (핫픽스)<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <ul>
 <li>이미지 뷰어 팝업(<code>CmsImageCarouselPopup</code>)의 메인 사진 영역이 800px 로 고정돼 있었다(레거시 값). 큰 창에서는 사진이 위쪽에 몰리고 아래가 비었고(2560×1300 에서 아래 403px), 작은 창에서는 사진 아래가 썸네일 바에 가리고 스크롤이 생겼다(1366×768 에서 129px).</li>
 <li><code>ImageCarousel</code> 의 캐러셀과 사진 상자 높이를 창 높이에서 썸네일 바(약 116px)를 뺀 값으로 바꿨다. 사진은 썸네일 바 위 공간의 가운데에 놓이고 창 크기를 바꾸면 바로 따라 커지고 작아진다. 원본보다 크게 늘리지는 않는다.</li>
@@ -2833,7 +2859,7 @@
 <p>견적 화면(<code>CrsEstimate</code>)과 승인 화면(<code>CrsEstApproval</code>)의 DUP 칸이 한성(HSLI)에서만 중복이 아닌 행에 <code>N</code> 을 보였다.</p>
 <p><strong>왜</strong> — DUP 값은 선사별 중복검사 함수(<code>CHK_REPAIR_DUPLICATION</code>)가 준다. 중복이 아닐 때 HSLI 함수는 <code>'N'</code> 을, SNKO 와 HALK 함수는 빈 값을 준다. 화면은 <code>'Y'</code> 면 ✔ 를, 아니면 받은 값을 그대로 냈다. 레거시 화면도 같은 코드였다.</p>
 <p><strong>바꾼 것</strong> — 두 화면 모두 <code>'Y'</code> 일 때만 ✔ 를 내고 그 밖에는 비운다. 툴팁도 <code>'Y'</code> 일 때만 낸다. 함수와 조회 결과는 건드리지 않았다.</p>
-<h2 id="_2">관측성 화면 기간을 직접 지정으로 바꿀 때 바로 조회하지 않는다 (핫픽스)<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h2 id="_3">관측성 화면 기간을 직접 지정으로 바꿀 때 바로 조회하지 않는다 (핫픽스)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <ul>
 <li>관측성 화면(<code>CmsAzureLog</code>)의 기간 선택에서 "직접 지정" 을 고르는 순간 최근 7일로 조회가 돌았다. 조회가 끝난 뒤 날짜를 다시 골라 한 번 더 조회해야 했다.</li>
 <li>이제 직접 지정을 고르면 날짜 칸만 나타나고, 비어 있으면 최근 7일로 채워 둔다. 날짜를 고르고 [조회] 나 Enter 로 조회한다. 이미 고른 날짜는 덮어쓰지 않는다.</li>
@@ -3009,7 +3035,7 @@
 </li>
 <li>시험: <code>util/http/__tests__/screenLoading.spec.ts</code> 8건. 내리는 처리를 빼면 6건이 실패한다.</li>
 </ul>
-<h2 id="_3">새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h2 id="_4">새로고침 직후 첫 화면 이동에서 받는 화면이 조회하지 못하던 것을 고친다 (핫픽스)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
 <ul>
 <li>증상: 우클릭 등으로 다른 화면을 열 때(<code>sendPageArgs</code>), 새로고침 직후 첫 이동에서만 받는 화면이 넘겨받은 조건으로 조회하지 않았다. 두 번째 이동부터는 정상이었다. JWT 토큰 관리와 외부 API 관리 사이 이동에서 발견했고, 오더 관리와 운임 관리 사이 등 다른 화면 간 이동도 같다.</li>
 <li>원인: 화면 간 이동은 홈을 거쳐 간다. 새로고침 뒤에는 홈 대시보드가 이때 처음 만들어지는데, 대시보드에 든 공지 화면(<code>MdmNotice</code>)이 받는 화면과 같은 순간에 만들어지며 받는 화면의 메뉴를 자기 메뉴로 잡는다. 그 화면이 받는 화면 앞으로 온 인자를 먼저 꺼내 버려서, 받는 화면의 <code>onReceiveArgs</code> 가 불리지 않았다.</li>
