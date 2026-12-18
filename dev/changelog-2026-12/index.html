@@ -1367,6 +1367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#eqmv-haulier-pr-423" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EQMV 업체의 운송사 코드는 사용자 관리에서 넣고, 컨테이너 무브의 Haulier 는 그 값으로 저장된다 (PR #423)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ier-oer-bkno-pr-420" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2099,6 +2110,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#eqmv-haulier-pr-423" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EQMV 업체의 운송사 코드는 사용자 관리에서 넣고, 컨테이너 무브의 Haulier 는 그 값으로 저장된다 (PR #423)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ier-oer-bkno-pr-420" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2651,6 +2673,17 @@
 <h2 id="_1">사용자 관리 등록일 / 수정일을 글자로만 보인다 (핫픽스)<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <ul>
 <li>사용자 관리(<code>CmsUserMgt</code>) 사용자 상세의 등록일 / 수정일을 읽기 전용 입력칸에서 칸 안의 글자로 바꿨다. 고칠 수 없는 값이라 입력칸처럼 보일 필요가 없다.</li>
+</ul>
+<h2 id="eqmv-haulier-pr-423">EQMV 업체의 운송사 코드는 사용자 관리에서 넣고, 컨테이너 무브의 Haulier 는 그 값으로 저장된다 (PR #423)<a class="headerlink" href="#eqmv-haulier-pr-423" title="Permanent link">&para;</a></h2>
+<ul>
+<li>사용자 관리(<code>CmsUserMgt</code>) 회사 탭의 거래처코드 칸은, 사용자 회사가 <code>EQMV</code>(컨테이너 무브 업체)면 팝업 없는 글자 편집기다. 대문자로 들어간다. 그 밖의 회사는 지금처럼 팝업(REPAIR 는 수리 업체, 나머지는 거래처)이다.</li>
+<li>코드박스 편집기는 셀을 벗어날 때 코드를 조회해 거래처 마스터에 없는 값을 지운다. 그래서 운송사 코드가 남지 않았다.</li>
+<li>열 하나에서 행마다 편집기를 고르려고 <code>cellEditorSelector</code> 와 그리드 <code>frameworkComponents</code> 등록을 쓴다(ag-grid 25 는 선택기가 이름으로 등록한 편집기만 고른다).</li>
+<li>EQMV 는 8자까지만 입력된다(편집기 maxLength). 그리드에 바로 붙여넣은 값은 8자를 넘으면 비운다. 이 값이 컨테이너 무브 저장(<code>PKG_MVS.SP_SET_CNTR_MV</code> 의 <code>p_cust_cd</code>)에서 <code>HAULIER_CD</code>(8 BYTE)로 들어가고(넘으면 ORA-12899 로 저장 전체가 실패), 선사 운송사 코드도 8자다. 그 밖의 회사는 칸 길이 10 BYTE 를 넘으면 비운다.</li>
+<li>머리글 툴팁 문구를 바꿨다: "일반적으로 포탈 거래처 코드 / Repair : 포탈에서 등록한 COMPANY_CD / EQMV : 운송사 코드 (T_WEB_EQ_01.HAULIER_CD)"(줄마다 개행).</li>
+<li>컨테이너 무브(<code>MvsCntrMove</code>)의 Haulier 칸은 보기만 한다. <code>.100</code> 과 <code>.3</code> 의 <code>SP_SET_CNTR_MV</code> 가 이제 그리드 값 대신 <code>p_cust_cd</code>(지금 고른 선사 줄의 운송사 코드)를 <code>HAULIER</code>, <code>HAULIER_CD</code> 에 넣기 때문이다.</li>
+<li>저장 전 Haulier 8바이트 검사를 뺐다.</li>
+<li>엑셀에서 붙여넣을 때 6번째 열(Haulier)은 받지 않는다. 템플릿 열 순서(7열)는 그대로다.</li>
 </ul>
 <h2 id="ier-oer-bkno-pr-420">컨테이너 무브 저장에서 IER, OER 은 BKNO 를 필수로 보지 않는다 (PR #420)<a class="headerlink" href="#ier-oer-bkno-pr-420" title="Permanent link">&para;</a></h2>
 <ul>
