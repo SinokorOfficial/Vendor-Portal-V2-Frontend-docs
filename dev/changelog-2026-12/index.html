@@ -1389,6 +1389,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#bl-3-pr-422" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        견적 화면 목록 조회는 컨테이너번호, B/L 이 없으면 기간을 3개월까지만 받는다 (PR #422)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-418" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2110,6 +2121,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#bl-3-pr-422" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        견적 화면 목록 조회는 컨테이너번호, B/L 이 없으면 기간을 3개월까지만 받는다 (PR #422)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pr-418" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2641,6 +2663,13 @@
 <li>EIR Response Log(<code>EirResponseLog</code>)의 관리자 전용 SEARCH AT SIPG 탭(B/L 을 붙여넣어 SIPG 에서 EIR 정보를 조회하던 탭)을 지웠다. 쓰지 않는다.</li>
 <li>그 탭만 쓰던 그리드, 결과 칸, 클립보드 붙여넣기 처리, 조회 함수와 import 두 개(<code>AgSelectBoxEditor</code>, <code>useUiStore</code>)도 함께 지웠다. LOG, TOKEN 탭은 그대로다.</li>
 <li>이 탭이 부르던 백엔드 <code>POST /api/eir/getEirInfo</code> 는 백엔드 PR #371 에서 지운다.</li>
+</ul>
+<h2 id="bl-3-pr-422">견적 화면 목록 조회는 컨테이너번호, B/L 이 없으면 기간을 3개월까지만 받는다 (PR #422)<a class="headerlink" href="#bl-3-pr-422" title="Permanent link">&para;</a></h2>
+<ul>
+<li>수리 견적(<code>CrsEstimate</code>) 조회 검사에 상한을 넣었다. 컨테이너번호와 B/L 이 둘 다 비어 있는데 To 가 From 에 3개월을 더한 날보다 늦으면, 기존 문구 MSG000023(검색기간은 {0} 개월을 넘길 수 없습니다)을 띄우고 조회하지 않는다.</li>
+<li>3개월 계산은 새 <code>DateUtil.isOverMonths(from, to, months)</code> 가 한다. js-joda <code>plusMonths</code> 라 그 달에 없는 날이면 말일로 맞추며(11-30 + 3개월 = 02-28), 서버(백엔드 PR #373)와 같은 기준이다. LocalDate, Date, 'YYYYMMDD' 문자열이 섞여도 된다.</li>
+<li>컨테이너번호나 B/L 을 넣은 조회는 기간을 제한하지 않는다. 기간이 길어도 빠르고 지난 이력을 찾는 데 쓰인다.</li>
+<li>매뉴얼 견적서 관리 표에 '조회 기간' 줄을 넣었다(한국어, 영어, 중국어).</li>
 </ul>
 <h2 id="pr-418">사용자 관리 상세에 등록일과 수정일을 보인다 (PR #418)<a class="headerlink" href="#pr-418" title="Permanent link">&para;</a></h2>
 <ul>
