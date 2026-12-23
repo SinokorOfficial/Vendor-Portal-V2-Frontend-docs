@@ -1,0 +1,3567 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Vite 5 + Vue 3 프론트엔드 개발자 기술 문서 (자동 생성 레퍼런스 포함)">
+      
+      
+      
+        <link rel="canonical" href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/dev/troubleshooting/">
+      
+      
+        <link rel="prev" href="../reference/stores/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>트러블슈팅 - Partner Portal · 개발자 문서</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pretendard:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Pretendard";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="Partner Portal · 개발자 문서" class="md-header__button md-logo" aria-label="Partner Portal · 개발자 문서" data-md-component="logo">
+      
+  <img src="../assets/favicon.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Partner Portal · 개발자 문서
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              트러블슈팅
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="green"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="green"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/SinokorOfficial/Vendor-Portal-V2-Frontend" title="저장소로 이동" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Vendor-Portal-V2-Frontend
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  개요
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../build-deploy/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  시작하기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../architecture/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  시스템
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../screen-pattern/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  화면 개발
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../reference/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  자동 추출 레퍼런스
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  운영·트러블슈팅
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  사용자 매뉴얼 ↗
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Partner Portal · 개발자 문서" class="md-nav__button md-logo" aria-label="Partner Portal · 개발자 문서" data-md-component="logo">
+      
+  <img src="../assets/favicon.svg" alt="logo">
+
+    </a>
+    Partner Portal · 개발자 문서
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/SinokorOfficial/Vendor-Portal-V2-Frontend" title="저장소로 이동" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Vendor-Portal-V2-Frontend
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    개요
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시작하기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    시작하기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build-deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    빌드 · 배포 · 환경변수
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시스템
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    시스템
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    아키텍처
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    라우팅
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    코드 컨벤션
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../auth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인증 / 로그인
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 개발
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    화면 개발
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../screen-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 작성 패턴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 컴포넌트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    상태 관리 (Pinia)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../http-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HTTP / API 연동
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    자동 추출 레퍼런스
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    자동 추출 레퍼런스
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/screens/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 인벤토리
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/routes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    라우트 표
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 컴포넌트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/stores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pinia 스토어
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    운영·트러블슈팅
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    운영·트러블슈팅
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    트러블슈팅
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    트러블슈팅
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-html-cmshtmlreportpopup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 리포트 HTML 뷰어 (CmsHtmlReportPopup)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 리포트 HTML 뷰어 (CmsHtmlReportPopup)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 항목이 많아지면 행이 페이지 경계에서 잘리거나 빈 영역으로 흘러넘침
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 마지막(합계) 페이지에 큰 빈 공간이 생기고 페이지가 밀림
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 인쇄 시 배경색 누락·머리글/바닥글·빈 페이지
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-grand-total-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 GRAND TOTAL/합계가 마지막 페이지에서만 비거나 0
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ebtn-egridbtn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 공통 버튼 (EBtn / EGridBtn)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 공통 버튼 (EBtn / EGridBtn)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-excel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 아이콘 전용 버튼(+/−, excel 등)의 아이콘이 오른쪽으로 치우침
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-adddelete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 그리드 add/delete 버튼 색·너비 통일
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-edialog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 팝업 (EDialog)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 팝업 (EDialog)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 팝업 영역 밖(딤 배경) 클릭으로 닫기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-persistent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 닫을 수 없는 팝업 (persistent)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-devextreme-scheduler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 대시보드 캘린더 (DevExtreme Scheduler)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 대시보드 캘린더 (DevExtreme Scheduler)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 오늘 날짜가 잘 안 보임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 캘린더 높이를 영역 100%로
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-wsl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. WSL 개발 환경
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ag-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. ag-grid 셀 렌더러/에디터 (격리 앱 컨텍스트)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. ag-grid 셀 렌더러/에디터 (격리 앱 컨텍스트)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-failed-to-resolve-component-dx-thislang-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 셀에서 Failed to resolve component: dx-* / this.$lang is not a function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-mountunmount-queryselectorallselect-of-null" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 셀 에디터 mount/unmount 타이밍 크래시 (querySelectorAll/.select() of null)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 편집 시 입력창이 셀 안에서 "떠 보임" / 높이 어긋남
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-agedateboxeditor-paramsnewvaluereplace-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 날짜 셀 에디터(AgEDateBoxEditor) — params.newValue.replace is not a function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 데이터 재로드 후에도 이전 셀 범위 선택이 남음
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-spa-stale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 배포 후 화면 "먹통" (SPA stale 청크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-cspcontent-security-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. CSP(Content-Security-Policy)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-self-hosted-windows-azure-cli-cp949" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. self-hosted Windows 러너 배포 (Azure CLI cp949 인코딩)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. self-hosted Windows 러너 배포 (Azure CLI cp949 인코딩)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-az-acr-build-unicodeencodeerror-cp949-codec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 az acr build 가 UnicodeEncodeError: 'cp949' codec 로 실패
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-ciymldocs-deployyml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 ci.yml·docs-deploy.yml 은 아직 스텁
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-home-activetabmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Home 탭에 이전 화면 버튼 잔존 (activeTabMap)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-eir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. EIR 전송 화면 중복 전송 (재진입 가드)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-devextreme-dx-tag-box-v-model-vue3-2026-10-07" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. DevExtreme 태그박스(dx-tag-box) v-model 미동기화 (Vue3) — 2026-10-07 근본 수정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. DevExtreme 태그박스(dx-tag-box) v-model 미동기화 (Vue3) — 2026-10-07 근본 수정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-freight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 선택 태그가 표시 안 되거나, 태그를 빼고 조회하면 "FREIGHT 필수"/크래시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-cmsimagecarouselpopup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. 이미지 뷰어 팝업 (CmsImageCarouselPopup)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. 이미지 뷰어 팝업 (CmsImageCarouselPopup)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1 팝업의 방문 로그
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2 팝업 배경이 흰색 (레거시는 검정)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-ag-grid-hhmm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. ag-grid 시간(HHMM) 셀 — 재편집 시 입력 막힘
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-nginx-resolver-aca-internal-fqdn-app-unavailable-404" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. nginx resolver — ACA .internal FQDN "App Unavailable" 404
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-dxchart-400px" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. DxChart — 마운트 타이밍에 크기를 못 읽으면 400px 로 굳음
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-401-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. 미인증 진입 시 401 3건 — 부트스트랩 병렬 발사 (관측 데이터 해석 주의)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-e-html-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. e-html-editor — 읽기 전용인데 툴바가 그대로 보임
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-html" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19. HTML 리포트 인쇄 — 푸터가 다음 장으로 밀리거나 합계블록과 겹침
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20-500-stringindexoutofboundsexception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20. 날짜를 덜 입력하고 조회·저장하면 500 (StringIndexOutOfBoundsException)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-formdata-axiospost" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        21. FormData 를 $axios.post 로 보내면 본문이 {} 로 사라진다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-0px-e-table-colgroup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        22. 검색조건 칸이 0px 로 붕괴하거나 라벨이 화면 한가운데로 밀린다 (.e-table colgroup)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-ag-grid-v-else-setitems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        23. ag-grid 어댑터 — v-else 로 안 그려진 그리드엔 setItems 가 안 먹는다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        24. 엑셀 내보내기 — 긴 숫자문자열이 지수표기로 깨지고, 체크박스 열이 빈 칸으로 나온다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-keep-alive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        25. 멀티탭 keep-alive — 탭을 닫는 순간 화면 전체가 백지가 된다 (유령 재마운트)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26-dev" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        26. 팝업을 열었을 뿐인데 화면이 통째로 리로드된다 (dev 한정)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#27-selectfilelist-union" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        27. 첨부 목록에 레거시 문서가 안 보인다 (selectFileList UNION 분기)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#28-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        28. 메시지 줄바꿈이 \n 글자 그대로 보인다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#29-chk-true" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        29. 체크박스 컬럼(chk: true)의 체크박스가 왼쪽으로 치우친다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#30-504-nginx-proxy_read_timeout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        30. "저장은 됐는데 화면은 실패(504)" — nginx proxy_read_timeout
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#31-upper-case-err-err" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        31. upper-case 인데 소문자가 섞여 전송된다 (ERR 로 보이는데 ERr 이 나감)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        32. 리포트 PDF 만 레이아웃이 무너진다 (화면 뷰어는 멀쩡) — 운영에서만
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-no" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        33. 리포트 행 번호(No.)가 페이지 경계에서 겹치거나 건너뛴다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        34. 배포 후에도 옛 탭이 옛 코드로 저장한다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-0-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        35. 셀 값을 0 으로 바꾸거나 0 을 지운 수정이 저장되지 않는다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-setfocusedcellbyrowindex-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        36. 잘못된 값 입력 뒤 포커스를 옮기다 setFocusedCellByRowIndex is not a function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        37. 검색 기간 자동 맞춤이 엉뚱하게 동작하거나 아예 안 된다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-playwright" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        38. 로그인한 상태로 화면 동작을 브라우저에서 확인하기 (Playwright)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#39-ora-06502" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        39. 화면에서는 못 넣는 값으로 저장이 ORA-06502 로 실패한다 (그리드 붙여넣기)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    사용자 매뉴얼 ↗
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-html-cmshtmlreportpopup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 리포트 HTML 뷰어 (CmsHtmlReportPopup)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 리포트 HTML 뷰어 (CmsHtmlReportPopup)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 항목이 많아지면 행이 페이지 경계에서 잘리거나 빈 영역으로 흘러넘침
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 마지막(합계) 페이지에 큰 빈 공간이 생기고 페이지가 밀림
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 인쇄 시 배경색 누락·머리글/바닥글·빈 페이지
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-grand-total-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 GRAND TOTAL/합계가 마지막 페이지에서만 비거나 0
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ebtn-egridbtn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 공통 버튼 (EBtn / EGridBtn)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 공통 버튼 (EBtn / EGridBtn)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-excel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 아이콘 전용 버튼(+/−, excel 등)의 아이콘이 오른쪽으로 치우침
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-adddelete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 그리드 add/delete 버튼 색·너비 통일
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-edialog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 팝업 (EDialog)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 팝업 (EDialog)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 팝업 영역 밖(딤 배경) 클릭으로 닫기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-persistent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 닫을 수 없는 팝업 (persistent)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-devextreme-scheduler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 대시보드 캘린더 (DevExtreme Scheduler)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 대시보드 캘린더 (DevExtreme Scheduler)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 오늘 날짜가 잘 안 보임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 캘린더 높이를 영역 100%로
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-wsl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. WSL 개발 환경
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ag-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. ag-grid 셀 렌더러/에디터 (격리 앱 컨텍스트)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. ag-grid 셀 렌더러/에디터 (격리 앱 컨텍스트)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-failed-to-resolve-component-dx-thislang-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 셀에서 Failed to resolve component: dx-* / this.$lang is not a function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-mountunmount-queryselectorallselect-of-null" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 셀 에디터 mount/unmount 타이밍 크래시 (querySelectorAll/.select() of null)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 편집 시 입력창이 셀 안에서 "떠 보임" / 높이 어긋남
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-agedateboxeditor-paramsnewvaluereplace-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 날짜 셀 에디터(AgEDateBoxEditor) — params.newValue.replace is not a function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 데이터 재로드 후에도 이전 셀 범위 선택이 남음
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-spa-stale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 배포 후 화면 "먹통" (SPA stale 청크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-cspcontent-security-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. CSP(Content-Security-Policy)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-self-hosted-windows-azure-cli-cp949" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. self-hosted Windows 러너 배포 (Azure CLI cp949 인코딩)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. self-hosted Windows 러너 배포 (Azure CLI cp949 인코딩)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-az-acr-build-unicodeencodeerror-cp949-codec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 az acr build 가 UnicodeEncodeError: 'cp949' codec 로 실패
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-ciymldocs-deployyml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 ci.yml·docs-deploy.yml 은 아직 스텁
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-home-activetabmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Home 탭에 이전 화면 버튼 잔존 (activeTabMap)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-eir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. EIR 전송 화면 중복 전송 (재진입 가드)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-devextreme-dx-tag-box-v-model-vue3-2026-10-07" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. DevExtreme 태그박스(dx-tag-box) v-model 미동기화 (Vue3) — 2026-10-07 근본 수정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. DevExtreme 태그박스(dx-tag-box) v-model 미동기화 (Vue3) — 2026-10-07 근본 수정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-freight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 선택 태그가 표시 안 되거나, 태그를 빼고 조회하면 "FREIGHT 필수"/크래시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-cmsimagecarouselpopup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. 이미지 뷰어 팝업 (CmsImageCarouselPopup)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. 이미지 뷰어 팝업 (CmsImageCarouselPopup)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1 팝업의 방문 로그
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2 팝업 배경이 흰색 (레거시는 검정)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-ag-grid-hhmm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. ag-grid 시간(HHMM) 셀 — 재편집 시 입력 막힘
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-nginx-resolver-aca-internal-fqdn-app-unavailable-404" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. nginx resolver — ACA .internal FQDN "App Unavailable" 404
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-dxchart-400px" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. DxChart — 마운트 타이밍에 크기를 못 읽으면 400px 로 굳음
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-401-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. 미인증 진입 시 401 3건 — 부트스트랩 병렬 발사 (관측 데이터 해석 주의)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-e-html-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. e-html-editor — 읽기 전용인데 툴바가 그대로 보임
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-html" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19. HTML 리포트 인쇄 — 푸터가 다음 장으로 밀리거나 합계블록과 겹침
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20-500-stringindexoutofboundsexception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20. 날짜를 덜 입력하고 조회·저장하면 500 (StringIndexOutOfBoundsException)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-formdata-axiospost" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        21. FormData 를 $axios.post 로 보내면 본문이 {} 로 사라진다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-0px-e-table-colgroup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        22. 검색조건 칸이 0px 로 붕괴하거나 라벨이 화면 한가운데로 밀린다 (.e-table colgroup)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-ag-grid-v-else-setitems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        23. ag-grid 어댑터 — v-else 로 안 그려진 그리드엔 setItems 가 안 먹는다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        24. 엑셀 내보내기 — 긴 숫자문자열이 지수표기로 깨지고, 체크박스 열이 빈 칸으로 나온다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-keep-alive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        25. 멀티탭 keep-alive — 탭을 닫는 순간 화면 전체가 백지가 된다 (유령 재마운트)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26-dev" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        26. 팝업을 열었을 뿐인데 화면이 통째로 리로드된다 (dev 한정)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#27-selectfilelist-union" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        27. 첨부 목록에 레거시 문서가 안 보인다 (selectFileList UNION 분기)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#28-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        28. 메시지 줄바꿈이 \n 글자 그대로 보인다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#29-chk-true" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        29. 체크박스 컬럼(chk: true)의 체크박스가 왼쪽으로 치우친다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#30-504-nginx-proxy_read_timeout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        30. "저장은 됐는데 화면은 실패(504)" — nginx proxy_read_timeout
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#31-upper-case-err-err" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        31. upper-case 인데 소문자가 섞여 전송된다 (ERR 로 보이는데 ERr 이 나감)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        32. 리포트 PDF 만 레이아웃이 무너진다 (화면 뷰어는 멀쩡) — 운영에서만
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-no" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        33. 리포트 행 번호(No.)가 페이지 경계에서 겹치거나 건너뛴다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        34. 배포 후에도 옛 탭이 옛 코드로 저장한다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-0-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        35. 셀 값을 0 으로 바꾸거나 0 을 지운 수정이 저장되지 않는다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-setfocusedcellbyrowindex-is-not-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        36. 잘못된 값 입력 뒤 포커스를 옮기다 setFocusedCellByRowIndex is not a function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        37. 검색 기간 자동 맞춤이 엉뚱하게 동작하거나 아예 안 된다
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-playwright" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        38. 로그인한 상태로 화면 동작을 브라우저에서 확인하기 (Playwright)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#39-ora-06502" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        39. 화면에서는 못 넣는 값으로 저장이 ORA-06502 로 실패한다 (그리드 붙여넣기)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    개요
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    운영·트러블슈팅
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">트러블슈팅<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p>프론트(Vite·Vue 3) 개발/이관 중 <strong>드러나 해결한 문제들</strong>을 모은다. 각 항목은 <strong>증상 → 원인 → 해결 → 근거(파일)</strong> 형식. 새 문제는 영역별 섹션에 같은 형식으로 추가한다.</p>
+<hr />
+<h2 id="1-html-cmshtmlreportpopup">1. 리포트 HTML 뷰어 (<code>CmsHtmlReportPopup</code>)<a class="headerlink" href="#1-html-cmshtmlreportpopup" title="Permanent link">&para;</a></h2>
+<p>DevExpress(.NET 리포트 서버, Windows 전용 → Azure Linux 이전 불가) 의존을 없애려고 리포트를 자체 HTML/CSS 뷰어로 이식하며 겪은 문제들. <strong>2026-09-15 로 DevExpress 잔재는 전량 제거됐고(PR #200) HTML 뷰어가 유일한 리포트 경로다.</strong> 공통 셸 = <code>src/pages/cms/popup/CmsHtmlReportPopup/index.vue</code>, 리포트별 레이아웃 = <code>CmsHtmlReportPopup/reports/&lt;Report&gt;.vue</code>.</p>
+<h3 id="11">1.1 항목이 많아지면 행이 페이지 경계에서 잘리거나 빈 영역으로 흘러넘침<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 견적 상세처럼 라인아이템이 많은 리포트에서, 페이지 경계에 걸린 행이 반쯤 잘리거나 행들이 회색 캔버스 배경으로 흘러넘쳐 레이아웃이 깨짐.</li>
+<li><strong>원인</strong>: "페이지당 고정 행수(<code>rowsPerPage</code>)"로 분할했는데, 라인아이템이 코드+의미를 위아래로 쌓는 구조라 <strong>행 높이가 제각각</strong>. 키 큰 행이 몰린 페이지가 A4 가용 높이를 초과.</li>
+<li><strong>해결</strong>: 고정 행수 → <strong>실제 높이 누적 분할</strong>. 측정 패스에서 전체 행을 한 페이지에 렌더해 각 <code>tr</code> 실제 높이를 재고, 누적 높이가 가용 높이(297−24mm − 헤더 − 푸터)를 넘기 직전까지만 한 페이지에 담는다(<code>computePages</code>). 인쇄 안전장치로 <code>tr { page-break-inside: avoid }</code>.</li>
+<li><strong>근거</strong>: <code>CmsHtmlReportPopup/index.vue</code> <code>computePages()</code> / <code>pages</code> computed.</li>
+</ul>
+<h3 id="12">1.2 마지막(합계) 페이지에 큰 빈 공간이 생기고 페이지가 밀림<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 짧은 리포트에서 푸터 위로 큰 여백, 또는 합계 블록이 다음 페이지로 밀림.</li>
+<li><strong>원인</strong>: 푸터 <code>margin-top: auto</code> 가 푸터를 페이지 바닥으로 밀어 큰 갭 생성 + 자동 분할 측정이 <code>root.bottom</code> 기준이라 <strong>푸터 아래 빈 공간까지 합계 블록 높이로 오측정</strong>.</li>
+<li><strong>해결</strong>: 리포트 컴포넌트 푸터의 <code>margin-top: auto</code> 제거(내용 바로 뒤 배치) + 합계 블록 높이를 <code>footer.top − tbody.bottom</code> 으로 측정.</li>
+<li><strong>근거</strong>: <code>reports/*.vue</code> 의 <code>.*-foot</code>, <code>computePages()</code> 의 <code>grandPx</code>.</li>
+</ul>
+<h3 id="13">1.3 인쇄 시 배경색 누락·머리글/바닥글·빈 페이지<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 인쇄/PDF에서 회색 표 헤더·합계행 배경이 빠지고, 좌하단에 URL·날짜 자동 바닥글, "한 장 걸러 빈 페이지".</li>
+<li><strong>원인</strong>: 브라우저 인쇄 기본 동작(배경 생략·여백에 머리글/바닥글·<code>min-height:297mm</code> 초과분 흘림·이중 page-break).</li>
+<li><strong>해결</strong>: 인쇄 iframe CSS — <code>* { print-color-adjust: exact }</code>, <code>@page { size:A4; margin:0 }</code> + 여백은 <code>.hr-page padding</code>, 인쇄 시 <code>height:auto/min-height:0</code>, page-break는 <code>page-break-after</code> 하나만.</li>
+<li><strong>근거</strong>: <code>CmsHtmlReportPopup/index.vue</code> <code>nativePrint()</code> 주입 스타일.</li>
+</ul>
+<h3 id="14-grand-total-0">1.4 GRAND TOTAL/합계가 마지막 페이지에서만 비거나 0<a class="headerlink" href="#14-grand-total-0" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 목록/상세 리포트의 전체 합계가 비어 보임.</li>
+<li><strong>원인</strong>: 셸이 리포트 컴포넌트에 <strong>그 페이지의 행 슬라이스만</strong> 전달 → 컴포넌트가 전체 합계를 알 수 없음.</li>
+<li><strong>해결</strong>: 데이터 준비 함수(<code>setEstimateList</code>/<code>setEstimateDtl</code> 등)에서 전체 합계를 계산해 <code>MAIN.GT_*</code> 에 실어 보냄.</li>
+<li><strong>근거</strong>: 각 화면 <code>index.vue</code> 의 set* 함수.</li>
+</ul>
+<div class="admonition success">
+<p class="admonition-title">DevExpress 제거 완료 — 롤백 경로 없음 (2026-09-15, PR #200)</p>
+<p>한동안은 호출부의 <code>MENU_PATH</code> 만 <code>/cms/popup/CmsReportPopup</code>(DevExpress) ↔ <code>/cms/popup/CmsHtmlReportPopup</code>(HTML) 로 바꿔 되돌릴 수 있었으나, <strong>그 경로는 이제 없다.</strong></p>
+<p>컷오버(2026-09-08)로 옛 리포트 서버에 닿지 않게 됐고, 이후 <strong>리포트 서버 불필요가 확정</strong>돼 <code>CmsReportPopup</code> 페이지와 관련 프록시, dev 샘플 호출부를 전량 제거했다.</p>
+<p>신규 리포트 = <code>reports/</code> 에 <code>.vue</code> 1개 + 셸 <code>REPORTS</code> 레지스트리 한 줄(그대로).</p>
+</div>
+<hr />
+<h2 id="2-ebtn-egridbtn">2. 공통 버튼 (<code>EBtn</code> / <code>EGridBtn</code>)<a class="headerlink" href="#2-ebtn-egridbtn" title="Permanent link">&para;</a></h2>
+<h3 id="21-excel">2.1 아이콘 전용 버튼(+/−, excel 등)의 아이콘이 오른쪽으로 치우침<a class="headerlink" href="#21-excel" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 좁은 정사각형 아이콘 버튼에서 글자/아이콘이 가운데가 아닌 오른쪽으로 쏠림.</li>
+<li><strong>원인</strong>: <code>EGridBtn</code> 이 항상 <code>&lt;e-btn&gt;&lt;slot/&gt;&lt;/e-btn&gt;</code> 래퍼로 슬롯을 넘겨, 내용이 비어도 <code>EBtn</code> 의 <code>hasSlot</code> 이 true(빈 슬롯도 Fragment vnode로 옴) → 아이콘에 <code>ml-1</code>(좌측 마진)이 붙음.</li>
+<li><strong>해결</strong>: <code>EGridBtn</code> 이 <strong>슬롯 내용이 없으면 u-btn 에 슬롯을 아예 안 넘김</strong>(<code>v-if="hasContent"</code>) → <code>EBtn</code> 이 아이콘 전용(<code>.icon</code>, 좌우 대칭 패딩·마진0)으로 렌더해 중앙 정렬.</li>
+<li><strong>근거</strong>: <code>src/components/auto/app/EGridBtn/index.vue</code>(<code>hasContent</code>), <code>EBtn/index.vue</code>(<code>.icon</code> 클래스).</li>
+</ul>
+<h3 id="22-adddelete">2.2 그리드 add/delete 버튼 색·너비 통일<a class="headerlink" href="#22-adddelete" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>방식</strong>: <code>EGridBtn</code> 에서 <code>button-type</code> 별 기본 색을 분기 — <code>add</code> → <code>normal-line</code>, <code>delete</code> → <code>delete</code>, 그 외 → <code>grid-button</code>. 사용처에서 <code>color</code> 명시 시 그대로 우선.</li>
+<li><strong>정사각형</strong>: 슬롯이 빈 아이콘 전용 버튼(+/−, excel 등)은 너비 <code>30px</code> + <code>min-width:0</code> 로 통일. 텍스트 버튼(ATFILE 등)은 내용 폭 유지.</li>
+<li><strong>근거</strong>: <code>EGridBtn/index.vue</code> <code>propParams</code>.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">버튼 색 클래스</p>
+<p><code>&lt;e-btn color="..."&gt;</code> 는 CSS 클래스로 적용된다(예 <code>normal-line</code> = <code>src/styles/cal-theme.scss</code>, <code>delete</code> = <code>global.scss</code>). 색 목록은 <a href="../conventions/">코드 컨벤션</a> 참고.</p>
+</div>
+<hr />
+<h2 id="3-edialog">3. 팝업 (<code>EDialog</code>)<a class="headerlink" href="#3-edialog" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 팝업 영역 밖(딤 배경) 클릭으로 닫기<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>요구</strong>: X 버튼뿐 아니라 팝업 박스 밖을 클릭해도 닫히게.</li>
+<li><strong>해결</strong>: <code>EDialog</code> 는 커스텀 오버레이(<code>.e-dialog-overlay</code> &gt; <code>.e-dialog</code>) 구조. 오버레이에 <code>@click.self="closeButtonClick"</code> 추가 → 딤 영역 클릭 시 X 버튼과 동일하게 닫힘(reject). <code>.self</code> 라 팝업 내부 클릭·내부 셀렉트(별도 오버레이)는 영향 없음.</li>
+<li><strong>근거</strong>: <code>src/components/manual/app/EDialog/index.vue</code>.</li>
+</ul>
+<h3 id="32-persistent">3.2 닫을 수 없는 팝업 (<code>persistent</code>)<a class="headerlink" href="#32-persistent" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>요구</strong>: 사용자가 반드시 끝내야 하는 팝업(예: 임시 비밀번호 로그인 시 비밀번호 변경 — Infra #77)은 X·ESC·바깥 클릭으로 닫히면 안 된다.</li>
+<li><strong>해결</strong>: <code>uDialog( menuAbbr, { ..., persistent: true }, popup )</code> → <code>EDialog</code> 의 <code>persistent</code> prop. X 버튼을 숨기고, X·ESC·바깥 클릭이 모두 타는 <code>closeButtonClick</code> 에서 바로 반환한다. 팝업 안 화면이 <code>resolve</code>/<code>reject</code> 를 emit 해야만 닫힌다.</li>
+<li><strong>주의</strong>: 팝업 안 화면에 닫기 버튼이 있으면 그것까지 막아야 한다(<code>UserProfile</code> 은 저장 버튼뿐이라 해당 없음). 예: <code>EHeader</code> 의 <code>tempPwdYn</code> watch.</li>
+</ul>
+<hr />
+<h2 id="4-devextreme-scheduler">4. 대시보드 캘린더 (DevExtreme Scheduler)<a class="headerlink" href="#4-devextreme-scheduler" title="Permanent link">&para;</a></h2>
+<p>Home(<code>src/pages/index.vue</code>)은 역할별로 대시보드를 렌더한다(admin→Admin / <code>INLAND</code>→Feeder / 그 외→User). <strong>캘린더는 두 대시보드가 공유하지 않는다</strong>: <code>UserDashBoard</code> 는 공통 래퍼 <code>EScheduler</code>(<code>&lt;e-scheduler&gt;</code>), <code>FeederDashBoard</code> 는 raw <code>&lt;dx-scheduler&gt;</code> 를 직접 사용(공통 래퍼는 주석 처리). 둘 다 바탕은 DevExtreme <code>DxScheduler</code> 지만 설정은 따로 → <strong>변경은 두 곳에 각각</strong> 적용해야 한다.</p>
+<h3 id="41">4.1 오늘 날짜가 잘 안 보임<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 월간뷰에서 오늘이 어느 칸인지 표시가 약함.</li>
+<li><strong>원인</strong>: DevExtreme 기본은 오늘 셀(<code>.dx-scheduler-date-table-current-date</code>)에 <code>font-weight:700</code> 만 적용.</li>
+<li><strong>해결</strong>: 두 <code>.my-booking</code> 스타일에 오늘 셀 배경 틴트 + 날짜 숫자 색(<code>#1565c0</code>) 추가.</li>
+<li><strong>근거</strong>: <code>EScheduler/index.vue</code>, <code>FeederDashBoard/index.vue</code> 의 <code>.my-booking</code>.</li>
+</ul>
+<h3 id="42-100">4.2 캘린더 높이를 영역 100%로<a class="headerlink" href="#42-100" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 캘린더가 고정 px(User 600 / Feeder 800)로만 보임.</li>
+<li><strong>원인</strong>: 루트~컨테이너(<code>e-layout</code>)에 높이 전파가 없어 <code>height:100%</code> 가 0으로 무너짐.</li>
+<li><strong>해결</strong>: 높이 체인 수립 — <code>.user-dashboard { height:100%; display:flex; flex-direction:column }</code> → <code>.user-dashboard-bottom { flex:1; min-height:0 }</code> → <code>.bottom-left { height:100% }</code> → 스케줄러 <code>height:'100%'</code>. 상위 체인(<code>App.vue</code> <code>.shell-content</code> = <code>calc(100vh-48px)</code> → <code>tab-workspace</code> → <code>.dashboard</code> <code>height:100%</code>)이 높이를 제공.</li>
+<li><strong>근거</strong>: <code>UserDashBoard/index.vue</code>, <code>FeederDashBoard/index.vue</code>.</li>
+</ul>
+<hr />
+<h2 id="5-wsl">5. WSL 개발 환경<a class="headerlink" href="#5-wsl" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong><code>npm run dev</code> 가 WSL에서 안 됨</strong>: 스크립트가 Windows <code>set "PATH=..."</code>(cmd 문법) → WSL(zsh/bash)에서 실패. <strong>vite 직접 실행</strong>: <code>node node_modules/.bin/vite</code>(포트 4040, host <code>0.0.0.0</code> 은 <code>vite.config.ts</code> 기본값).</li>
+<li><strong>타입체크/빌드 npm 이 Windows로 해석됨</strong>: <code>node node_modules/.bin/vue-tsc --noEmit</code> 처럼 <strong>로컬 node 바이너리를 직접</strong> 호출.</li>
+<li><strong>로컬에서 Azure 백엔드로 프록시</strong>: dev 프록시 타깃은 <code>.env</code>(+<code>.env.local</code>)의 <code>API_URL</code>. <code>.env.local</code> 에 Azure 백엔드 URL을 넣으면 <code>.env</code> 의 localhost 를 덮어써 로컬 프론트 ↔ Azure 백엔드로 e2e 확인 가능.</li>
+</ul>
+<h2 id="6-ag-grid">6. ag-grid 셀 렌더러/에디터 (격리 앱 컨텍스트)<a class="headerlink" href="#6-ag-grid" title="Permanent link">&para;</a></h2>
+<p>ag-grid-vue3(25.3)는 셀 렌더러/에디터를 <strong>메인 앱과 분리된 별도 <code>createApp()</code></strong> 에 마운트한다(<code>VueComponentFactory</code>). 그래서 셀 컴포넌트는 <code>main.ts</code> 의 플러그인(Vuetify·DevExtreme 전역 컴포넌트)·전역 프로퍼티(<code>$lang</code>/<code>$dialog</code>/<code>$currency</code> 등)를 <strong>상속받지 못한다.</strong> 아래 증상은 전부 이 한 원인에서 나온다.</p>
+<h3 id="61-failed-to-resolve-component-dx-thislang-is-not-a-function">6.1 셀에서 <code>Failed to resolve component: dx-*</code> / <code>this.$lang is not a function</code><a class="headerlink" href="#61-failed-to-resolve-component-dx-thislang-is-not-a-function" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 그리드 셀 편집(예: 코드박스 컬럼) 진입 시 콘솔 <code>Failed to resolve component: dx-origin-text-box</code> → <code>Cannot read properties of null (reading 'select')</code>; 검색 팝업 클릭 시 <code>this.$lang is not a function</code>.</li>
+<li><strong>원인</strong>: 격리 셀 앱에 전역 등록(dx-* 태그·<code>$lang</code>)이 없음. 일반 화면은 정상(메인 앱 컨텍스트)이라 <strong>그리드 셀에서만</strong> 터진다.</li>
+<li><strong>해결(시스템)</strong>: <code>plugins/ag-grid-context-patch.ts</code> 가 <code>VueComponentFactory.createAndMountComponent</code> 를 몽키패치 — 두 번째 <code>createApp</code> 대신 <code>h()+render()</code> + <code>vnode.appContext = &lt;메인 앱 컨텍스트&gt;</code>(<code>imperativeMount</code> 가 캡처한 <code>sharedContext</code>) 로 렌더 → 셀이 플러그인·전역 컴포넌트·전역 프로퍼티를 모두 상속. <code>main.ts</code> 에서 <code>patchAgGridCellContext()</code> 1회 호출, 컨텍스트 미설정 시 원본 폴백. (이 <code>h()+appContext</code> 패턴은 명령형 <code>$dialog</code>(<code>imperativeMount</code>)에서 이미 검증됨.) — PR #45.</li>
+<li><strong>보조 회피(유지)</strong>: 개별 컴포넌트가 전역 태그 대신 객체를 직접 쓰는 방식도 유효 — <code>AgButtonTextBoxEditor</code>·<code>EFileTextBox</code>(2026-09-04 삭제)·<code>ECodeBox</code>(devextreme-vue <code>DxTextBox</code>/<code>DxButton</code> 로컬 등록, PR #44). 시스템 패치와 병행(방어선). ⚠️ ag-grid-vue3 업그레이드 시 몽키패치 재검증.</li>
+</ul>
+<h3 id="62-mountunmount-queryselectorallselect-of-null">6.2 셀 에디터 mount/unmount 타이밍 크래시 (<code>querySelectorAll</code>/<code>.select()</code> of null)<a class="headerlink" href="#62-mountunmount-queryselectorallselect-of-null" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: addRow / 편집 중 행삭제 시 <code>Cannot read properties of undefined (reading 'querySelectorAll')</code> 등.</li>
+<li><strong>원인</strong>: 셀 에디터 내부 DevExtreme 위젯 <code>$el</code> 이 mount 직후/teardown 시 아직·이미 없음.</li>
+<li><strong>해결</strong>: <code>ECodeBox.setDefaultInitial</code>·<code>AgCodeBoxEditor.mounted/beforeUnmount</code>·<code>DxTextBoxProxy.changeUpperCase</code>·<code>EFileTextBox.mounted</code>(2026-09-04 삭제) 에서 <code>$el</code>·<code>querySelector</code> 결과를 가드(있으면 접근, 없으면 스킵). — PR #42.</li>
+</ul>
+<h3 id="63">6.3 편집 시 입력창이 셀 안에서 "떠 보임" / 높이 어긋남<a class="headerlink" href="#63" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 편집 시 dx 입력에 라운드 테두리+파란 포커스 글로우가 셀 안에 floating; 편집 셀이 행보다 커져 겉 회색 박스가 삐져나옴.</li>
+<li><strong>원인</strong>: Cal 테마 입력 스타일(라운드+글로우, <code>cal-theme.scss</code>)은 폼엔 좋으나 24px 셀엔 부적합; dx 는 <code>texteditor→container→input-container</code> <strong>3중 컨테이너가 각각 <code>min-height</code></strong> 를 물어 <code>height:100%</code> 가 안 먹음.</li>
+<li><strong>해결</strong>: <code>global.scss</code> <code>.ag-cell-inline-editing</code> — 편집 셀을 행 높이(<code>var(--ag-row-height)</code>)로 고정+<code>overflow:hidden</code>, dx 3중 컨테이너 <code>min-height:0</code>+<code>height:100%</code>, 라운드/글로우 제거, 돋보기 버튼 중앙+미클립. 폼 입력의 Cal 스타일은 유지. — PR #46·#49.</li>
+</ul>
+<h3 id="64-agedateboxeditor-paramsnewvaluereplace-is-not-a-function">6.4 날짜 셀 에디터(<code>AgEDateBoxEditor</code>) — <code>params.newValue.replace is not a function</code><a class="headerlink" href="#64-agedateboxeditor-paramsnewvaluereplace-is-not-a-function" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 그리드 날짜 셀에 입력/선택 시 valueSetter에서 <code>params.newValue.replace is not a function</code>. <code>getValue()</code> 가 문자열이 아닌 <strong>DOM <code>Event</code> 객체</strong>를 반환.</li>
+<li><strong>원인</strong>: 레거시 이식본이 <code>&lt;e-date-box :value @input&gt;</code> 계약을 그대로 씀. 그러나 V2 <code>e-date-box</code> 는 표준 <strong>v-model</strong>(<code>modelValue</code>+<code>update:modelValue</code>)이라 <code>input</code> 을 emit하지 않는다 → <code>@input</code> 이 내부 <code>&lt;input&gt;</code> 의 네이티브 DOM <code>input</code> 이벤트로 폴스루돼 <code>getValue()</code> 가 <code>Event</code> 를 돌려줌(Vue 2 이벤트 계약 잔재).</li>
+<li><strong>해결</strong>: 공유 에디터 <code>AgEDateBoxEditor.vue</code> 를 <code>&lt;e-date-box v-model="internalValue"&gt;</code> 로 교정(+미사용 <code>onInput</code> 제거). <code>getValue()</code> 가 <code>pureValue</code>(<code>yyyyMMdd</code> 문자열)를 반환해 valueSetter의 8자리 체크와 정합. 55개 화면 공유 컴포넌트라 전역 정상화 — PR #58.</li>
+</ul>
+<h3 id="65">6.5 데이터 재로드 후에도 이전 셀 범위 선택이 남음<a class="headerlink" href="#65" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 그리드에서 셀 범위를 잡아 복사(Ctrl+C)한 뒤 다른 역할/조건으로 재조회하면, 새 데이터 위에 <strong>이전 범위 하이라이트가 그대로</strong> 남는다(예: 버튼별 권한관리 <code>CmsRoleButtonMgt</code>; 특정 화면이 아닌 전 그리드 공통).</li>
+<li><strong>원인</strong>: 모든 그리드 데이터 교체가 통과하는 <code>AgGridAdapter.setItems()</code>(본문은 <code>adapter/rowData.ts</code>) 의 <code>setRowData()</code> 는 ag-grid 25.3 에서 <strong>행 선택은 초기화하나 셀 범위 선택은 초기화하지 않는다</strong>. 소스 전체에 <code>clearRangeSelection()</code> 호출이 없었다.</li>
+<li><strong>해결</strong>: <code>setItems()</code> 의 <code>setRowData</code> 직후 <code>this._api?.clearRangeSelection()</code> 1줄 추가 → 112개 화면 전 그리드 공통 해소. 프로그램적 range 조작(<code>addRangeSelection</code> 등) 화면 0건이라 충돌 없음. 행 추가/삭제(<code>applyTransaction</code>) 경로·focus 는 별도 관리라 미변경. — PR #81.</li>
+</ul>
+<h2 id="7-spa-stale">7. 배포 후 화면 "먹통" (SPA stale 청크)<a class="headerlink" href="#7-spa-stale" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 새 배포 전부터 열려 있던 탭에서 이어 작업(미방문 화면 이동) 시 화면이 안 그려지고 멈춤. 콘솔 <code>Failed to fetch dynamically imported module</code>.</li>
+<li><strong>원인</strong>: Vite 는 라우트를 해시 청크(<code>/assets/&lt;화면&gt;-&lt;해시&gt;.js</code>)로 분할한다. 새 배포로 해시가 바뀌어 옛 청크가 사라지는데(nginx 404), 옛 탭이 그 청크를 <code>import()</code> → 실패. 복구 로직이 없으면 내비게이션이 조용히 중단된다.</li>
+<li><strong>해결</strong>: <code>router/index.ts</code> <code>router.onError</code> — 청크 로드 실패 감지 시 대상 경로로 하드 내비게이션(새 index+청크 로드). 세션당 1회 가드로 무한 리로드 방지. <code>vite:preloadError</code> 리스너 병행. (<code>index.html</code> 은 <code>no-cache</code>, <code>/assets</code> 는 immutable — 하드 새로고침은 원래 복구되나 자동 치유가 목적.) — PR #37.</li>
+<li>⚠️<strong>이 장치는 옛 청크를 새로 받으려다 실패할 때만 동작한다.</strong> 이미 메모리에 올라온 화면은 계속 옛 코드로 돈다 → §34.</li>
+</ul>
+<h2 id="8-cspcontent-security-policy">8. CSP(Content-Security-Policy)<a class="headerlink" href="#8-cspcontent-security-policy" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>현황</strong>: <strong>enforcing</strong>(2026-09-14, PR #193 / Infra #39 ③). 2026-07-09 Report-Only 배포(PR #41·#43) → 관찰 → 전환.
+  ⚠️<strong>Report-Only 는 검사만 하고 차단하지 않는다 = 보안 효과 0.</strong> 관찰이 끝났으면 반드시 전환할 것.</li>
+<li><strong>함정</strong>: <code>script-src</code> 에 <strong><code>unsafe-eval</code> 필요</strong>(DevExtreme <code>config.optionsParser</code>·ag-grid <code>ExpressionService</code> 가 런타임 <code>new Function</code> 사용). 단 <code>unsafe-inline</code>(스크립트)은 계속 차단해 핵심 XSS 방어 유지. <code>font-src</code>·<code>img-src</code> 에 <code>data:</code>(ag-grid 아이콘 폰트 WOFF·base64 이미지 뷰어). 정상 흐름 외부 호스트 0(프록시 경유=self).
+  ★<code>unsafe-eval</code> 은 <strong>초기 정적분석이 '불요' 로 예측했다가 라이브 위반으로 뒤집힌</strong> 항목이다 — 이 앱에서 코드 읽기만으로 CSP 를 판정하면 틀릴 수 있다는 전례.</li>
+<li><strong>★<code>frame-ancestors</code> 는 <code>'self'</code> 여야 한다</strong>: 앱이 자기 화면을 iframe 으로 띄운다(PDF/리포트 뷰어). 관찰용으로 두었던 <code>'none'</code> 인 채 enforcing 하면 그게 막힌다. <code>X-Frame-Options: SAMEORIGIN</code> 과도 정합.</li>
+<li><strong>PDF 뷰어 검증(전환 전 실측)</strong>: <code>util/http/index.ts</code> 가 PDF 를 <code>blob:</code> 으로 만들어 <code>window.open</code> 하는데, <strong><code>blob:</code> URL 은 생성 문서의 CSP 를 상속</strong>하고 크롬 PDF 뷰어는 내부적으로 <code>&lt;embed&gt;</code> 를 쓴다 → <code>object-src 'none'</code> 에 막힐 수 있다는 우려가 있었다. 코드로는 판별 불가라 <strong>실제 Windows Chrome 152 / Edge 로 A/B 실측</strong>:<ul>
+<li>Edge 는 팝업 문서에 <strong><code>&lt;embed&gt;</code> 를 실제로 생성</strong>(그 메커니즘이 발동)했는데 <strong>위반 0건</strong>.</li>
+<li>enforce 와 report-only 가 <strong>모든 수치 동일</strong>(Chrome 은 스크린샷 md5 까지 일치) → 현재 동작이 그대로 유지된다는 뜻.</li>
+<li>양성 대조군 <code>&lt;object data=…&gt;</code> 는 정상 차단 → 측정계가 살아있음을 먼저 증명.</li>
+<li>⚠️<strong>Playwright 번들 Chromium 은 PDF 뷰어가 없어 이 검증에 못 쓴다</strong>(양쪽 다 빈 문서라 차이가 안 나옴). 실브라우저를 써야 한다.</li>
+</ul>
+</li>
+<li><strong>★운영 검증 체크리스트(2026-09-14 전환 시 실측)</strong> — CSP 를 다시 손댈 때 그대로 재사용할 회귀 표면이다:<ul>
+<li><em>로그인 전(자동화 가능)</em>: <code>/login</code> → <strong>위반 0</strong>. 번들·Vuetify 인라인 스타일까지 태운다. Playwright 로 <code>securitypolicyviolation</code> 을 수집하면 된다.</li>
+<li><em>인증 필요(수동 클릭)</em>: <strong>PDF 뷰어 · 리포트 인쇄</strong>(iframe → <code>frame-ancestors</code>) <strong>· 그리드 편집</strong>(<code>unsafe-eval</code>) <strong>· 엑셀 다운로드</strong>(blob 앵커) <strong>· 첨부 이미지 뷰어</strong>(<code>data:</code> 이미지) <strong>· 첨부 파일 업로드</strong> → 전부 정상 확인.</li>
+<li><em>구조적으로 배제된 위험</em>(코드 전수 확인): <code>&lt;img src="blob:"&gt;</code> <strong>없음</strong>(<code>createObjectURL</code> 은 앱 전체에 2곳뿐 — 앵커 다운로드·<code>window.open</code>), blob·외부 <strong>iframe 없음</strong>(<code>EDialog</code> 의 <code>iframeSrc</code> 슬롯은 넘기는 호출부가 0 이라 2026-10 에 삭제). <code>img-src</code>/<code>frame-src</code> 가 <code>blob:</code> 을 허용하지 않으므로 새로 blob 이미지·blob iframe 을 도입하면 <strong>그때 막힌다</strong>.</li>
+<li>⚠️<em>의도된 파손</em>: <code>/dev/**</code> 의 <code>DevPdfViewer</code> 는 외부(<code>africau.edu</code>) iframe 이라 차단된다. 메뉴에 없는 개발 샘플이며 정리는 死코드 <code>CmsReportPopup</code> 과 함께(Infra #31 §2).</li>
+</ul>
+</li>
+<li><strong>증상이 나오면</strong>: 차단된 리소스는 <strong>콘솔에만</strong> 뜨고 화면은 조용히 일부만 안 된다. <code>report-uri</code> 가 없어 서버로 수집되지 않으므로 브라우저 콘솔로 확인할 것. <strong>되돌리기 = <code>nginx.conf</code> 헤더 이름에 <code>-Report-Only</code> 를 다시 붙이고 재배포</strong>(단일 변경).</li>
+</ul>
+<h2 id="9-self-hosted-windows-azure-cli-cp949">9. self-hosted Windows 러너 배포 (Azure CLI cp949 인코딩)<a class="headerlink" href="#9-self-hosted-windows-azure-cli-cp949" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>★ <strong>2026-07-23 GitHub-hosted(ubuntu-latest)로 복귀</strong>(PR #85) — GH Actions 분 복구로 활성 CI/CD 는 다시 GitHub-hosted 다. 아래는 <strong>self-hosted 재전환 시 참고</strong>(self-hosted PowerShell/stub 버전은 각 워크플로 하단 주석 블록으로 보관 → 각 줄 <code>#</code> 제거로 재활성).</p>
+</blockquote>
+<p>GitHub Actions 월 쿼터 소진으로 CI/CD 를 온프렘 self-hosted Windows 러너로 옮기며 <code>deploy.yml</code> 을 PowerShell 로 이식했다(<code>runs-on: [self-hosted, Windows, vendor-portal-v2]</code>, <code>shell: powershell</code> — 본문은 Windows PowerShell 5.1 호환이라 PowerShell 7 불필요). <code>az acr build</code> 가 이미지를 ACR(클라우드)에서 빌드하므로 러너엔 Docker/Node 가 필요 없고 <strong>Git + PowerShell + Azure CLI</strong> 만 있으면 된다(az 는 MSI 1회 설치 후 러너 서비스 재시작 — 설치로 바뀐 PATH 반영).</p>
+<h3 id="91-az-acr-build-unicodeencodeerror-cp949-codec">9.1 <code>az acr build</code> 가 <code>UnicodeEncodeError: 'cp949' codec</code> 로 실패<a class="headerlink" href="#91-az-acr-build-unicodeencodeerror-cp949-codec" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 프론트 배포의 <code>Build image in ACR</code> 스텝에서 아래로 죽음(백엔드 배포는 통과).
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>UnicodeEncodeError: 'cp949' codec can't encode character '✓' ...
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Error: az acr build ...
+</code></pre></div></li>
+<li><strong>원인</strong>: <code>az acr build</code> 가 스트리밍하는 빌드 로그에 <strong>vite 가 찍는 <code>✓</code>(U+2713)</strong> 가 들어있는데, 한국어 Windows 로케일(cp949)이 이 문자를 인코딩 못 해 az 가 크래시. <code>az</code> 는 번들 Python 을 <strong>격리 모드(<code>-IBm</code>)</strong> 로 실행해 <code>PYTHONIOENCODING</code>/<code>PYTHONUTF8</code> 등 <strong>환경변수를 무시</strong>하므로 env 로는 못 고친다. 백엔드(gradle)는 해당 문자를 출력하지 않아 영향 없음.</li>
+<li><strong>해결</strong>: <strong>러너 시스템 로케일을 UTF-8 로 변경 + 재부팅</strong>. <code>intl.cpl</code> → 관리자 옵션 → "Beta: 세계 언어 지원을 위해 Unicode UTF-8 사용" 체크(또는 <code>HKLM\SYSTEM\CurrentControlSet\Control\Nls\CodePage</code> 의 <code>ACP</code>/<code>OEMCP</code>/<code>MACCP</code>=65001). 재부팅 후 <code>GetACP=65001</code> → az 출력이 UTF-8 로 나가 정상.</li>
+<li><strong>대안(미사용)</strong>: 빌드 스텝에서 az 번들 python 을 <code>python -I -X utf8 -m azure.cli acr build ...</code> 로 직접 호출 — 커맨드라인 플래그(<code>-X utf8</code>)는 격리모드에도 적용된다.</li>
+</ul>
+<h3 id="92-ciymldocs-deployyml">9.2 <code>ci.yml</code>·<code>docs-deploy.yml</code> 은 아직 스텁<a class="headerlink" href="#92-ciymldocs-deployyml" title="Permanent link">&para;</a></h3>
+<p>self-hosted 이전 중 <code>ci.yml</code>(빌드 게이트)·<code>docs-deploy.yml</code>(문서 발행)은 checkout 만 하는 스텁(<code>jobs: build:</code>)이다. 이식하려면 러너에 Node 20(CI/프론트)·Python(문서)이 필요하고, 문서 발행의 <code>peaceiris/actions-gh-pages</code> 는 <strong>Docker 컨테이너 액션</strong>이라 Windows 러너에서 실행되지 않으므로 PAT(<code>DOCS_DEPLOY_TOKEN</code>) 기반 <code>git push</code> 로 대체해야 한다. (그 뒤 실제로 docs-deploy 는 venv+<code>git push</code> 로 이식됐고, 2026-07-23 전체 hosted 복귀로 다시 <code>peaceiris</code> 기반 원본이 활성화됨 — §9 상단 참고.)</p>
+<h2 id="10-home-activetabmap">10. Home 탭에 이전 화면 버튼 잔존 (<code>activeTabMap</code>)<a class="headerlink" href="#10-home-activetabmap" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 관리자로 다른 메뉴 화면을 보다가 <strong>Home 탭</strong>을 누르면 대시보드에 직전 화면의 액션 버튼이 함께 표시된다.</li>
+<li><strong>원인</strong>: <code>menuAuthGuard</code> 의 <code>/</code>(Home) 진입 분기가 <code>activeTabMap</code> 을 초기화하지 않아 직전 화면의 <code>activeTabMap.buttons</code> 가 남는다. admin 대시보드가 임베드한 <code>MdmNotice</code> 의 <code>EContentLayout</code> 가 그 <code>BTN_TP==='MAIN'</code> 버튼을 렌더(+ <code>&lt;keep-alive&gt;</code> 로 첫 마운트 시 그 값이 고정). 비-admin 대시보드는 <code>EContentLayout</code> 임베드가 없어 admin 에서만 발생.</li>
+<li><strong>해결</strong>: <code>/</code> 진입(Home 유지 경로)에서 <code>useMenuStore().saveActiveTabMap({})</code> 로 초기화. 소비처(<code>EContentLayout</code> <code>mainButtons</code>·<code>EBtn</code> <code>setAuthButton</code> 등)는 빈 객체 방어(<code>buttons ? … : []</code> / <code>if(buttons)</code>)라 안전. 로그인 직후 즐겨찾기 자동이동(리다이렉트) 경로는 대상 화면이 자체 <code>activeTabMap</code> 을 세팅하므로 무관. — PR #82.</li>
+</ul>
+<h2 id="11-eir">11. EIR 전송 화면 중복 전송 (재진입 가드)<a class="headerlink" href="#11-eir" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: EIR 발급/취소 전송 버튼을 빠르게 두 번 누르면 확인창이 두 개 쌓이고, 각각 확인하면 같은 건이 2번 전송된다.</li>
+<li><strong>원인</strong>: <code>fnSend</code> 가 <code>$message.question</code>(비동기 확인창)을 여는 동안 재진입을 막지 않아 확인창이 중첩되고 <code>fnSendEIR</code>/<code>fnSubmit</code> 이 2회 실행된다.</li>
+<li><strong>해결</strong>: <code>data().isSubmitting</code> 플래그 — <code>fnSend</code> 진입 즉시 <code>if (this.isSubmitting) return</code>, 확인창 열기 <strong>前</strong> <code>this.isSubmitting = true</code>, 본문 전체를 <code>try</code>/<code>finally</code> 로 감싸 처리 후 <code>false</code>(확인창 열기 前 세팅이 핵심). <code>fnSubmit</code> 은 issue/cancel 호출에 <code>{ timeout: 300000 }</code>(서버가 컨테이너마다 SIPG 왕복해 전역 타임아웃 초과 가능) + 실패 시 재전송 대신 재조회 안내(<code>fnGetSubmitErrorMessage</code>). Export 만 <code>fnSendEIR</code> 진입 시 <code>sendArray</code> 초기화. 백엔드는 Redis 분산락으로 인스턴스 간 중복도 차단([백엔드 마이그레이션 함정 §4.5]). — 프론트 PR #102.</li>
+</ul>
+<h2 id="12-devextreme-dx-tag-box-v-model-vue3-2026-10-07">12. DevExtreme 태그박스(<code>dx-tag-box</code>) v-model 미동기화 (Vue3) — 2026-10-07 근본 수정<a class="headerlink" href="#12-devextreme-dx-tag-box-v-model-vue3-2026-10-07" title="Permanent link">&para;</a></h2>
+<p>FDS 운임 검색의 FRT 멀티셀렉트(<code>FdsFeederageMgt</code>·<code>FdsInvoice</code>)에서 처음 드러났다. 2026-10 부터 <code>CrsEstimate</code> 의 Print Option 도 쓴다.</p>
+<h3 id="121-freight">12.1 선택 태그가 표시 안 되거나, 태그를 빼고 조회하면 "FREIGHT 필수"/크래시<a class="headerlink" href="#121-freight" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: (1) 리셋해도 화면 태그가 전체선택으로 돌아오지 않음. (2) 태그를 몇 개 빼고 조회하면 <strong>화면엔 태그가 남아있는데</strong> <code>search</code> 데이터는 빈 값으로 넘어가 "FREIGHT 필수" 경고, 또는 <code>Cannot read properties of undefined (reading 'length')</code> 크래시.</li>
+<li><strong>원인(확정)</strong>: 우리 래퍼 <code>DxTagBoxProxy</code>(<code>plugins/dev-extreme.ts</code>)가 Vue3 로 옮겨지지 않은 채 남아 있었다. devextreme 버전이나 화면 구조(슬롯 중첩·keep-alive) 문제가 <strong>아니었다</strong> — 예전 기록의 "반응성 결함 추정, 격리 재현 실패"는 틀렸다.<ol>
+<li>Vue3 <code>v-model</code> 이 넘기는 <code>modelValue</code> 를 읽지 않고 레거시 prop <code>value</code> 만 읽었다 → <strong>데이터→위젯</strong> 단절(리셋해도 화면이 안 바뀜).</li>
+<li>위젯 변경 핸들러를 <code>addProps()</code> 로 덮어써 <code>update:modelValue</code> 를 내보내지 않았다.</li>
+<li><code>value-changed</code> 로 이벤트 객체 대신 <strong>배열</strong>을 넘겼다 → 화면 핸들러의 <code>e.value</code> 가 <code>undefined</code> 라 <code>search.FRT</code> 를 매번 <code>[]</code> 로 덮어썼다(실측 <code>search.FRT=[] | instValue=[…]</code> 의 정체).</li>
+</ol>
+</li>
+<li><strong>해결</strong>: <code>DxSelectBoxProxy</code> 와 같은 구조로 다시 짰다 — <code>inheritAttrs: false</code> + <code>modelValue</code> 정규화(배열) + <code>update:modelValue</code> 방출 + <code>on-value-changed</code> 에는 DX 이벤트 모양(<code>e.value</code> = 배열) 그대로. 이제 화면은 <strong><code>v-model</code> 한 줄</strong>이면 된다.<ul>
+<li>종전 화면 우회(<code>@initialized</code> 로 위젯 인스턴스 잡기, <code>fnSearch</code> 에서 다시 읽기, <code>fnReset</code> 에서 직접 쓰기, <code>fnSetFRT</code>)는 제거했다.</li>
+<li>FRT 상태는 배열 하나(<code>search.FRT</code>), 백엔드용 문자열(<code>'ALL'</code>/콤마조인)은 <code>fnSearch</code> 전송 시점에만 파생(백엔드 계약 불변).</li>
+</ul>
+</li>
+<li><strong>검증</strong>: <code>plugins/__tests__/tagBoxProxy.spec.ts</code>(jsdom 에서 실제 DevExtreme 태그박스) — 수정 전 래퍼로 돌리면 "위젯→데이터", "데이터→위젯" 2건 실패, 수정 후 3건 통과. 실브라우저 하네스(FDS 의 태그를 소스에서 잘라 붙임)로 초기 표시, 태그 제거, 리셋, 데이터 변경 4단계를 A/B 확인.</li>
+</ul>
+<h2 id="13-cmsimagecarouselpopup">13. 이미지 뷰어 팝업 (<code>CmsImageCarouselPopup</code>)<a class="headerlink" href="#13-cmsimagecarouselpopup" title="Permanent link">&para;</a></h2>
+<p>수리 이미지 뷰어(<code>CmsImageCarouselPopup</code>)는 <code>window.open</code> 독립 창으로 여는 팝업이다(App.vue 가 <code>/popup/</code> 은 셸 없이 풀스크린 렌더 — 레거시 <code>layout:'blank'</code> 동등).</p>
+<p>위쪽 오른쪽 <code>Download all</code> 은 열 때 받은 사진을 브라우저에서 ZIP 하나(<code>&lt;관리번호&gt;.zip</code>, 안은 <code>&lt;관리번호&gt;_001.jpg</code> 처럼 뷰어 순서)로 묶어 저장한다. <strong>서버를 부르지 않는다.</strong> 받는 것은 뷰어에 보이는 그대로(사진 원본, TIFF 는 JPEG, PDF 는 그린 PNG)이고 확장자는 바이트 머리로 정한다. <code>jszip</code> 은 누를 때만 받는 조각이다. — PR #410.</p>
+<h3 id="131">13.1 팝업의 방문 로그<a class="headerlink" href="#131" title="Permanent link">&para;</a></h3>
+<ul>
+<li>방문로그는 "메뉴 화면 방문" 기록이므로 베이스 mixin(<code>src/mixins/page/index.ts</code>)의 <code>beforeMount</code> 는 <strong>메뉴 컨텍스트(<code>context.MENU_ID</code>)가 있을 때만</strong> <code>insertVisitLog</code> 를 호출한다. 메뉴 밖에서 연 팝업은 <code>activeTabMap</code> 이 비어 건너뛴다(실화면은 <code>menuAuthGuard</code> 가 MENU_ID 세팅 → 기존대로 기록). — PR #124.</li>
+</ul>
+<h3 id="132">13.2 팝업 배경이 흰색 (레거시는 검정)<a class="headerlink" href="#132" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>증상</strong>: 레거시 이미지 뷰어는 다크(<code>#111</code>) 배경인데 V2 는 흰색.</li>
+<li><strong>원인</strong>: 마이그레이션 때 <code>ImageCarousel</code> 을 밝은 테마로 재스타일 + 레거시의 페이지 다크 배경(<code>#__nuxt #__layout { background:#111 }</code>)을 "v2 미해당"이라 제거. V2 는 <code>/popup/</code> 을 셸 없이 <code>router-view</code> 로 풀스크린 렌더해 <code>v-app</code> 흰 배경이 비쳤음.</li>
+<li><strong>해결</strong>: 팝업 루트 <code>.image-carousel-popup</code> 에 <code>position:fixed;inset:0;background:#111</code>(레거시 <code>#__layout</code> 다크 동등) + <code>ImageCarousel</code> 내부(image-container/thumbnails <code>#111</code>, 이미지 흰bg·테두리 제거, active 액센트 오렌지) 레거시 다크 스타일 1:1 복원. <code>ImageCarousel</code> 은 이 팝업 전용 컴포넌트라 영향 격리. — PR #125.</li>
+</ul>
+<h2 id="14-ag-grid-hhmm">14. ag-grid 시간(HHMM) 셀 — 재편집 시 입력 막힘<a class="headerlink" href="#14-ag-grid-hhmm" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 시간 셀을 한 번 저장한 뒤 다시 편집하면 한 글자 지운 뒤로 입력이 안 됨(레거시도 동일 — 회귀 아님).</li>
+<li><strong>원인</strong>: 구 valueSetter 가 저장 시 콜론을 삽입해 데이터가 5자(<code>12:30</code>)가 됨 → 에디터 <code>maxLength:4</code> 와 충돌해 재편집 시 입력 불가. 부수로 <code>fnTimeValidation</code> 이 <code>substring(2,4)</code>(=<code>:3</code>)를 분(minute)으로 파싱해 <code>NaN</code> — 분 검증이 무력화돼 있었음.</li>
+<li><strong>해결</strong>: <strong>데이터는 콜론 없는 4자리 유지</strong>, 표시만 <code>formatPattern('##:##')</code>, 세터는 공통 <code>ValueSetter.time()</code>(신설) 사용. 4화면 19곳 적용 — PR #110. 새 시간 컬럼을 만들 땐 이 3종 세트(<code>ValueSetter.time</code> + <code>formatPattern</code> + <code>maxLength:4</code> 에디터)를 그대로 따른다. 참고: <code>AgMaskedBoxEditor</code> 는 이름과 달리 실제 mask 동작이 아니다.</li>
+</ul>
+<h2 id="15-nginx-resolver-aca-internal-fqdn-app-unavailable-404">15. nginx resolver — ACA <code>.internal</code> FQDN "App Unavailable" 404<a class="headerlink" href="#15-nginx-resolver-aca-internal-fqdn-app-unavailable-404" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 백엔드를 <code>external:false</code>(internal ingress)로 돌리면 프론트 <code>/api</code> 프록시가 "App Unavailable" 404 (2026-06-23 첫 시도 실패·08-19 재현으로 원인 확정).</li>
+<li><strong>원인</strong>: nginx <code>resolver</code> 가 <code>168.63.129.16</code>(Azure 공용 DNS)이면 ACA <code>.internal</code> FQDN 을 <strong>공용 인그레스 IP 로 오해석</strong>한다 — 내부 인그레스로 못 감.</li>
+<li><strong>해결</strong>: 부트스크립트 <code>docker-entrypoint.d/15-set-resolver.envsh</code>(공식 nginx 엔트리포인트가 <code>*.envsh</code> 를 envsubst 이전에 source)가 <code>/etc/resolv.conf</code> 의 nameserver(ACA=<code>127.0.0.11</code>→클러스터 DNS)를 읽어 <code>NGINX_RESOLVER</code> 로 주입 → <code>.internal</code> 이 사설 인그레스로 정확히 해석. ⚠️ <code>COPY --chmod</code> 는 BuildKit 전용이라 <code>az acr build</code> 에서 실패 — <code>RUN chmod 755</code> 로. — PR #117/#118.</li>
+</ul>
+<h2 id="16-dxchart-400px">16. DxChart — 마운트 타이밍에 크기를 못 읽으면 400px 로 굳음<a class="headerlink" href="#16-dxchart-400px" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: CmsAzureLog 개요 차트가 박스를 넘어 축 라벨이 잘리고 탭 스크롤 발생(높이 400px 고정), 또는 가로가 좁게 남는다. 창을 리사이즈해도 <strong>높이·폭이 회복되지 않는다</strong>(실측 — <code>redrawOnResize</code> 로도 재측정 안 됨).</li>
+<li><strong>원인</strong>: DevExtreme Chart 는 렌더 시점에 컨테이너 크기를 1회 측정한다. 탭(v-window)/라우트 전환 중이라 컨테이너 크기가 확정 전이면 <strong>높이는 기본 400px, 폭은 그 순간 값으로 굳는다</strong>. flex/grid 파생 크기(명시 CSS height 없음)에서 발생.</li>
+<li><strong>해결</strong>: 측정을 DevExtreme 에 맡기지 않는다 — <code>ResizeObserver</code> 로 차트 div 의 폭·높이를 실측해 <code>:size="{ width, height }"</code> 옵션으로 직접 바인딩(측정 전 0 이면 미지정). 데이터 로드 직후 <code>$nextTick</code> 재측정 1회 포함. 창/컨테이너 크기가 바뀌면 observer 가 다시 실측해 재조정된다. — PR #138 (CmsAzureLog <code>chartPx</code>/<code>chartW</code>/<code>measureCharts</code> 참고).</li>
+</ul>
+<h2 id="17-401-3">17. 미인증 진입 시 401 3건 — 부트스트랩 병렬 발사 (관측 데이터 해석 주의)<a class="headerlink" href="#17-401-3" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 실패 요청 TOP·에러율 지표에 <code>/api/session</code>·<code>/api/menuMap</code>·<code>/api/languageMap</code> 401 이 <strong>항상 세 개 세트로</strong> 올라온다(운영 실측 최근 7일 각 44~46건).</li>
+<li><strong>원인</strong>: <code>plugins/bootstrap.ts</code> 가 셋을 <code>Promise.all</code> 로 <strong>병렬 발사</strong>해, 세션이 없는 진입(딥링크·세션 만료·로그인 페이지에서 뒤로가기)에서 셋 다 401 이 된다. menuMap/languageMap 은 로그인해야 받는 데이터라 미인증 상태에서 보낼 이유가 없었다.</li>
+<li><strong>해결</strong>: 세션을 먼저 확인하고 실패하면 나머지 둘을 아예 보내지 않는다(기존 catch 가 그대로 받고, http 인터셉터가 <code>/login</code> 으로 보낸다). 진입당 401 이 <strong>3건 → 1건</strong>. 부팅 지연은 사실상 없다 — 운영 p50 이 <code>$session</code> 18.7ms / languageMap 61.2ms / menuMap 106.7ms 로 <strong>세션이 셋 중 가장 싸서</strong> 병렬 ~107ms → 직렬 ~126ms(<strong>+19ms</strong>). — PR #146.</li>
+<li><strong>남는 1건은 정상이다</strong> — <code>/api/session</code> 401 은 "로그인돼 있나"를 묻는 <strong>프로브 자체</strong>다. 서버 세션 유효성은 물어봐야 알 수 있으므로(HttpOnly 쿠키) 원리상 제거 대상이 아니다.</li>
+<li><strong>⚠️ 과거 데이터와 비교할 때</strong>: 2026-08-25(PR #146) <strong>이전 구간은 진입 1회당 401 이 3건</strong>이라 그만큼 부풀어 있다. 백엔드 <code>CmsAzureLogService</code> 는 401 을 <code>Success == false</code> 로 실패에 포함해 집계하므로(에러율 시계열·요약·실패 요청 TOP 3곳) 배포 전후를 그대로 비교하면 <strong>에러율이 개선된 것처럼 보인다</strong>. 이 화면은 트래픽 자체가 적어(헬스체크 제외 분당 p50 4건) 에러율(%)이 구조적으로 과장되니, 스파이크는 % 가 아니라 <strong>실패 건수/분모</strong>로 판단한다(툴팁이 <code>실패 n / 전체 m</code> 을 병기 — PR #147).</li>
+</ul>
+<h2 id="18-e-html-editor">18. <code>e-html-editor</code> — 읽기 전용인데 툴바가 그대로 보임<a class="headerlink" href="#18-e-html-editor" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 비관리자가 공지 상세를 열면 편집이 안 되는데도 상단에 <strong>서식 툴바(2줄)가 회색으로 깔려 있다</strong>. 클릭해도 아무 일이 없는 죽은 UI 인데 본문이 그만큼 아래로 밀린다.</li>
+<li><strong>원인</strong>: <code>:read-only</code> 는 이미 걸려 있었다. DevExtreme 의 <code>readOnly</code> 는 툴바 버튼을 <strong>비활성(회색)만 시킬 뿐 숨기지 않고</strong>, <code>dxHtmlEditorToolbar</code> 에는 <code>visible</code> 옵션 자체가 없다(<code>container</code>/<code>items</code>/<code>multiline</code> 뿐). <code>EHtmlEditor</code> 가 <code>&lt;dx-html-editor-toolbar&gt;</code> 를 <strong>무조건 선언</strong>하고 있었으므로 항상 그려졌다.</li>
+<li><strong>해결</strong>: <code>toolbar</code> 옵션이 아예 없으면 Quill toolbar 모듈이 붙지 않아 <strong>툴바 DOM 이 생성되지 않는다</strong>(<code>ui.html_editor.js</code> <code>_getModuleConfigByOption</code> 이 값 미정의면 <code>undefined</code> 반환). <code>EHtmlEditor</code> 에서 <code>&lt;dx-html-editor-toolbar v-if="!readOnly"&gt;</code> 로 렌더 자체를 끊는다. <code>readOnly</code> 는 <code>$attrs</code> 통과 대신 <strong>prop 으로 선언</strong> — 호출부가 <code>:read-only</code> 를 쓰느냐 <code>:readOnly</code> 를 쓰느냐에 따라 <code>$attrs</code> 키가 달라져 판정이 불안정하기 때문이고, 값은 <code>propParams</code> 로 다시 실어 보내 편집 잠금 동작은 그대로다. — PR #152.</li>
+<li><strong>런타임 토글은 안전하다</strong> — 툴바 유무가 바뀌면 devextreme-vue 가 <code>resetOption('toolbar')</code> → DevExtreme <code>_invalidate()</code> 로 <strong>에디터를 통째로 재생성</strong>한다. 값(<code>value</code>)은 위젯 옵션이라 보존된다(실측: 토글 전후 본문 862자 동일).</li>
+<li><strong>⚠️ 다만 첫 렌더에 확정하는 편이 낫다</strong> — 재생성 비용이 있으므로 <code>isAdmin</code> 같은 세션 파생 플래그는 <code>mounted()</code> 가 아니라 <strong><code>created()</code></strong> 에서 잡는다. 늦게 잡으면 화면을 열자마자 툴바가 한 번 깜빡인다.</li>
+</ul>
+<h2 id="19-html">19. HTML 리포트 인쇄 — 푸터가 다음 장으로 밀리거나 합계블록과 겹침<a class="headerlink" href="#19-html" title="Permanent link">&para;</a></h2>
+<p>화면 뷰어는 멀쩡한데 브라우저 PDF 로 뽑으면 무너지는 증상들. 원인이 서로 달라 하나씩 본다.</p>
+<ul>
+<li><strong>① 푸터가 페이지 하단에 안 붙는다 / 다음 물리 페이지 맨 위로 밀려난다</strong></li>
+<li>인쇄 CSS 가 <code>.hr-page{height:auto}</code> 로 페이지 박스를 없애고 있었다. 그러면 (a) 남는 공간이 없어 푸터의 <code>margin-top:auto</code> 가 접혀 내용 바로 뒤에 붙고, (b) 내용이 A4 를 1mm 만 넘어도 푸터 블록이 통째로 다음 장으로 넘어간다.</li>
+<li><strong>해결</strong>: <code>.hr-page{height:297mm; box-sizing:border-box; position:relative}</code> 로 한 장에 고정하고, 푸터(<code>.hr-foot</code>)는 <code>position:absolute; bottom:12mm</code> 로 흐름에서 뺀다. 과거 "한 장 걸러 빈 페이지"는 <code>min-height:297mm</code> 에 padding 24mm 가 더해져 321mm 가 되던 것이 원인이라, <strong>border-box 를 명시하면 재발하지 않는다</strong>(실측: <code>.hr-page</code> 수 = PDF 물리 페이지 수).</li>
+<li><strong>② 마지막 행과 푸터 구분선이 붙어 보인다</strong></li>
+<li>푸터가 흐름 밖이라 스스로 간격을 못 만든다. 셸이 예약하는 건 <code>footerPx</code>(푸터 높이)뿐이라 행이 구분선 바로 위까지 찬다.</li>
+<li><strong>해결</strong>: <code>computePages()</code> 에서 <code>footGapPx = 4mm</code> 를 함께 예약.</li>
+<li><strong>③ 마지막 장에서 합계블록(GRAND TOTAL/매트릭스)이 푸터를 덮는다</strong></li>
+<li>분할 루프가 <code>usableForRows</code>(합계블록 자리 미반영) 로 담다가 <strong>행이 소진되면 그 장이 곧 마지막 장</strong>이 되는데, 그 경로엔 <code>grandPx</code> 예약이 없었다.</li>
+<li><strong>해결</strong>: <code>j === n</code> 이면 <code>usableLast</code> 안에 들어올 때까지 행을 되돌려 넘치는 행을 다음(진짜 마지막) 장으로 보낸다.</li>
+<li><strong>④ 페이지당 1행씩만 나온다(짧은 리포트일수록 심함)</strong></li>
+<li><code>grandPx</code> 를 <code>푸터 상단 − tbody 바닥</code> 으로 재고 있었다. 푸터는 <code>margin-top:auto</code> 라 <strong>측정패스에서 남는 공간만큼 밀려나므로 그 빈 공간이 통째로 합계블록 높이로 잡힌다</strong> → <code>usableLast</code> 가 1px 로 붕괴.</li>
+<li><strong>해결</strong>: 푸터가 아니라 <strong>본문 마지막 요소의 바닥</strong>을 기준으로 잰다(<code>root.bottom</code> 도 같은 이유로 못 쓴다).</li>
+<li><strong>⑤ 자동 페이지 분할이 아예 안 도는 리포트가 있다(고정 rowsPerPage 로만 나옴)</strong></li>
+<li>셸이 <code>pageEl.querySelector('tbody')</code> 로 <strong>첫</strong> tbody 를 집는데, <code>InvoiceDetail</code>·<code>Estimate</code> 는 데이터 표 <strong>위에 메타박스 <code>&lt;table&gt;</code></strong> 이 있어 메타박스 tbody 를 집었다 → <code>n !== list.length</code> → 항상 <code>fixedChunks()</code> 폴백. 2026-06-29 에 넣은 실측 분할이 사실상 <code>EstimateList</code> 에서만 동작하고 있었다.</li>
+<li><strong>해결</strong>: 데이터 tbody 에 <code>hr-rows</code> 클래스를 붙이고 셸이 그걸 고른다. <code>Estimate</code> 는 <strong>아이템당 <code>&lt;tr&gt;</code> 이 2개</strong>(코드행 + 명칭행)라 "1행=1아이템" 전제도 깨졌으므로, 아이템당 tr 수(<code>per</code>)로 묶어 높이를 재도록 일반화했다.</li>
+</ul>
+<p><strong>점검 방법</strong>(재발 시 그대로 재현 가능): <code>nativePrint()</code> 를 호출해 만들어진 인쇄 iframe 의 문서를 꺼낸 뒤, <strong>A4 뷰포트(794×1123) + <code>emulateMedia({media:'print'})</code></strong> 인 페이지에 써서 잰다. 인쇄 iframe 자체는 <code>width:0;height:0</code> 이라 <strong>그 안에서 잰 행 높이는 무의미하다</strong>. 확인 항목 = 장 높이 297mm / 푸터 하단 12mm / <code>scrollHeight-clientHeight</code> 0 / 본문 마지막 요소 바닥 &lt; 푸터 상단 / <code>.hr-page</code> 수 == PDF 물리 페이지 수 / 분할 합 == 원본 행수. — PR #153.</p>
+<h2 id="20-500-stringindexoutofboundsexception">20. 날짜를 덜 입력하고 조회·저장하면 500 (<code>StringIndexOutOfBoundsException</code>)<a class="headerlink" href="#20-500-stringindexoutofboundsexception" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 화면의 날짜 칸은 <strong>비어 보이는데</strong> 조회/저장을 누르면 500. 서버 로그는 <code>VmsCommonService.setDateColumn</code> 의 <code>String.substring</code> 에서 <code>begin 0, end 8, length 4</code> 처럼 끊긴다. 재현이 안 돼 "가끔 난다"로 방치되기 쉽다.</li>
+<li><strong>백엔드 규칙</strong>: 인자·커서컬럼 이름이 <code>_DT</code>(8)/<code>_DI</code>(12)/<code>_DY</code>(4)/<code>_DM</code>(6) 으로 끝나면 구분자(<code>-</code>, <code>T</code>, <code>:</code>)를 지우고 그 자리수만큼 자른다. <code>VSL_DT</code> 만 <code>equals</code> 로 예외 통과(TES 가 <code>yyyyMMddHHmm</code> 12자를 의도적으로 싣는다 — 여기에 8자 규칙을 걸면 500 없이 시각이 사라진다).</li>
+<li><strong>원인(프론트)</strong>: <code>EDateBox</code> 가 <strong>타이핑 중 매 입력마다</strong> <code>update:modelValue</code> 를 emit 하는데 그 값(<code>pureValue</code>)은 숫자만 남길 뿐 길이검사가 없다. 그리고 <code>onInputFocusOut</code> 은 자릿수 미달이면 <strong>표시만 지우고 emit 하지 않았다.</strong> 결과적으로 화면은 빈칸인데 모델엔 <code>"2026"</code> 이 남아, 사용자가 지웠다고 믿는 값이 그대로 전송됐다. <code>AgEDateBoxEditor</code> 는 이 컴포넌트를 <code>v-model</code> 로 감싸 <code>getValue()</code> 로 넘기므로 그리드 커서 컬럼도 같은 경로다.</li>
+<li><strong>해결</strong>(PR #158) — 화면별 검증이 아니라 중앙 4곳:<ol>
+<li><code>ValidateUtil.sanitizeVmsDatasetDates</code> — 백엔드 규칙의 거울(순수함수 + 단위테스트).</li>
+<li><code>util/http/index.ts</code> <strong>axios request 인터셉터</strong> = 관문. <code>*VendorCommonProcedure</code> 요청의 <code>PARAM</code>/<code>CURSOR</code> 를 훑어 자릿수 미달이면 <code>MSG000409</code> 와 함께 <strong>요청 자체를 보내지 않는다</strong>. ★<code>http.$post</code> 가 아니라 인터셉터인 이유: <code>CmsEmailPopup</code> 이 <code>$axios.post</code> 로 <code>$post</code> 를 우회한다(3곳).</li>
+<li><code>EDateBox.onInputFocusOut</code> — 부분값 표시를 지우지 않는다(화면과 모델을 일치시켜 원인이 눈에 보이게).</li>
+<li><code>AgEDateBoxEditor.isCancelAfterEnd</code> — 자릿수 미달 셀 커밋을 취소.</li>
+</ol>
+</li>
+<li><strong>규칙에서 틀리기 쉬운 3가지</strong><ul>
+<li><strong>빈값·null 은 통과시켜야 한다.</strong> 백엔드도 <code>isEmpty</code> 를 건너뛴다. 막으면 기간을 비워 전기간 조회하는 5화면(CmsApiLog·CmsEmailLog·EirResponseLog·MvsDropOff·MvsRedeliveryStts)이 깨진다.</li>
+<li><strong>자동 보정 금지.</strong> 짧은 값을 <code>01</code> 로 패딩하면 조용한 오저장이 된다. 차단이 맞다.</li>
+<li><strong><code>VSL_DT</code> 는 정확 일치로 제외.</strong> <code>endsWith('_DT')</code> 로 잡으면 TES 4화면의 시각이 잘린다.</li>
+</ul>
+</li>
+<li><strong>정규화는 한다</strong>: <code>2026/08/31</code> 처럼 <code>/</code>, <code>.</code> 구분자가 섞인 값은 <code>20260831</code> 로 고쳐 보낸다. 이때만 페이로드를 복제한다(★<code>structuredClone</code> 금지 — <code>LocalDate</code> 프로토타입을 잃어 <code>{"_year":..}</code> 가 전송된다. JSON 왕복만).</li>
+<li><strong>잔여</strong>: 그리드 <strong>붙여넣기</strong> 부분값은 셀에 남고 저장 시 관문이 잡는데, 포매터가 <code>2026-01-01</code> 로 렌더해 눈으로 못 찾으므로 <strong>메시지의 커서명·행번호가 유일한 단서</strong>다.</li>
+</ul>
+<h2 id="21-formdata-axiospost">21. FormData 를 <code>$axios.post</code> 로 보내면 본문이 <code>{}</code> 로 사라진다<a class="headerlink" href="#21-formdata-axiospost" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: multipart 엔드포인트 호출이 실패한다. 서버는 <code>MultipartException</code> → <code>InvalidContentTypeException: ... content type header is application/json</code>. 에러로그의 PAYLOAD 는 <code>{"MAIN":{}}</code> 처럼 <strong>키만 남고 값이 빈 객체</strong>다.</li>
+<li><strong>원인</strong>: axios 인스턴스에 기본 헤더 <code>Content-Type: application/json</code> 이 박혀 있다(<code>util/http/index.ts</code>). axios <strong>1.x</strong> 의 <code>transformRequest</code> 는 Content-Type 에 <code>application/json</code> 이 있으면 FormData 를 그대로 두지 않고 <code>JSON.stringify( formDataToJSON( data ) )</code> 로 <strong>치환</strong>한다. Blob/File 파트는 <code>{}</code> 가 되어 <strong>본문이 통째로 소실</strong>된다. 헤더만 틀린 게 아니라 데이터가 사라지는 것이 핵심이다.<ul>
+<li>레거시(axios <strong>0.21.4</strong>)는 FormData 를 건드리지 않아 같은 코드가 우연히 동작했다. <strong>0.x→1.x 업그레이드로 semantics 가 바뀐 것</strong>이라, 레거시에서 멀쩡하던 화면이 V2 에서 조용히 깨진다.</li>
+</ul>
+</li>
+<li><strong>해결</strong>: request 인터셉터에서 <code>cfg.data instanceof FormData</code> 면 <code>cfg.headers.setContentType( undefined )</code>. ★인터셉터가 <code>transformRequest</code> <strong>보다 먼저</strong> 실행되므로 이 시점에 벗겨야 한다. 그러면 xhr 어댑터(<code>resolveConfig</code>: isFormData → setContentType(undefined))가 다시 지우고 <strong>브라우저가 boundary 를 붙인 <code>multipart/form-data</code> 를 만든다</strong>.</li>
+<li><strong>호출부 규약</strong>: multipart 는 <strong><code>$axios.multipart( url, form )</code></strong> 를 쓴다(<code>$axios.post</code> 금지). <code>http.multipart</code> 가 넘기는 <code>Content-Type: multipart/form-data</code>(boundary 없음)는 실제로 전송되지 않는다 — <strong>JSON 변환 분기를 회피하는 마커</strong>이고 최종 헤더는 브라우저가 만든다.</li>
+<li><strong>회귀 테스트</strong>: <code>src/util/http/__tests__/http.formdata.spec.ts</code>. 가드가 사라지면 <code>expected '{"MAIN":{}}' to be an instance of FormData</code> 로 실패한다 — 이 문자열이 실제 운영 장애의 와이어 본문이었다.</li>
+<li><strong>★진단이 늦어진 이유</strong>: 백엔드가 <code>MultipartException</code> 을 전부 "네트워크 문제니 다시 시도"(MSG000429)로 안내해, 재시도해도 100% 실패하는 상황에 재시도를 유도했다(같은 날 40회). 백엔드에서 원인 체인에 <code>InvalidContentTypeException</code> 이 있으면 형식 오류로 갈라 응답하도록 별도 수정했다.</li>
+</ul>
+<h2 id="22-0px-e-table-colgroup">22. 검색조건 칸이 0px 로 붕괴하거나 라벨이 화면 한가운데로 밀린다 (<code>.e-table</code> colgroup)<a class="headerlink" href="#22-0px-e-table-colgroup" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 검색영역(<code>#search</code> 의 <code>e-table</code>)에 조건을 하나 더 붙였더니 ① 라벨이 앞 조건에서 멀찍이 떨어져 화면 한가운데에 놓이거나, ② 앞 칸이 <strong>0px 로 붕괴</strong>해 셀렉트가 화살표만 남는다(실측: <code>td</code> 0px · <code>dx-select-box</code> 30px).</li>
+<li><strong>원인</strong>: <code>.e-table</code> 은 <strong><code>table-layout: fixed</code></strong>(<code>global.scss</code> — "검색영역 라벨(th)을 고정폭 셀로"). 이 모드에선 <strong>colgroup 이 절대적이고 내용이 칸을 넓히지 못한다.</strong><ul>
+<li><code>width="*"</code> 는 HTML5 에서 <strong>무효</strong>라 auto 로 떨어진다. auto 칸이 <strong>둘 이상이면 남은 폭을 나눠 가져</strong> 뒤 조건이 한가운데로 밀린다.</li>
+<li>반대로 앞 칸을 <code>auto</code>/무지정으로 두고 뒤 칸에 <code>100%</code> 를 주면 뒤 칸이 남은 폭을 <strong>전부</strong> 가져가 앞 칸이 0px 이 된다.</li>
+</ul>
+</li>
+<li><strong>해결</strong>: 조건 칸 폭을 <strong>상태별로 명시</strong>한다. 조건이 조건부 노출이면 <code>&lt;col&gt;</code> 도 같이 <code>v-if</code> 로 묶어 열 개수를 맞춘다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">&lt;</span><span class="nt">col</span> <span class="na">width</span><span class="o">=</span><span class="s">"70px"</span><span class="p">&gt;</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p">&lt;</span><span class="nt">col</span> <span class="na">:width</span><span class="o">=</span><span class="s">"activeTab !== 'endpoint' ? '*' : ( search.WINDOW === 'custom' ? '480px' : '210px' )"</span><span class="p">&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="p">&lt;</span><span class="nt">template</span> <span class="na">v-if</span><span class="o">=</span><span class="s">"activeTab === 'endpoint'"</span><span class="p">&gt;</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="p">&lt;</span><span class="nt">col</span> <span class="na">width</span><span class="o">=</span><span class="s">"80px"</span><span class="p">&gt;&lt;</span><span class="nt">col</span> <span class="na">width</span><span class="o">=</span><span class="s">"*"</span><span class="p">&gt;</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">&lt;/</span><span class="nt">template</span><span class="p">&gt;</span>
+</code></pre></div></li>
+<li><strong>★같이 드러난 것 — 폭이 "우연히" 맞아 보이는 구조</strong>: <code>class="w200"</code> 같은 <strong>정의가 없는 클래스</strong>로 폭을 주던 자리가 있다. DevExtreme 위젯은 부모를 100% 채우므로 <strong>칸이 넓을 땐 멀쩡해 보이다가</strong>, 칸을 좁히는 순간 붕괴한다. 폭은 실제 CSS 가 있는 클래스(예: <code>.obs-range__win { width: 200px }</code>)로 준다.</li>
+<li><strong>★<code>width</code> prop 은 위젯마다 다르다</strong>: <code>dx-text-box</code> 에는 <code>width="260"</code> 이 먹지만 <strong><code>dx-select-box</code> 프록시에는 전달되지 않는다</strong>(<code>DxSelectBoxProxy</code> 는 <code>inheritAttrs: false</code>). 셀렉트는 <strong>래퍼 div + CSS 폭</strong>으로 줘야 한다. 같은 줄의 <code>e-date-box</code> 가 <code>.obs-range__box { width: 120px }</code> 로 감싸인 것과 같은 이유다.</li>
+<li>PR #163 (CmsAzureLog 검색영역).</li>
+</ul>
+<h2 id="23-ag-grid-v-else-setitems">23. ag-grid 어댑터 — <code>v-else</code> 로 안 그려진 그리드엔 <code>setItems</code> 가 안 먹는다<a class="headerlink" href="#23-ag-grid-v-else-setitems" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 조회는 200 인데 그리드가 비어 있다. 또는 반영을 기다리는 <code>setTimeout</code> 폴링이 <strong>영영 돈다</strong>.</li>
+<li><strong>원인</strong>: <code>AgGridAdapter.of( gridOptions )</code> 는 <strong>생성자에서 <code>_api</code> 를 캡처</strong>한다(readonly). <code>mounted()</code> 에서 어댑터를 만들어도 그 그리드가 <code>v-if</code>/<code>v-else</code> 로 <strong>미마운트면 <code>api</code> 가 없어</strong>, 이후 아무리 <code>setItems</code> 를 불러도 반영되지 않는다. <code>EContentLayout</code> 의 <code>fnReset</code> 조기호출 케이스와 같은 함정이다.</li>
+<li><strong>해결(권장)</strong>: <strong>컬럼이 고정이면 그리드를 조회 전에도 그려둔다.</strong> "선택하면 표시됩니다" 같은 빈 상태 안내문 대신 <strong>헤더를 먼저 노출</strong>하면 그리드가 상시 마운트라 <code>mounted()</code> 어댑터가 계속 유효하다. 화면도 조회 전후로 흔들리지 않는다.</li>
+<li><strong>그래도 남는 경우</strong>: 에러 분기(<code>v-if="err.xxx"</code>)로 그리드가 사라졌다 돌아오면 <code>api</code> 가 새로 생기므로 어댑터를 <strong>재생성</strong>해야 한다. ag-grid 의 <code>api</code> 는 자기 마운트 시점에 붙으므로 <code>$nextTick</code> 만으론 이르다 → 짧은 폴링이 필요하다.</li>
+<li><strong>★폴링은 반드시 유한하게</strong>: 부분 실패(그리드 A 만 에러)면 A 는 <strong>계속 없는 상태</strong>다. 두 그리드의 <code>api</code> 를 <strong>함께</strong> 기다리는 루프는 그대로 무한이 된다. 그리드별로 독립 처리하고 재시도 상한을 둔다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">setRows</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">optKey</span><span class="p">,</span><span class="w"> </span><span class="nx">adapterKey</span><span class="p">,</span><span class="w"> </span><span class="nx">rows</span><span class="p">,</span><span class="w"> </span><span class="nx">tries</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">[</span><span class="w"> </span><span class="nx">optKey</span><span class="w"> </span><span class="p">]</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">options</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">options</span><span class="p">.</span><span class="nx">api</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">        </span><span class="k">this</span><span class="p">[</span><span class="w"> </span><span class="nx">adapterKey</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">AgGridAdapter</span><span class="p">.</span><span class="k">of</span><span class="p">(</span><span class="w"> </span><span class="nx">options</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">        </span><span class="k">this</span><span class="p">[</span><span class="w"> </span><span class="nx">adapterKey</span><span class="w"> </span><span class="p">].</span><span class="nx">setItems</span><span class="p">(</span><span class="w"> </span><span class="nx">rows</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">tries</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">20</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">        </span><span class="nx">setTimeout</span><span class="p">(</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">setRows</span><span class="p">(</span><span class="w"> </span><span class="nx">optKey</span><span class="p">,</span><span class="w"> </span><span class="nx">adapterKey</span><span class="p">,</span><span class="w"> </span><span class="nx">rows</span><span class="p">,</span><span class="w"> </span><span class="nx">tries</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="p">),</span><span class="w"> </span><span class="mf">50</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="p">}</span>
+</code></pre></div></li>
+<li>PR #163 (CmsAzureLog 엔드포인트·실패 상세 그리드).</li>
+</ul>
+<h2 id="24">24. 엑셀 내보내기 — 긴 숫자문자열이 지수표기로 깨지고, 체크박스 열이 빈 칸으로 나온다<a class="headerlink" href="#24" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상 ①</strong>: 항차(<code>FD_VYG</code>) 같은 값이 엑셀에서 <code>5.15403E+11</code> 로 보인다. 화면에는 <code>515402608020</code> 으로 정상 표시된다. 앞자리 <code>0</code> 이 있는 값(컨테이너번호·코드 등)은 <strong>0 이 사라진다</strong>.</li>
+<li><strong>원인 ①</strong>: ag-grid 는 셀 값이 <strong>문자열이어도 숫자로 파싱되면 숫자 셀로 내보낸다</strong>.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">// ExcelSerializingSession</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nx">isNumerical</span><span class="p">(</span><span class="nx">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">value</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="s1">''</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="nx">value</span><span class="p">)</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+  DB 가 VARCHAR 라 프론트에는 문자열로 오지만, 엑셀에는 <code>n</code>(number)로 기록돼 Excel 이 지수표기로 렌더한다.</li>
+<li><strong>해결 ①</strong>: 컬럼에 <code>cellClassRules</code> 로 <code>stringType</code>(= <code>excelStyles</code> 의 <code>dataType: 'String'</code>)을 <strong>값이 문자열일 때만</strong> 건다. <code>AgUtils.setExcelStyle</code> 이 모든 컬럼에 자동 부여하므로 화면별 조치는 필요 없다.<ul>
+<li><strong>★<code>cellClass</code> 가 아니라 <code>cellClassRules</code> 인 이유</strong> = 엑셀 내보내기도 이 규칙을 <strong>셀 값과 함께</strong> 평가한다(<code>ExcelCreator.styleLinker</code> → <code>stylingService.processAllCellClasses</code>). 덕분에 진짜 숫자(<code>typeof number</code>, 금액 등)는 숫자로 남아 <strong>엑셀에서 합계가 된다</strong>. 컬럼 단위로 <code>String</code> 을 고정하면 금액까지 텍스트가 돼 합계가 깨진다.</li>
+<li><strong>★이미 서식을 지정한 컬럼은 제외</strong>한다(<code>numberType*</code>/<code>dateType*</code>/<code>booleanType</code>/<code>currencyFormat</code>/<code>negativeInBrackets</code>). <code>styleLinker</code> 가 <strong><code>excelStyles</code> 배열 순서로 정렬</strong>해 뒤엣것이 이기는데 <code>stringType</code> 이 <code>numberType</code> 보다 뒤라, 그냥 걸면 숫자 서식이 죽는다.</li>
+</ul>
+</li>
+<li><strong>증상 ②</strong>: 선택 체크박스 열이 엑셀에 <strong>머리글도 값도 없는 빈 칸</strong>으로 따라 나온다.</li>
+<li><strong>원인 ②</strong>: <code>chk</code>/<code>disableHeaderChk</code> 로 주입되는 선택 열은 <code>field</code> 가 없다. ag-grid 25 의 colDef 에는 <code>suppressExcelExport</code> 류 옵션이 <strong>없어</strong> 표시 중인 열은 그대로 내보내진다.</li>
+<li><strong>해결 ②</strong>: <code>AgGridAdapter.exportExcel</code>(본문은 <code>adapter/excel.ts</code>) 이 호출부가 <code>columnKeys</code> 를 주지 않았을 때 <code>getAllDisplayedColumns()</code> 에서 <code>checkboxSelection</code>/<code>headerCheckboxSelection</code> 열을 빼고 넘긴다.</li>
+<li><strong>부수효과</strong>: 행번호(<code>No</code>) 열도 값이 문자열이라 <strong>텍스트로 나간다</strong>(종전 숫자). 표시상 좌측정렬이 되는 것 외 영향은 없다.</li>
+<li><strong>레거시 동일 반영 필요</strong> — 레거시도 같은 ag-grid 25.3.0 · 같은 코드다(<code>sinokor-frontend/util/ag-grid/grid/</code>).</li>
+</ul>
+<h2 id="25-keep-alive">25. 멀티탭 keep-alive — 탭을 닫는 순간 화면 전체가 백지가 된다 (유령 재마운트)<a class="headerlink" href="#25-keep-alive" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 활성 탭을 닫으면 탭바·콘텐츠가 전부 사라지고, 다른 탭으로도 못 가며 재오픈도 백지. 콘솔에 그리드(ag-grid) 파괴 중 에러.</li>
+<li><strong>원인</strong>: <code>TabWorkspace</code> 는 keep-alive <code>include</code> 를 열린 탭 목록에서 파생시키는데, "탭 제거 → 라우터 이동" 순서로 닫으면 <strong>라우트가 아직 닫힌 탭을 가리키는 한 프레임</strong> 동안 include/래퍼가 먼저 비워진다. 같은 key 에 새 래퍼 타입이 만들어져 닫힌 화면이 <strong>강제 재마운트</strong>(자동조회·그리드 부트)됐다가 곧바로 파괴된다. 가벼운 화면은 버티지만 그리드 화면은 마운트-파괴 경합에서 크래시하고, 그 에러가 워크스페이스 렌더 트리를 통째로 죽인다.<ul>
+<li>재현 시그니처: 닫기 직후 그 메뉴의 <code>insertVisitLog</code> 가 <strong>한 번 더</strong> 발화(재마운트 증거).</li>
+</ul>
+</li>
+<li><strong>해결</strong>: 활성 탭 닫기(X·Close·복수 닫기 모두)는 <strong>이웃/대상 탭으로 <code>await router.push</code> 를 완료한 뒤</strong> 스토어에서 제거한다. 닫힐 화면은 평범한 탭 전환으로 비활성화된 뒤 캐시에서 조용히 파기된다. 래퍼/props 정리 워처도 같은 이유로 <code>flush:'post'</code> + 현재 라우트 제외.</li>
+<li><strong>같은 계열 함정 — Refresh 재마운트 시 codeMap 유실</strong>: 재진입 내비게이션은 codeData 가드(<code>router/guards.ts</code>)가 <code>record.instances</code> 존재를 보고 prefetch 를 <strong>생략</strong>하므로 그 시점 슬롯 vnode 의 props 엔 <code>codeMap</code> 이 없다. 우클릭 Refresh 가 그 props 로 재마운트하면 화면이 <code>codeMap.XXX</code> 에서 죽는다 → <code>TabWorkspace</code> 가 <strong>최초 진입 때 받은 props 를 탭이 열려있는 동안 보존</strong>해 재마운트에 재사용한다(레거시 RouterAlive refresh 와 동일 의미). 탭을 닫으면 버려지므로 다음 오픈은 새로 prefetch 된다.</li>
+</ul>
+<h2 id="26-dev">26. 팝업을 열었을 뿐인데 화면이 통째로 리로드된다 (dev 한정)<a class="headerlink" href="#26-dev" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong> — 뷰어 버튼 등 팝업을 여는 버튼을 눌렀는데 페이지가 새로고침된 것처럼 초기화된다. 재현이 들쭉날쭉하고, 한 번 겪은 뒤에는 한동안 안 난다.</li>
+<li><strong>원인</strong> — <code>router/index.ts</code> 의 <strong>stale 청크 자가치유</strong>가 발동한 것이다. 배포 후 옛 해시 청크가 404 날 때 화면이 먹통이 되는 걸 막으려고 <code>router.onError</code> / <code>vite:preloadError</code> 에서 <code>window.location.assign()</code> 으로 하드 이동한다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">STALE_CHUNK_RE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sr">/Failed to fetch dynamically imported module|error loading dynamically imported module|.../i</span>
+</code></pre></div>
+  <strong>dev 서버에서 의존성 재최적화가 걸리면 같은 문구의 에러가 난다</strong>(<code>504 Outdated Optimize Dep</code>). <code>$dialog</code> 는 팝업 화면을 동적 import 하므로, 그 상태에서 팝업을 여는 순간 이 정규식에 걸려 하드 리로드된다. 리로드되면서 캐시가 새로 잡히니 그 뒤로는 안 난다.</li>
+<li><strong>확인</strong> — 리로드를 넘어 살아남는 값이라 사후에도 볼 수 있다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nx">sessionStorage</span><span class="p">.</span><span class="nx">getItem</span><span class="p">(</span><span class="s1">'vp:chunk-reload'</span><span class="p">)</span><span class="w">   </span><span class="c1">// 경로가 있으면 자가치유가 돌았다는 뜻</span>
+</code></pre></div>
+  Network 탭의 <code>504 (Outdated Optimize Dep)</code> 나 <code>/assets/*.js</code> 404 가 같이 보이면 확정.</li>
+<li><strong>처방</strong> — dev 는 <code>rm -rf node_modules/.vite</code> → vite 재기동 → 강력 새로고침. 운영에서 같은 증상이면 그건 배포 직후 stale 청크라 <strong>의도대로 동작한 것</strong>이다.</li>
+</ul>
+<h2 id="27-selectfilelist-union">27. 첨부 목록에 레거시 문서가 안 보인다 (<code>selectFileList</code> UNION 분기)<a class="headerlink" href="#27-selectfilelist-union" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong> — CRS 견적서 첨부 목록에 <code>TB_CMS_ATFILE</code> 것만 나오고 레거시 <code>SKR_DOC_MST</code> 문서가 통째로 빠진다.</li>
+<li><strong>원인</strong> — 백엔드 <code>FileDataService.selectFileList</code> 가 <strong><code>DOC_TYPE</code>·<code>COMP_CD</code> 로 쿼리를 갈아탄다.</strong>
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">StringUtils</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="n">SEARCH</span><span class="p">.</span><span class="na">DOC_TYPE</span><span class="p">,</span><span class="w"> </span><span class="s">"RP"</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="c1">// COMP_CD 별 selectFileListUnionSNKO / HALK / HSLI  (레거시 SKR_DOC_MST UNION TB_CMS_ATFILE)</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="c1">// selectFileList  (TB_CMS_ATFILE 만)</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="p">}</span>
+</code></pre></div>
+  <code>e-attach-file-grid</code> 의 <code>list-param</code> 에서 이 둘을 빠뜨리면 <code>else</code> 로 떨어져 레거시 문서가 사라진다. 조회는 성공하고 건수만 줄어서 버그로 보이지 않는 게 함정.</li>
+<li><strong>처방</strong> — CRS 계열은 <code>:list-param="{ MNGT_NO, DOC_TYPE: 'RP', COMP_CD }"</code> 를 반드시 함께 넘긴다.</li>
+</ul>
+<h2 id="28-n">28. 메시지 줄바꿈이 <code>\n</code> 글자 그대로 보인다<a class="headerlink" href="#28-n" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong> — <code>$message.warning( $lang('MSGxxxxxx') )</code> 결과가 <code>... 입니다. \n\n사용 가능한 ...</code> 처럼 백슬래시-n 이 그대로 출력된다.</li>
+<li><strong>원인</strong> — 코드가 아니라 <strong>사전 데이터</strong>다. <code>EMsgBox</code> 는 이미 <code>white-space: pre-line</code> 이라 실제 개행이면 정상 렌더된다. <code>TB_CMS_DATA_DIC</code> 에 개행을 <code>\n</code> <strong>두 글자로</strong> 입력한 항목만 이렇게 보인다(2026-09-03 기준 사전 전체에서 <code>MSG000400</code> 1건, 정상 항목 <code>MSG000428~431</code> 은 실제 개행).</li>
+<li><strong>처방</strong> — 코드에서 일괄 치환하지 말 것(정상 항목까지 건드린다). 해당 사전 항목만 실제 줄바꿈으로 수정한다.</li>
+<li><strong>확인법</strong> — <code>/api/languageMap</code> 응답을 받아 <code>JSON.stringify(value)</code> 로 보면 <code>\\n</code>(리터럴) 과 <code>\n</code>(실제 개행) 이 구분된다.</li>
+</ul>
+<h2 id="29-chk-true">29. 체크박스 컬럼(<code>chk: true</code>)의 체크박스가 왼쪽으로 치우친다<a class="headerlink" href="#29-chk-true" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong> — 체크박스 전용 컬럼인데 체크박스가 셀 중앙이 아니라 왼쪽에 붙고, 헤더의 전체선택 체크박스와 행 체크박스가 서로 몇 px 어긋나 보인다.</li>
+<li><strong>원인 두 가지</strong></li>
+<li><strong>헤더와 셀의 중앙 정렬 방식이 다르다.</strong> <code>global.scss</code> 의 <code>.ag-header-checkbox-center</code> 는 <code>justify-content: center</code>, <code>.ag-cell-checkbox-center</code> 는 <code>padding-left: 8px</code> 로 왼쪽 고정이다.</li>
+<li><strong>balham 이 체크박스에 <code>margin-right: 12px</code>(<code>--ag-cell-widget-spacing</code>)를 준다.</strong> 셀 텍스트와 띄우려는 값인데 체크박스만 있는 컬럼에는 띄울 텍스트가 없다. flex 가 <code>체크박스 16px + 여백 12px = 28px</code> 를 40px 안에서 중앙에 놓으므로 체크박스가 <strong>6px 왼쪽</strong>으로 밀린다.
+     <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>셀:   [ 311 ─────────── 351 ]  중심 331
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>내용: [ 317 ☑16 ][ 여백 12 ]   → 체크박스 중심 325
+</code></pre></div></li>
+<li><strong>처방</strong> — 두 클래스를 같은 방식(중앙)으로 맞추고 <code>margin-right</code> 를 없앤다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nc">.ag-header-checkbox-center</span><span class="o">,</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nc">.ag-cell-checkbox-center</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="nt">display</span><span class="nd">:</span><span class="w"> </span><span class="nt">flex</span><span class="w"> </span><span class="o">!</span><span class="nt">important</span><span class="o">;</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="nt">align-items</span><span class="nd">:</span><span class="w"> </span><span class="nt">center</span><span class="o">;</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="nt">justify-content</span><span class="nd">:</span><span class="w"> </span><span class="nt">center</span><span class="o">;</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="nt">padding-left</span><span class="nd">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="o">!</span><span class="nt">important</span><span class="o">;</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="nt">padding-right</span><span class="nd">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="o">!</span><span class="nt">important</span><span class="o">;</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="p">}</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="nc">.ag-header-checkbox-center</span><span class="w"> </span><span class="nc">.ag-header-select-all</span><span class="o">,</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="nc">.ag-cell-checkbox-center</span><span class="w"> </span><span class="nc">.ag-selection-checkbox</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="w">    </span><span class="nt">margin-right</span><span class="nd">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="o">!</span><span class="nt">important</span><span class="o">;</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="p">}</span>
+</code></pre></div></li>
+<li>⚠️ <strong>전역 규칙을 고치면 <code>chk: true</code> 를 쓰는 다른 화면(<code>EirExportIssue</code> 등)도 같이 움직인다.</strong> <code>EAttachFileGrid</code> 는 자기 그리드(<code>.attach-file-ag</code>)로 스코프를 걸어 적용했다. 원인이 전역 CSS 라 다른 화면도 같은 증상일 가능성이 높지만, 범위를 넓히는 건 별건으로 둔다.</li>
+<li><strong>진단 팁</strong> — 눈으로 재지 말고 <code>getBoundingClientRect()</code> 로 셀 중심과 체크박스 중심을 찍어 비교하면 원인(정렬 vs 마진)이 바로 갈린다.</li>
+</ul>
+<h2 id="30-504-nginx-proxy_read_timeout">30. "저장은 됐는데 화면은 실패(504)" — nginx <code>proxy_read_timeout</code><a class="headerlink" href="#30-504-nginx-proxy_read_timeout" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 사용자가 저장 실패(504)를 신고하는데 <strong>DB 에는 데이터가 들어가 있다.</strong> 오래 걸리는 저장(CRS 견적 엑셀 업로드가 대표)에서만 난다.</li>
+<li><strong>원인</strong>: <code>nginx.conf</code> 의 <code>location /api/</code> 에 <code>proxy_read_timeout</code> 이 없어 <strong>nginx 기본값 60초</strong>가 적용됐다. 60초가 지나면 nginx 가 504 를 돌려주는데, <strong>그건 nginx 와 브라우저 사이의 사정일 뿐 백엔드는 모른다.</strong> 백엔드는 끝까지 돌아 <strong>커밋까지 마친 뒤</strong> 응답을 쓰려다 <code>ClientAbortException</code>(Broken pipe)으로 깨진다.
+  ★중간 타임아웃은 <strong>작업을 취소하지 않는다 — 기다리기를 포기할 뿐이다.</strong>
+  화면 axios 는 300초(<code>util/http/index.ts</code>)였지만 그 앞의 60초에서 먼저 잘려 <strong>무의미했다.</strong>
+  (2026-09-18 실측: 887행 저장 74.6초 → 10:13:17 요청 / 10:14:17 nginx 504 / 10:14:32 백엔드 완주. 30일 누적 23건 — <code>CrsEstUploadExl</code> 12 · <code>CrsEstimate</code> 9 · <code>EirImportIssue</code> 2.)</li>
+<li><strong>해결</strong>: <code>location /api/</code> 에 <code>proxy_read_timeout 300s</code> / <code>proxy_send_timeout 300s</code> — axios 와 같은 값으로 맞춘다. 백엔드↔온프렘 Oracle 의 <strong>약 240초 벽</strong>(<code>ORA-17002</code>)이 이보다 먼저 오므로, 240초를 넘는 저장은 DB 에서 실제로 실패한다 = <strong>화면의 실패와 실제가 일치한다.</strong>
+  ⚠️저장만 골라서 길게 줄 수는 <strong>없다</strong> — 저장도 조회도 같은 URI(VMS 통합 엔드포인트 <code>/api/vendor/comm/executeVendorCommonProcedure</code>)라 <code>location</code> 분기가 불가능하다.</li>
+<li>★<strong>nginx 300초보다 앞에 Azure 입구 240초가 있다</strong>(2026-11-18 확인, Infra #123). ACA HTTP ingress 의 요청 상한이 공식 문서에 240초로 적혀 있다. <code>az containerapp ingress show</code> 에는 항목이 없어서 그동안 "확인 불가"로 두었던 값이다.<ul>
+<li>브라우저→프론트, nginx→백엔드 둘 다 ACA 입구를 지난다. 그래서 240초를 넘는 <code>/api</code> 요청은 nginx 설정과 상관없이 입구에서 끊긴다. <strong>nginx 를 300초보다 늘려도 소용없다.</strong></li>
+<li>위 Oracle 벽과 값이 비슷해서 "화면의 실패와 실제가 일치한다" 는 결론은 그대로다.</li>
+<li>더 길게 받아야 하면 Premium ingress(상한을 늘릴 수 있다고 한다)나 비동기 처리를 봐야 한다.</li>
+<li>요청 전체 시간인지 응답이 멈춰 있는 시간인지는 문서마다 달리 읽힌다. 응답을 계속 흘려보내는 다운로드(선택 다운로드 zip)도 상한은 전체 240초로 보수적으로 잡았다.</li>
+</ul>
+</li>
+<li><strong>재발 시 조사</strong>(이 3층을 맞춰보면 바로 갈린다):
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c">// ① nginx 가 끊었는지</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">ContainerAppConsoleLogs_CL</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="p">|</span><span class="w"> </span><span class="k">where</span><span class="w"> </span><span class="n">ContainerAppName_s</span><span class="w"> </span><span class="p">==</span><span class="w"> </span><span class="s">'&lt;프론트 앱 이름&gt;'</span><span class="w"> </span><span class="k">and</span><span class="w"> </span><span class="n">Log_s</span><span class="w"> </span><span class="k">has</span><span class="w"> </span><span class="s">'upstream timed out'</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="c">// ② 백엔드는 성공했는지 — ResultCode 200 인데 Success=false 면 이 건이다</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="n">AppRequests</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="k">where</span><span class="w"> </span><span class="n">toreal</span><span class="p">(</span><span class="n">DurationMs</span><span class="p">)</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="mi">60000</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="c">// ③ 응답을 쓰다 깨졌는지</span>
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="n">AppExceptions</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="k">where</span><span class="w"> </span><span class="n">ProblemId</span><span class="w"> </span><span class="k">has</span><span class="w"> </span><span class="s">'ClientAbortException'</span>
+</code></pre></div></li>
+<li><strong>근거</strong>: <code>nginx.conf</code> <code>location /api/</code>, Infra #38. — PR #210.</li>
+</ul>
+<h2 id="31-upper-case-err-err">31. <code>upper-case</code> 인데 소문자가 섞여 전송된다 (<code>ERR</code> 로 보이는데 <code>ERr</code> 이 나감)<a class="headerlink" href="#31-upper-case-err-err" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: <code>:upper-case="true"</code> 인 입력에 코드를 넣고 조회하면 결과가 안 나온다. 화면에는 <code>ERR</code> 로 보이는데 개발자도구 네트워크 페이로드는 <strong><code>ERr</code></strong> 이다. 마지막 한두 글자만 소문자다.</li>
+<li><strong>원인</strong>: <code>DxTextBoxProxy</code>(<code>plugins/dev-extreme.ts</code>)가 대문자 처리를 두 군데서 하는데, <strong>값을 실제로 바꾸는 쪽이 <code>keyup</code> 에만 걸려 있었다.</strong><ul>
+<li><code>changeUpperCase()</code> → input 에 CSS <code>text-transform: uppercase</code>. <strong>보이기만</strong> 대문자다.</li>
+<li><code>onPressKeyUp()</code> → keyup 마다 DOM <code>input.value</code> 를 대문자로 덮어쓴다. <strong>여기가 유일한 값 변환</strong>이었다.</li>
+</ul>
+</li>
+</ul>
+<p>그래서 <strong>keyup 을 안 타는 경로는 변환을 통째로 건너뛴다.</strong> 그런데 CSS 가 대문자로 보여주므로 <strong>사용자는 절대 눈치챌 수 없다.</strong></p>
+<p>실측(2026-09-21, 하네스):</p>
+<table>
+<thead>
+<tr>
+<th>입력 방법</th>
+<th>전송값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>키보드 타이핑</td>
+<td><code>ERR</code> (정상)</td>
+</tr>
+<tr>
+<td><strong>키 이벤트 없는 입력</strong> (우클릭 붙여넣기 · IME 확정 · 자동완성 · 드래그&amp;드롭)</td>
+<td><strong><code>ERr</code></strong></td>
+</tr>
+<tr>
+<td><code>Ctrl+V</code> 붙여넣기</td>
+<td><code>ERR</code> (<code>v</code> 의 keyup 이 보정)</td>
+</tr>
+<tr>
+<td><strong>마지막 글자 keyup 보다 조회가 먼저</strong> (빠른 타이핑 + Enter)</td>
+<td><strong><code>ERr</code></strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>해결</strong>: 값 경로인 <code>parseValue()</code> 에서 변환한다. <code>internalValue</code> setter · <code>value</code> watcher · 초기값이 전부 이 함수를 지나므로 위 경로가 모두 덮인다. DOM 을 건드리는 <code>onPressKeyUp</code> 은 커서 처리 때문에 그대로 둔다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nx">parseValue</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">value</span><span class="o">:</span><span class="w"> </span><span class="kt">any</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">getUpperCase</span><span class="p">(</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">getSplitLength</span><span class="p">(</span><span class="w"> </span><span class="nx">value</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="p">}</span>
+</code></pre></div></li>
+<li>★<strong>레거시에도 있던 결함이다(회귀 아님).</strong> 레거시 <code>plugins/dev-extreme.js</code> 에는 이 <code>parseValue</code> 가 <strong>주석 처리</strong>돼 있고 내용이 위와 같다. 누군가 값 경로 변환을 끄고 keyup + CSS 로 우회한 것이며, 이유는 레거시 git 최초 커밋부터 주석이라 확인되지 않는다. 껐던 이유로 가장 의심되는 <strong>커서 튐</strong>은 실측에서 재현되지 않았다(중간 삽입 <code>AXBC</code>/커서 2, <code>valueChangeEvent='keyup'</code> 모드 포함).</li>
+<li><strong>관련(수정 안 함)</strong>: <code>ECodeBox</code> 도 <code>onInternalValueChanged</code> 에 변환이 없어 같은 구멍이 있다(레거시 <code>UCodeBox</code> 와 동일). 다만 코드 조회 비교값에는 <code>changeUpper()</code> 를 쓰고 있어 <strong>조회는 대소문자를 흡수</strong>한다 → 소문자 입력을 허용하는 동작으로 두기로 했다(2026-09-21 판단). 저장값이 소문자로 남는 것은 감수한다.</li>
+<li><strong>근거</strong>: <code>src/plugins/dev-extreme.ts</code> <code>DxTextBoxProxy.parseValue</code>. — PR #215.</li>
+</ul>
+<h2 id="32-pdf">32. 리포트 PDF 만 레이아웃이 무너진다 (화면 뷰어는 멀쩡) — 운영에서만<a class="headerlink" href="#32-pdf" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: <code>CmsHtmlReportPopup</code> 에서 <code>📄 PDF</code>(또는 <code>🖨 인쇄</code>)를 누르면 나온 PDF 가 무너져 있다.<ul>
+<li>표 보더 · 회색 표 헤더 · 초록 룰이 <strong>전부 없다</strong></li>
+<li>제목이 26pt 가운데가 아니라 본문 크기로 왼쪽에 붙는다</li>
+<li>메타박스가 좌우로 안 나뉘고 세로로 쌓인다</li>
+<li>날짜가 <code>2026-</code> / <code>05-26</code> 두 줄로 쪼개진다</li>
+<li><strong>여러 장이 한 장 위에 겹쳐 찍힌다</strong>(행 번호가 두 번 나오고 중간에 레터헤드가 끼어 보인다)
+  화면 뷰어와 <strong>로컬 dev 인쇄는 멀쩡하다.</strong> 운영에서만 나온다.</li>
+</ul>
+</li>
+<li><strong>원인</strong>: 인쇄 iframe 에 스타일을 이식한 뒤 <strong>로드를 기다리지 않고 <code>print()</code> 를 호출</strong>하고 있었다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// 문제의 분기 — else 가지는 한 번도 실행되지 않는다</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">doc</span><span class="p">.</span><span class="nx">readyState</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'complete'</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="nx">fire</span><span class="p">()</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="k">else</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="w"> </span><span class="s1">'load'</span><span class="p">,</span><span class="w"> </span><span class="nx">fire</span><span class="w"> </span><span class="p">)</span>
+</code></pre></div>
+  ★<code>doc.close()</code> 직후 <code>readyState</code> 는 <strong>이미 <code>complete</code></strong> 다(실측). 그래서 항상 즉시 인쇄로 간다.<ul>
+<li><strong>dev</strong>: 앱 CSS 가 인라인 <code>&lt;style&gt;</code> → <code>textContent</code> 복사라 <strong>동기 적용</strong> → 멀쩡하게 보인다</li>
+<li><strong>운영 빌드</strong>: 앱 CSS 가 전부 <code>&lt;link rel="stylesheet"&gt;</code> → 재링크는 <strong>비동기</strong> → <strong>스타일 0 개로 인쇄된다</strong></li>
+</ul>
+</li>
+</ul>
+<p>운영 빌드에서 <code>print()</code> 호출 <strong>그 순간</strong>을 측정한 값:</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>수정 전</th>
+<th>수정 후</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>적용된 스타일시트</td>
+<td><strong>3 / 10</strong></td>
+<td>10 / 10</td>
+</tr>
+<tr>
+<td><code>.rp-title</code></td>
+<td><code>16px</code> / <code>start</code></td>
+<td><code>26px</code> / <code>center</code></td>
+</tr>
+<tr>
+<td>표 셀 보더</td>
+<td><strong><code>0px</code></strong></td>
+<td><code>1px</code></td>
+</tr>
+<tr>
+<td><code>white-space</code></td>
+<td><strong><code>normal</code></strong></td>
+<td><code>nowrap</code></td>
+</tr>
+<tr>
+<td><code>.rp-meta</code> display</td>
+<td><strong><code>block</code></strong></td>
+<td><code>flex</code></td>
+</tr>
+</tbody>
+</table>
+<p>겹침까지 가는 경로는 이렇다 — <code>nowrap</code> 이 풀려 날짜가 두 줄이 되고, 행이 부풀어 <strong>인쇄 CSS 가 강제한 <code>.hr-page{height:297mm}</code></strong> 를 넘긴다. 넘친 내용은 흐르지 못하고 다음 장 위에 그대로 그려진다.
+- <strong>해결</strong>: <code>&lt;link&gt;</code> 가 실제로 로드된 뒤에 인쇄한다. 이미 <code>sheet</code> 가 붙은 링크는 건너뛰고, <code>error</code> 도 카운트하며(못 받아도 인쇄는 진행), 5 초 안전 타임아웃을 둔다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">links</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Array</span><span class="p">.</span><span class="kr">from</span><span class="p">(</span><span class="w"> </span><span class="nx">doc</span><span class="p">.</span><span class="nx">querySelectorAll</span><span class="p">(</span><span class="w"> </span><span class="s1">'link[rel="stylesheet"]'</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">).</span><span class="nx">filter</span><span class="p">(</span><span class="w"> </span><span class="nx">l</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="o">!</span><span class="nx">l</span><span class="p">.</span><span class="nx">sheet</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="o">!</span><span class="nx">links</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">fire</span><span class="p">();</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="kd">let</span><span class="w"> </span><span class="nx">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">links</span><span class="p">.</span><span class="nx">length</span><span class="p">,</span><span class="w"> </span><span class="nx">fired</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="kd">const</span><span class="w"> </span><span class="nx">once</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="o">!</span><span class="nx">fired</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">fired</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span><span class="w"> </span><span class="nx">fire</span><span class="p">()</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">tick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="o">--</span><span class="nx">left</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">0</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="nx">once</span><span class="p">()</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="nx">links</span><span class="p">.</span><span class="nx">forEach</span><span class="p">(</span><span class="w"> </span><span class="nx">l</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="w">    </span><span class="nx">l</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="w"> </span><span class="s1">'load'</span><span class="p">,</span><span class="w"> </span><span class="nx">tick</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">once</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="w">    </span><span class="nx">l</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="w"> </span><span class="s1">'error'</span><span class="p">,</span><span class="w"> </span><span class="nx">tick</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">once</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="p">}</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="nx">setTimeout</span><span class="p">(</span><span class="w"> </span><span class="nx">once</span><span class="p">,</span><span class="w"> </span><span class="mf">5000</span><span class="w"> </span><span class="p">)</span>
+</code></pre></div>
+- ★<strong>이 결함은 dev 검증으로는 절대 안 잡힌다.</strong> §19 의 인쇄 레이아웃 5 건(PR #153)을 로컬 dev 에서 재고 고쳤는데, 정작 운영에서는 그 CSS 자체가 안 붙고 있었다. <strong>인쇄 관련 수정은 <code>vite build</code> + <code>vite preview</code> 로 확인할 것.</strong>
+- <strong>점검 레시피</strong>: <code>print()</code> 를 가로채 그 시점 상태를 찍는다. <code>Node.prototype.appendChild</code> 를 감싸 <code>aria-hidden</code> iframe 이 붙는 순간 <code>contentWindow.print</code> 를 교체하면, 셸의 실제 경로를 그대로 타면서 <code>doc.styleSheets.length</code> 와 <code>getComputedStyle</code> 을 잴 수 있다. ⚠️MutationObserver 로는 못 잡는다 — 콜백이 마이크로태스크라 <code>doc.write</code>/<code>close</code> 가 먼저 끝난다.
+- <strong>근거</strong>: <code>src/pages/cms/popup/CmsHtmlReportPopup/index.vue</code> <code>nativePrint()</code>. — PR #226.</p>
+<h2 id="33-no">33. 리포트 행 번호(<code>No.</code>)가 페이지 경계에서 겹치거나 건너뛴다<a class="headerlink" href="#33-no" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 1 페이지가 <code>29</code> 로 끝나는데 2 페이지도 <strong><code>29</code></strong> 로 시작한다. 마지막 행이 <code>41</code> 인데 <code>GRAND TOTAL</code> 은 <code>Count : 42</code>. 화면 뷰어와 PDF 양쪽 다.</li>
+<li><strong>원인</strong>: 셸이 각 페이지에 넘기는 시작 인덱스가 <code>:start-index="pi * rowsPerPage"</code> 였다. 그런데 <code>computePages()</code> 의 자동 분할은 <strong>행의 실제 높이</strong>로 나누므로 <strong>페이지마다 행 수가 다르다.</strong> 고정값 <code>rowsPerPage</code> 는 이제 측정 실패 시 폴백값일 뿐이라, 둘이 어긋난다.</li>
+<li><strong>해결</strong>: 앞 페이지들의 <strong>실제 행 수</strong>를 누적한다.
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nx">pageStarts</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">out</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[]</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="nx">acc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">rows</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">pages</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">out</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="w"> </span><span class="nx">acc</span><span class="w"> </span><span class="p">);</span><span class="w"> </span><span class="nx">acc</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="nx">rows</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nx">out</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="p">}</span>
+</code></pre></div></li>
+<li><strong>영향 범위</strong>: <code>start-index</code> 를 실제로 찍는 리포트는 <code>CrsInvoiceDetailReport</code> · <code>CrsEstimateListReport</code> 둘이다. 나머지 셋은 받기만 하고 쓰지 않는다.</li>
+<li><strong>근거</strong>: <code>src/pages/cms/popup/CmsHtmlReportPopup/index.vue</code> <code>pageStarts</code>. — PR #226.</li>
+</ul>
+<h2 id="34">34. 배포 후에도 옛 탭이 옛 코드로 저장한다<a class="headerlink" href="#34" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 고친 기능이 배포됐는데 운영 로그에는 고치기 전 동작이 찍힌다. 2026-09-30 <code>CrsEstUploadExl</code> 에서 1,695행이 나뉘지 않고 한 번에 세 번 저장돼 240초 벽에 걸렸다(분할 저장 PR #230 배포 하루 뒤, Infra #49).</li>
+<li><strong>원인</strong>: SPA 는 한 번 받은 화면 코드를 탭이 닫힐 때까지 메모리에 들고 있다. 그 화면에 머무는 동안은 서버에 화면 코드를 다시 요청하지 않으므로 §7 의 자가치유도 걸리지 않는다. 사무실 PC 에서 탭을 며칠씩 띄워 두는 협력사 사용자에게 흔하다.</li>
+<li><strong>판별</strong>: 프론트 nginx 접근 로그에서 그 IP·UA 가 배포 이후 해당 화면 청크(<code>/assets/index-&lt;해시&gt;.js</code>)를 받았는지 본다. 받은 기록이 있어도 <strong>같은 PC 의 다른 탭</strong>이거나 <strong>같은 사무실 NAT 뒤 다른 PC</strong> 일 수 있어 서버 로그만으로 확정은 어렵다.</li>
+<li><strong>해결</strong>: 새 배포 감지(<code>stores/appVersion.ts</code>). 빌드마다 <code>dist/version.json</code> 에 빌드 ID 를 쓰고 화면이 5분마다, 그리고 탭으로 돌아올 때 비교해 다르면 헤더 아래 배너(<code>A new version is available. Please refresh the page.</code> + <code>[Refresh]</code>)를 띄운다. 큰 손해가 나는 저장(<code>CrsEstUploadExl</code>)은 저장 직전에 다시 확인해 막는다. 새로고침 전까지 배너와 차단이 유지된다.</li>
+<li>⚠️<strong>이 장치는 그것이 들어간 빌드를 받은 탭부터 동작한다.</strong> 그 이전부터 열려 있던 탭은 여전히 안내를 받지 못한다.</li>
+<li><strong>★<code>/login</code> 사각지대와 그 보완(2026-10-13)</strong>: 배너·5분 타이머는 <strong>셸 화면에서만</strong> 돈다. 그런데 401 리다이렉트가 <code>main.ts</code> 의 <code>setAuthRedirect( () =&gt; router.push('/login') )</code> — <strong>라우터 이동이라 번들이 그대로 남는다</strong>(기본값은 <code>location.assign</code> 이었는데 부팅 때 라우터로 교체된다). 그래서 옛 탭이 세션 만료로 로그인 화면에 떨어지면 <strong>옛 번들 그대로인데 하필 거기서 감시가 꺼졌다.</strong> 코드 주석의 <em>"로그인 화면은 들어오는 순간 이미 새 빌드"</em> 라는 전제가 틀렸던 것이다.<ul>
+<li>실제 사건 — 2026-10-13 09:34, 협력사 계정이 <strong>6일 전(10-07 09:09 배포)에 삭제된</strong> 엔드포인트 <code>POST /api/vendor/comm/selectVendorCommonProcedure</code> 를 호출해 500(<code>NoHandlerFoundException</code>) 2건. 에러로그의 <strong><code>MENU: /login</code></strong> 이 이 경로의 흔적이다.</li>
+<li>보완 — 로그인 화면에서는 <strong>배너가 아니라 즉시 <code>location.reload()</code></strong>. 입력 중인 업무 데이터가 없어 안전하다.</li>
+<li>★<strong>보는 시점은 "로그인 화면에 들어온 순간" 하나뿐이다</strong>(<code>watch(route.path)</code>). 타이머로도, <code>visibilitychange</code> 로도 보지 않는다 — <strong>비밀번호를 치다가 새로고침되면 사용자가 두 번 치게 된다.</strong> 진입 직후(아직 입력 전)에만 돌아 입력을 날리지 않는다.</li>
+<li>★<strong>루프 방지 필수</strong> — 운영은 <code>minReplicas: 2</code>/<code>maxReplicas: 3</code> 이라 <strong>롤링 배포 중 새 <code>version.json</code> 과 옛 <code>index.html</code> 을 번갈아 받을 수 있다.</strong> <code>sessionStorage</code> 에 새로고침한 빌드 ID(<code>appVersion.latestBuildId</code>)를 적어 같은 빌드로는 한 번만 한다. 저장이 막힌 환경에서는 루프를 못 막으므로 <strong>아예 하지 않는다.</strong></li>
+<li>새로고침이 새 번들을 받는 것은 보장된다 — <code>index.html</code> 은 nginx <code>Cache-Control: no-cache</code>, <code>version.json</code> 은 쿼리버스팅+<code>no-store</code>, 서비스워커 없음.</li>
+<li>남는 틈 — <em>로그인 화면을 띄워둔 채 배포되고 그대로 로그인</em> 하는 경우. 옛 번들로 들어가지만 직후 셸 배너가 받는다. 그때 <code>Refresh</code> 를 눌러도 <strong>세션이 서버 쿠키라 재로그인은 필요 없다</strong>(<code>bootstrap.ts</code> 의 <code>http.$session()</code> 이 복원).</li>
+</ul>
+</li>
+<li><strong>★"No endpoint POST /api/…" 404 를 보면 옛 탭부터 의심</strong>할 것(2026-11-04 백엔드 PR #293 전에는 500 으로 나갔다. 에러로그 <code>ERR_CLS</code> 는 그대로 <code>NoHandlerFoundException</code>). 서버·프론트 <strong>양쪽 소스에 그 경로가 0건</strong>인데 호출이 오면 그것이다. 삭제된 엔드포인트의 배포 시점과 호출 시각 차이가 곧 그 탭이 살아 있던 기간이다.</li>
+<li><strong>재현</strong>: dev 서버는 빌드 ID 가 비어 있어 안 된다. <code>vite build</code> → <code>dist/version.json</code> 의 <code>buildId</code> 를 다른 값으로 바꿈 → <code>vite preview</code> → 로그인 → 다른 탭에 갔다가 돌아오기. <code>/login</code> 자동 새로고침은 로그인 화면으로 <strong>라우터 이동</strong>해야 보인다(주소창으로 직접 들어가면 이미 새 빌드라 안 돈다).</li>
+<li><strong>근거</strong>: <code>src/stores/appVersion.ts</code>, <code>src/App.vue</code>(배너·확인 주기·<code>fnReloadIfStaleOnLogin</code>), <code>src/main.ts</code>(<code>setAuthRedirect</code>), <code>vite.config.ts</code>(<code>emit-version-json</code>, <code>VITE_BUILD_ID</code>), <code>src/pages/crs/CrsEstUploadExl/index.vue</code> <code>fnSave</code>.</li>
+</ul>
+<h2 id="35-0-0">35. 셀 값을 <code>0</code> 으로 바꾸거나 <code>0</code> 을 지운 수정이 저장되지 않는다<a class="headerlink" href="#35-0-0" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 수량, 금액, 요율 칸을 <code>0</code> 으로 바꾸거나 <code>0</code> 을 지우고 저장하면 화면에서는 저장된 것처럼 보이는데 DB 에는 반영되지 않는다.</li>
+<li><strong>원인</strong>: 어댑터가 셀 편집 전후 값을 <code>(old || '') !== (new || '')</code> 로 비교했다. <code>0 || ''</code> 이 <code>''</code> 라서 <code>0 → ''</code>, <code>'' → 0</code> 이 "변경 없음"으로 판정돼 변경분(CUD) 캐시에 안 들어갔다(<code>getItems()</code> 로 저장하는 화면 전부).</li>
+<li><strong>해결</strong>(Infra #82, FE #256): <code>null</code>, <code>undefined</code>, <code>''</code> 는 같은 빈 값으로 보고 숫자 <code>0</code> 만 따로 구분하는 비교(<code>AgGridAdapter.ts</code> <code>isSameCellValue</code>). <code>'' → null</code> 같은 눈에 안 보이는 차이는 여전히 변경으로 보지 않는다.</li>
+<li><strong>같이 고친 것</strong>: 숫자 편집기 <code>AgNumberBoxEditor</code> 는 값이 없는(<code>undefined</code>) 칸을 열었다 닫기만 해도 <code>0</code> 을 커밋해, 새 비교에선 손대지 않은 행이 저장 대상이 됐다. 실제 입력이 없으면 원래 값을 돌려주게 했다.</li>
+<li><strong>남는 동작(의도)</strong>: 숫자 편집기로 값을 지우면 <code>0</code> 이 들어간다 — 숫자 칸을 NULL 로 되돌리는 방법은 없다(사용자 결정 2026-10-08).</li>
+<li><strong>근거</strong>: <code>src/util/ag-grid/grid/AgGridAdapter.ts</code>, <code>src/components/manual/ag-grid/vue/AgNumberBoxEditor.vue</code>, 테스트 <code>__tests__/AgGridAdapter.spec.ts</code>, <code>AgNumberBoxEditor.spec.ts</code>.</li>
+</ul>
+<h2 id="36-setfocusedcellbyrowindex-is-not-a-function">36. 잘못된 값 입력 뒤 포커스를 옮기다 <code>setFocusedCellByRowIndex is not a function</code><a class="headerlink" href="#36-setfocusedcellbyrowindex-is-not-a-function" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 그리드 시간 칸에 잘못된 값을 넣으면 경고는 뜨는데 그 뒤 콘솔에 TypeError 가 나고, 칸으로 포커스가 돌아가지 않는다.</li>
+<li><strong>원인</strong>: <code>adapter.getSelectedNode()</code> 가 돌려주는 것은 ag-grid <strong>RowNode</strong> 다. <code>setFocusedCellByRowIndex</code> 는 RowNode 가 아니라 <strong>어댑터</strong> 메서드인데 <code>node.setFocusedCellByRowIndex(...)</code> 로 불렀다. 레거시에서 그대로 옮겨 온 패턴이라 여러 화면에 복사돼 있었다.</li>
+<li><strong>해결</strong>(Infra #82, FE #255, #258): <code>adapter.setFocusedCellByRowIndex( node.rowIndex, colId, isStartEditing )</code> 로. 고친 곳: FdsOrdMgt(3곳), FdsOrderMgtByCntrPopup(2곳), MvsCntrMove, FdsCntrMoveUpload.</li>
+<li><strong>새로 쓸 때</strong>: RowNode(<code>getSelectedNode()</code>, <code>forEachNode</code> 콜백 인자)에는 <code>data</code>, <code>rowIndex</code>, <code>setDataValue</code> 같은 ag-grid 메서드만 있다. 포커스, 편집 시작, 셀 값 쓰기는 어댑터(<code>setFocusedCellByRowIndex</code>, <code>setCellValue</code>)로 한다.</li>
+<li><strong>같은 화면들의 시간 검사 <code>fnTimeValidation</code></strong> 은 <code>parseInt</code> 결과가 <code>NaN</code> 이면 범위 검사를 통과해 <code>'12'</code>, <code>'abcd'</code> 도 받아들였다 → <code>/^\d{4}$/</code> 가 아니면 거절하도록 같이 고쳤다.</li>
+</ul>
+<h2 id="37">37. 검색 기간 자동 맞춤이 엉뚱하게 동작하거나 아예 안 된다<a class="headerlink" href="#37" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상 ①</strong>: 화면을 연 직후 To 만 바꿨는데(범위는 정상) From 이 To 로 바뀐다. 또는 From 을 To 보다 늦게 골라도 맞춰지지 않는다. 2026-10 운영 FdsInvoice, FdsFeederageMgt 에서 실제로 이랬다.</li>
+<li><strong>원인 ①</strong>: 초기값과 바뀐 값의 <strong>형태가 섞인 채 <code>&gt;</code> 로 비교</strong>했다. 초기값은 화면마다 <code>LocalDate</code>(문자열로 바꾸면 <code>'2026-10-01'</code>), <code>Date</code>, <code>'YYYYMMDD'</code> 문자열로 제각각인데, <code>e-date-box</code> 는 사용자가 건드린 박스만 <code>'YYYYMMDD'</code> 로 바꾸고 처음 그릴 땐 값을 다시 내보내지 않는다.<ul>
+<li><code>LocalDate</code> 와 문자열: <code>'2026-10-01'</code> 과 <code>'20261008'</code> 을 글자로 비교하면 5번째 글자(<code>-</code> 대 숫자)에서 갈려 날짜와 무관하게 항상 거짓</li>
+<li><code>Date</code> 와 문자열: 숫자 비교가 돼 <code>Date</code> 가 왼쪽이면 항상 참, 오른쪽이면 항상 거짓</li>
+</ul>
+</li>
+<li><strong>해결</strong>: <code>DateUtil.isFromAfterTo(from, to)</code> — 두 값을 <code>YYYYMMDD</code> 로 맞춘 뒤 비교하고, 둘 중 하나라도 8자리 날짜가 아니면(빈 값, 입력 중) 맞추지 않는다(FE #262, 테스트 <code>DateUtil</code> spec).</li>
+<li><strong>증상 ②</strong>: 맞춤 함수가 있는데 전혀 동작하지 않는다.</li>
+<li><strong>원인 ②</strong>(FE #262 에서 고친 사례)<ul>
+<li>다른 화면에서 복사하면서 필드명을 안 고침: FdsMoveInspect(화면 <code>FMDT</code>, 코드 <code>FRDT</code>), CrsCntrMove(화면 <code>FM_DT</code>/<code>TO_DT</code>, 코드 <code>FRDT</code>/<code>TODT</code>). 없는 필드를 비교해 늘 거짓</li>
+<li>함수만 있고 날짜 박스에 연결 안 됨: CfsStuffInvoice, TES Expn 3화면</li>
+<li><code>if (e.event)</code> 가드: 달력에서 고르면 <code>e.event</code> 가 없어 달력 선택 때는 안 돈다</li>
+</ul>
+</li>
+<li>새로 만들 때는 <a href="../screen-pattern/">화면 패턴 &gt; 검색 영역 규약</a> 의 형태를 그대로 쓴다.</li>
+</ul>
+<h2 id="38-playwright">38. 로그인한 상태로 화면 동작을 브라우저에서 확인하기 (Playwright)<a class="headerlink" href="#38-playwright" title="Permanent link">&para;</a></h2>
+<p>화면 단위 수정(날짜 맞춤, 입력 처리 등)을 실제 브라우저로 확인할 때 쓴 방법(2026-10-08, FE #262/#263 검증).</p>
+<ul>
+<li>백엔드를 9040 에, 프론트를 <code>vite build</code> 후 <code>API_URL=http://localhost:9040 ./node_modules/.bin/vite preview --port 4040</code> 로 띄운다.</li>
+<li>로그인은 폼 대신 <code>page.request.post</code> 로 로그인 API 를 직접 부른다(본문 형식은 로그인 화면 코드 참고, 세션 쿠키가 브라우저 컨텍스트에 붙는다).</li>
+<li>★<strong>화면마다 <code>page.goto</code> 로 새로 열지 말 것.</strong> 페이지를 새로 읽을 때마다 앱이 다시 뜨는데, 메뉴 목록(<code>menuMap</code>)을 받기 전에 화면 가드(<code>menuAuthGuard</code>)가 돌면 <code>mid</code> 를 못 찾아 <strong>홈으로 튕긴다</strong>. 한 번 <code>/</code> 를 연 뒤 네트워크가 잠잠해지면, 앱 라우터로 이동한다:
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">await</span><span class="w"> </span><span class="nx">page</span><span class="p">.</span><span class="nx">evaluate</span><span class="p">(</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="nx">p</span><span class="p">,</span><span class="w"> </span><span class="nx">m</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="w"> </span><span class="s1">'#app'</span><span class="w"> </span><span class="p">).</span><span class="nx">__vue_app__</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">    </span><span class="p">.</span><span class="nx">config</span><span class="p">.</span><span class="nx">globalProperties</span><span class="p">.</span><span class="nx">$router</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="nx">p</span><span class="p">,</span><span class="w"> </span><span class="nx">query</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">mid</span><span class="o">:</span><span class="w"> </span><span class="nx">m</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">),</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="nx">path</span><span class="p">,</span><span class="w"> </span><span class="nx">mid</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">)</span>
+</code></pre></div></li>
+<li>탭은 keep-alive 라 이전 화면이 숨은 채 DOM 에 남는다 → 선택자에 <code>:visible</code> 을 붙인다. 같은 화면을 다시 열면 이전 값이 남아 있으니, 초기값이 필요한 확인은 그 화면을 처음 열었을 때 먼저 한다.</li>
+<li>브라우저 하나, 로그인 한 번으로 화면을 이어서 열면 화면당 10초 안팎이다(화면마다 브라우저를 새로 띄우면 1~2분).</li>
+<li>권한 없는 화면은 테스트 계정에 <code>.100</code> 에서 역할을 잠시 붙였다가 반드시 원복한다.</li>
+</ul>
+<h2 id="39-ora-06502">39. 화면에서는 못 넣는 값으로 저장이 <code>ORA-06502</code> 로 실패한다 (그리드 붙여넣기)<a class="headerlink" href="#39-ora-06502" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>증상</strong>: 저장 시 <code>Please contact IT Team. (ORA-06502: PL/SQL: 수치 또는 값 오류)</code>. 사용자는 무엇이 잘못됐는지 알 수 없다. 에러 로그 PAYLOAD 를 보면 칸 규격을 넘는 값이 들어 있다 — 2026-10-13 <code>CrsEstimate</code> REP 칸에 <code>WWWW</code>(정상 코드 <code>WW</code>, 2자).</li>
+<li><strong>유입 경로</strong>: 셀을 <strong>선택만 한 상태에서 Ctrl+V</strong> 하면 ag-grid(enterprise 클립보드)가 셀 에디터를 거치지 않고 셀 값에 바로 쓴다. 그래서 에디터 쪽 방어가 전부 무력하다.<ul>
+<li>에디터 <code>maxLength</code> — 타이핑만 막는다</li>
+<li>코드박스 조회, 그리고 마스터에 없는 값을 비우는 <code>codeBoxGuard</code>(2026-09-08 <code>PIP</code> 사고 조치) — 에디터가 열려야 동작한다</li>
+</ul>
+</li>
+<li><strong>왜 메시지가 뭉개지나</strong>: 저장 프로시저는 입력 커서를 <code>TMP_*%rowtype</code> 으로 fetch 한 <strong>다음에</strong> 값을 검사한다. 칸보다 긴 값은 fetch 에서 먼저 터져 공통 예외(<code>pkg_cm.sp_get_err</code>)로 빠진다. 자리수 안의 틀린 코드는 프로시저 검사까지 가서 <code>ZZ - Repair Code Error</code> 처럼 정확한 문구가 나간다 — <strong>문제는 자리수 초과뿐이다.</strong></li>
+<li><strong>해결</strong>: 컬럼에 <code>valueSetter: ValueSetter.maxLength(n)</code>. 셀 값을 쓰는 모든 경로(에디터, 붙여넣기, <code>setDataValue</code>)가 이 세터를 지나므로 붙여넣기까지 막힌다. 넘치면 경고 없이 <code>null</code> 로 비운다(Delete 키로 지운 것과 같은 값). 빈 칸이 보여야 사용자가 알아채고, 필수 칸이면 저장 전 검사에서 걸린다(사용자 결정 2026-10-30, PR #340. 그 전에는 <code>MSG000435</code> 경고 후 기존 값 유지).
+    <div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="p">{</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">    </span><span class="nx">field</span><span class="o">:</span><span class="w"> </span><span class="s1">'REPAIR_CODE'</span><span class="p">,</span><span class="w"> </span><span class="nx">headerName</span><span class="o">:</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">$lang</span><span class="p">(</span><span class="w"> </span><span class="s1">'REP'</span><span class="w"> </span><span class="p">),</span><span class="w"> </span><span class="nx">width</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">70</span><span class="p">,</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="w">    </span><span class="nx">valueSetter</span><span class="o">:</span><span class="w"> </span><span class="nx">ValueSetter</span><span class="p">.</span><span class="nx">maxLength</span><span class="p">(</span><span class="w"> </span><span class="mf">2</span><span class="w"> </span><span class="p">),</span>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">    </span><span class="nx">cellEditorFramework</span><span class="o">:</span><span class="w"> </span><span class="nx">AgCodeBoxEditor</span><span class="p">,</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">    </span><span class="p">...</span>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="p">}</span>
+</code></pre></div></li>
+<li>
+<p><strong>적용 현황</strong></p>
+<table>
+<thead>
+<tr>
+<th>화면</th>
+<th>컬럼(자리수)</th>
+<th>PR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FdsVslPopup</code></td>
+<td>VSL_CD 4</td>
+<td>#207</td>
+</tr>
+<tr>
+<td><code>CrsEstimate</code> 상세</td>
+<td>CMP 3, DMG 2, LOC 4, REP 2</td>
+<td>#271</td>
+</tr>
+<tr>
+<td><code>CrsEstUploadExl</code></td>
+<td>Container No. 11, CMP 3, DMG 2, LOC 4, REP 2</td>
+<td>#271</td>
+</tr>
+<tr>
+<td><code>FdsOrdMgt</code> 오더</td>
+<td>FD_VSL 10(숨김), FD_VSLNM 30, FD_VYG 15</td>
+<td>#340</td>
+</tr>
+<tr>
+<td><code>FdsOrdMgt</code> 컨테이너</td>
+<td>FD_VSLCD 10(숨김), FD_VYG 15(숨김). EQNO 는 제외(아래)</td>
+<td>#340</td>
+</tr>
+<tr>
+<td><code>FdsMoveInspect</code></td>
+<td>FD_VYG 15</td>
+<td>#340</td>
+</tr>
+<tr>
+<td><code>CfsStuffExpn</code> 컨테이너</td>
+<td>EQNO 11, SEALNO 15</td>
+<td>#340</td>
+</tr>
+<tr>
+<td><code>FdsFeederageMgt</code></td>
+<td>EQNO 11, INV_NO 20(에디터 한도 없음 — 두 번 붙여넣은 번호가 20자로 잘린 채 남지 않게)</td>
+<td>#340, #419</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>다른 화면에 넓힐 때</strong></p>
+<ul>
+<li><strong>대상</strong>: 편집 가능한 문자 칸 중 규격이 짧은 것 — 코드박스 칸(<code>AgCodeBoxEditor</code>, 2026-10 기준 23화면 77곳)과 에디터에 <code>maxLength</code> 를 준 칸이 1순위다.</li>
+<li><strong>자리수는 저장 프로시저가 fetch 하는 임시 테이블 기준</strong>으로 정한다. 업무 테이블이나 코드 마스터보다 짧을 수 있다. <code>.100</code> 에서 <code>ALL_TAB_COLUMNS</code> 로 확인한다(예: <code>TMP_CRS_EST.REPAIR_CODE VARCHAR2(2)</code>).</li>
+<li>에디터에 <code>maxLength</code> 가 이미 있으면 같은 값으로 맞춘다(둘이 다르면 타이핑과 붙여넣기의 한도가 달라진다).<ul>
+<li>예외: 에디터 한도가 검색어 한도이고 실제 값은 팝업 콜백(<code>setDataValue</code>)으로 들어오는 칸. 세터는 콜백도 지나므로 에디터 값에 맞추면 정상 선택이 비워진다. 임시 테이블 기준으로 둔다(<code>FdsOrdMgt</code> FD_VSLNM: 에디터 10, 세터 30. 피더 선박명은 최대 24자).</li>
+</ul>
+</li>
+<li><strong>빈 값이 "삭제"를 뜻하는 칸에는 걸지 않는다.</strong> 비우기가 Delete 키와 똑같이 동작하기 때문이다. <code>FdsOrdMgt</code> 컨테이너 EQNO 는 빈 행을 저장에서 빼고(<code>normalizeSaveCntrRows</code>), <code>sp_set_eqno</code> 는 보내지 않은 기존 컨테이너를 삭제(<code>'D'</code>)한다. 세터를 걸면 기존 EQNO 칸에 긴 값을 붙여넣고 저장했을 때 그 컨테이너가 오더와 LINER 테이블에서 빠진다. 그래서 세터 없이, 넘치면 프로시저 <code>ORA-06502</code> 로 저장 전체가 롤백되는 동작을 유지한다(사용자 결정 2026-10-30).</li>
+<li><strong>문자 수 기준</strong>이다. 한글, 태국 문자처럼 멀티바이트가 들어올 수 있는 칸은 바이트 한도와 다르므로 저장 전 검사(<code>ValidateUtil</code>)를 따로 둔다.</li>
+<li><strong>엑셀 업로드로 읽어 들인 행은 세터를 타지 않는다</strong>(<code>setItems</code>). 업로드 화면은 저장 전 검사가 별도로 필요하다 — <code>CrsEstUploadExl</code> 은 <code>ValidateUtil.isAlnum(값, n)</code> 이 같은 자리수로 막는다.</li>
+</ul>
+</li>
+<li><strong>조사 팁</strong>: "화면에서는 입력이 안 되는 값으로 ORA-06502" 가 오면 붙여넣기를 1순위로 본다. 에러 로그 PAYLOAD 의 입력 커서 값과 임시 테이블 컬럼 길이를 대조하면 칸이 특정된다.</li>
+<li><strong>근거</strong>: <code>src/util/ag-grid/value/ValueSetter.ts</code>(<code>maxLength</code>), <code>src/util/ag-grid/grid/codeBoxGuard.ts</code>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Sinokor Merchant Marine — 내부 기술 문서
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.indexes", "toc.follow", "content.code.copy", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

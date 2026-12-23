@@ -1,0 +1,2274 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Vite 5 + Vue 3 프론트엔드 개발자 기술 문서 (자동 생성 레퍼런스 포함)">
+      
+      
+      
+        <link rel="canonical" href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/dev/components/">
+      
+      
+        <link rel="prev" href="../screen-pattern/">
+      
+      
+        <link rel="next" href="../state/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>공통 컴포넌트 - Partner Portal · 개발자 문서</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pretendard:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Pretendard";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="Partner Portal · 개발자 문서" class="md-header__button md-logo" aria-label="Partner Portal · 개발자 문서" data-md-component="logo">
+      
+  <img src="../assets/favicon.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Partner Portal · 개발자 문서
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              공통 컴포넌트
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="green"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="green"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/SinokorOfficial/Vendor-Portal-V2-Frontend" title="저장소로 이동" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Vendor-Portal-V2-Frontend
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  개요
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../build-deploy/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  시작하기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../architecture/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  시스템
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../screen-pattern/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  화면 개발
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../reference/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  자동 추출 레퍼런스
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../troubleshooting/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  운영·트러블슈팅
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  사용자 매뉴얼 ↗
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Partner Portal · 개발자 문서" class="md-nav__button md-logo" aria-label="Partner Portal · 개발자 문서" data-md-component="logo">
+      
+  <img src="../assets/favicon.svg" alt="logo">
+
+    </a>
+    Partner Portal · 개발자 문서
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/SinokorOfficial/Vendor-Portal-V2-Frontend" title="저장소로 이동" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Vendor-Portal-V2-Frontend
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    개요
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시작하기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    시작하기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build-deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    빌드 · 배포 · 환경변수
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시스템
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    시스템
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    아키텍처
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    라우팅
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    코드 컨벤션
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../auth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인증 / 로그인
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 개발
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    화면 개발
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../screen-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 작성 패턴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 컴포넌트
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 컴포넌트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#unplugin-vue-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        자동 등록 (unplugin-vue-components)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        두 디렉터리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        자주 쓰는 공통 컴포넌트
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="자주 쓰는 공통 컴포넌트">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#e-search-area" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        검색 영역 입력값 양끝 공백 제거 (&lt;e-search-area&gt;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-icon-tooltip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도움말 아이콘과 툴팁 (&lt;e-icon-tooltip&gt;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        화면 안에 다른 화면을 탭으로 넣기 (통합 로그 조회)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-attach-file-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &lt;e-attach-file-grid&gt; — 첨부 표준
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="&lt;e-attach-file-grid&gt; — 첨부 표준">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#multi-select" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        선택 다운로드와 다건 삭제 (multi-select)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#50mb-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        업로드 사전검증 — 크기(50MB)와 개수(200장)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        업로드 뒤 — 일부만 실패했을 때
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        루프로 올리는 화면은 동시 수를 묶는다
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#readonly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        조회 전용 (readonly)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        스테이징 모드
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fileserviceselect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        화면이 직접 파일을 고를 때 — FileService.select()
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="화면이 직접 파일을 고를 때 — FileService.select()">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        왜 숨은 input 을 두지 않나
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        권한 구분은 메서드로 한다
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ag-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ag-grid 렌더러/에디터
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    상태 관리 (Pinia)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../http-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HTTP / API 연동
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    자동 추출 레퍼런스
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    자동 추출 레퍼런스
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/screens/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    화면 인벤토리
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/routes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    라우트 표
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 컴포넌트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/stores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pinia 스토어
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    운영·트러블슈팅
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    운영·트러블슈팅
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    트러블슈팅
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://sinokorofficial.github.io/Vendor-Portal-V2-Frontend-docs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    사용자 매뉴얼 ↗
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#unplugin-vue-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        자동 등록 (unplugin-vue-components)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        두 디렉터리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        자주 쓰는 공통 컴포넌트
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="자주 쓰는 공통 컴포넌트">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#e-search-area" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        검색 영역 입력값 양끝 공백 제거 (&lt;e-search-area&gt;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-icon-tooltip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도움말 아이콘과 툴팁 (&lt;e-icon-tooltip&gt;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        화면 안에 다른 화면을 탭으로 넣기 (통합 로그 조회)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-attach-file-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &lt;e-attach-file-grid&gt; — 첨부 표준
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="&lt;e-attach-file-grid&gt; — 첨부 표준">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#multi-select" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        선택 다운로드와 다건 삭제 (multi-select)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#50mb-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        업로드 사전검증 — 크기(50MB)와 개수(200장)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        업로드 뒤 — 일부만 실패했을 때
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        루프로 올리는 화면은 동시 수를 묶는다
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#readonly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        조회 전용 (readonly)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        스테이징 모드
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fileserviceselect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        화면이 직접 파일을 고를 때 — FileService.select()
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="화면이 직접 파일을 고를 때 — FileService.select()">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        왜 숨은 input 을 두지 않나
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        권한 구분은 메서드로 한다
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ag-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ag-grid 렌더러/에디터
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    개요
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../screen-pattern/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    화면 개발
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">공통 컴포넌트<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="unplugin-vue-components">자동 등록 (unplugin-vue-components)<a class="headerlink" href="#unplugin-vue-components" title="Permanent link">&para;</a></h2>
+<p><code>import</code> 없이 템플릿에서 바로 쓰는 컴포넌트는 <code>unplugin-vue-components</code> 가 자동 등록합니다 (<code>vite.config.ts</code>).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nx">Components</span><span class="p">({</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nx">dirs</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s1">'src/components/auto/app'</span><span class="p">,</span><span class="w"> </span><span class="s1">'src/components/manual'</span><span class="w"> </span><span class="p">],</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nx">extensions</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s1">'vue'</span><span class="w"> </span><span class="p">],</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nx">dts</span><span class="o">:</span><span class="w"> </span><span class="s1">'src/components.d.ts'</span><span class="p">,</span><span class="w">     </span><span class="c1">// 등록명 타입 자동 생성(권위 있는 목록)</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nx">directoryAsNamespace</span><span class="o">:</span><span class="w"> </span><span class="kt">true</span><span class="p">,</span><span class="w">     </span><span class="c1">// 하위 폴더명을 컴포넌트명 접두로</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="nx">collapseSamePrefixes</span><span class="o">:</span><span class="w"> </span><span class="kt">true</span><span class="w">      </span><span class="c1">// ECard + Grid → ECardGrid (중복 접두 제거)</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">})</span>
+</code></pre></div>
+<ul>
+<li><code>src/components/auto/app/ECard/Grid/index.vue</code> → 등록명 <code>ECardGrid</code> → 태그 <code>&lt;e-card-grid&gt;</code></li>
+<li><code>src/components/auto/app/EBtn/index.vue</code> → <code>EBtn</code> → <code>&lt;e-btn&gt;</code></li>
+<li><code>src/components/manual/app/EHeader/index.vue</code> → <code>EHeader</code> → <code>&lt;e-header&gt;</code></li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">전체 목록은 자동 생성</p>
+<p>등록된 모든 컴포넌트와 정확한 태그명은 <a href="../reference/components/">자동 추출 레퍼런스 › 공통 컴포넌트</a>에 있습니다(빌드 시 <code>src/components.d.ts</code> 기준으로 갱신).</p>
+</div>
+<h2 id="_2">두 디렉터리<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>디렉터리</th>
+<th>성격</th>
+<th>예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>src/components/auto/app</code></td>
+<td>화면에서 조립하는 <strong>공통 <code>e-*</code> UI</strong></td>
+<td><code>EContentLayout</code>, <code>ECardGrid</code>, <code>EDateBox</code>, <code>ECodeBox</code>, <code>EBtn</code>, <code>EAttachFileGrid</code></td>
+</tr>
+<tr>
+<td><code>src/components/manual</code></td>
+<td>앱 셸·그리드 렌더러·도메인 컴포넌트</td>
+<td><code>AppEHeader</code>, <code>AppESideMenu</code>, <code>AgGridVue*</code> 렌더러/에디터, <code>DashboardKbel*</code>, <code>Login</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_3">자주 쓰는 공통 컴포넌트<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>컴포넌트</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;e-content-layout&gt;</code></td>
+<td>화면 기본 래퍼. <code>btn-search</code>/<code>btn-reset</code>/<code>btn-send</code> 등 액션 이벤트 노출</td>
+</tr>
+<tr>
+<td><code>&lt;e-card-grid&gt;</code> / <code>&lt;e-card-form&gt;</code> / <code>&lt;e-card-tab&gt;</code></td>
+<td>카드형 그리드 / 폼 / 탭 컨테이너</td>
+</tr>
+<tr>
+<td><code>&lt;e-code-box&gt;</code></td>
+<td>공통코드 드롭다운(=codeMap 연계)</td>
+</tr>
+<tr>
+<td><code>&lt;e-date-box&gt;</code></td>
+<td>날짜 선택</td>
+</tr>
+<tr>
+<td><code>&lt;e-attach-file-grid&gt;</code></td>
+<td><strong>첨부 표준 컴포넌트.</strong> 그리드 자체가 드래그&amp;드롭 존이고 조회·업로드·삭제·다운로드·뷰어를 캡슐화. 아래 참고</td>
+</tr>
+<tr>
+<td><code>&lt;e-btn&gt;</code></td>
+<td>표준 버튼(색상군은 <a href="../conventions/">코드 컨벤션</a> 참고)</td>
+</tr>
+<tr>
+<td><code>&lt;e-grid-btn&gt;</code> / <code>&lt;e-list-btn&gt;</code></td>
+<td>그리드/목록 액션 버튼군</td>
+</tr>
+<tr>
+<td><code>&lt;e-search-area&gt;</code></td>
+<td>검색 영역 표시(요소 없이 슬롯만 그림). 안쪽 텍스트박스 입력값의 양끝 공백을 제거. 아래 참고</td>
+</tr>
+<tr>
+<td><code>&lt;e-icon-tooltip&gt;</code></td>
+<td>도움말 아이콘(? / !)과 툴팁. 화면의 설명 아이콘은 모두 이것으로 그린다. 아래 참고</td>
+</tr>
+</tbody>
+</table>
+<h3 id="e-search-area">검색 영역 입력값 양끝 공백 제거 (<code>&lt;e-search-area&gt;</code>)<a class="headerlink" href="#e-search-area" title="Permanent link">&para;</a></h3>
+<p>검색 영역의 <code>&lt;dx-text-box&gt;</code>, <code>&lt;e-code-box&gt;</code> 는 입력값의 <strong>양끝 공백을 제거</strong>해 v-model 에 싣는다. 가운데 공백은 그대로, 문자열이 아닌 값(숫자, null)도 그대로다.</p>
+<ul>
+<li>검색 영역 표시: <code>EContentLayout</code>, <code>EDialogLayout</code> 이 <code>#search</code> 슬롯을 <code>&lt;e-search-area&gt;</code> 로 감싸 <code>provide(SEARCH_AREA_KEY, true)</code> 한다. 슬롯 내용 컴포넌트의 부모 인스턴스는 슬롯을 그리는 쪽이라 <code>#search</code> 안에만 전달된다. 화면에서 따로 할 일은 없다.</li>
+<li>받는 쪽: <code>DxTextBoxProxy</code> 는 <code>parseValue</code>(값 경로, <code>upper-case</code> 와 같은 자리)에서, <code>ECodeBox</code> 는 값 변경과 Enter/F2 코드 조회어, 팝업 조회어에서 자른다. Enter 로 바로 조회해도 <code>on-enter-key</code> 핸들러가 보는 v-model 은 이미 잘린 값이다.</li>
+<li>검색 영역 밖(<code>#content</code> 의 입력 폼, 그리드 셀 에디터, <code>$dialog</code> 로 띄운 팝업의 입력 폼)은 기본값 <code>false</code> 라 <strong>동작 변경이 없다</strong>.</li>
+<li><code>#search</code> 슬롯을 쓰지 않는 검색창은 직접 감싼다(예: <code>MdmNotice</code>).</li>
+</ul>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">&lt;</span><span class="nt">e-search-area</span><span class="p">&gt;</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="p">&lt;</span><span class="nt">dx-text-box</span> <span class="na">v-model</span><span class="o">=</span><span class="s">"</span><span class="nx">search</span><span class="p">.</span><span class="nx">SEARCH_KEYWORD</span><span class="s">"</span> <span class="p">:</span><span class="na">on-enter-key</span><span class="o">=</span><span class="s">"</span><span class="nx">fnSearch</span><span class="s">"</span><span class="p">/&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="p">&lt;/</span><span class="nt">e-search-area</span><span class="p">&gt;</span>
+</code></pre></div>
+<ul>
+<li>주의: <code>:on-value-changed</code> 콜백의 <code>e.value</code> 는 위젯 원본값이라 잘리지 않는다. 조회 파라미터는 v-model 값을 쓸 것.</li>
+<li>테스트: <code>src/components/auto/app/ESearchArea/__tests__/searchAreaTrim.spec.ts</code></li>
+</ul>
+<h3 id="e-icon-tooltip">도움말 아이콘과 툴팁 (<code>&lt;e-icon-tooltip&gt;</code>)<a class="headerlink" href="#e-icon-tooltip" title="Permanent link">&para;</a></h3>
+<p>화면의 ? / ! 설명 아이콘은 모두 <code>&lt;e-icon-tooltip&gt;</code> 으로 그린다. 모양과 툴팁을 이 컴포넌트 한 곳에서 정하므로 화면에서 아이콘 이름, 색, 크기를 주지 않는다(2026-12 통일).</p>
+<table>
+<thead>
+<tr>
+<th><code>type</code></th>
+<th>모양</th>
+<th>쓰는 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>help</code>(기본)</td>
+<td>? 아이콘(<code>mdi-help-circle-outline</code>, <code>normal</code> 색 16px)</td>
+<td>칸이나 기능 설명</td>
+</tr>
+<tr>
+<td><code>notice</code></td>
+<td>! 배지(파란 채운 원 14px, <code>global.scss</code> 의 <code>.e-icon-tooltip__notice</code>)</td>
+<td>주의할 점, 지표 설명</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>툴팁은 흰 바탕, 회색 글씨, 12px 에 앱 글꼴이다. 최대 폭 560px 을 넘으면 줄을 바꾼다.<ul>
+<li>툴팁은 <code>body</code> 아래 오버레이에 그려져 <code>.v-application</code> 밖이다. 그래서 앱 글꼴을 컴포넌트 스타일에서 다시 준다.</li>
+</ul>
+</li>
+<li><code>message</code> 는 <code>\n</code> 마다 한 줄이다. 줄마다 꾸밈(굵게, 색, 표)이 필요하면 기본 슬롯에 넣는다. 슬롯 내용은 화면의 scoped 스타일이 그대로 닿는다.</li>
+<li>위치는 기본이 아래, <code>top</code> 을 주면 위다.</li>
+<li>화면이 준 <code>class</code>, <code>style</code>, <code>aria-label</code> 은 아이콘에 붙는다(<code>ml-1</code> 등). 루트가 <code>v-tooltip</code> 이라 그냥 두면 어디에도 붙지 않고 버려지던 것을 고쳤다.</li>
+<li><code>&lt;e-label help="..."&gt;</code> 도 같은 ? 아이콘을 쓴다.</li>
+<li>그리드 머리글은 <code>headerComponentParams: AgNoticeHeader</code> 로 이름 뒤에 같은 ! 배지를 붙이고, 설명은 <code>headerTooltip</code> 에 쓴다(<code>\n</code> 은 줄바꿈).</li>
+<li>그리드 툴팁(셀 값 <code>tooltipValueGetter</code>, 머리글 <code>headerTooltip</code>)도 같은 흰 툴팁이다. 공통 그리드 옵션(<code>gridOptions.ts</code>)이 브라우저 툴팁을 끄고(<code>enableBrowserTooltips: false</code>, 브라우저 툴팁은 모양을 바꿀 수 없다) AG Grid 툴팁을 0.5초 뒤에 띄운다. 모양은 <code>global.scss</code> 의 <code>.ag-theme-balham .ag-tooltip</code>.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">&lt;</span><span class="nt">e-icon-tooltip</span> <span class="na">class</span><span class="o">=</span><span class="s">"ml-1"</span> <span class="p">:</span><span class="na">message</span><span class="o">=</span><span class="s">"</span><span class="s1">'첫 줄\n둘째 줄'</span><span class="s">"</span><span class="p">/&gt;</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="p">&lt;</span><span class="nt">e-icon-tooltip</span> <span class="na">type</span><span class="o">=</span><span class="s">"notice"</span> <span class="na">top</span> <span class="na">message</span><span class="o">=</span><span class="s">"복사하면 기존 버튼은 갱신되지 않습니다."</span><span class="p">/&gt;</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="p">&lt;</span><span class="nt">e-icon-tooltip</span><span class="p">&gt;</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">v-for</span><span class="o">=</span><span class="s">"</span><span class="nx">mode</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="nx">MODE_ITEMS</span><span class="s">"</span> <span class="p">:</span><span class="na">key</span><span class="o">=</span><span class="s">"</span><span class="nx">mode</span><span class="p">.</span><span class="nx">CODE</span><span class="s">"</span> <span class="p">:</span><span class="na">class</span><span class="o">=</span><span class="s">"</span><span class="p">{</span><span class="w"> </span><span class="s1">'red-line'</span><span class="o">:</span><span class="w"> </span><span class="nx">mode</span><span class="p">.</span><span class="nx">CODE</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'BLOCK'</span><span class="w"> </span><span class="p">}</span><span class="s">"</span><span class="p">&gt;</span><span class="cp">{{</span><span class="w"> </span><span class="nx">mode</span><span class="p">.</span><span class="nx">CODE</span><span class="w"> </span><span class="cp">}}</span><span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="p">&lt;/</span><span class="nt">e-icon-tooltip</span><span class="p">&gt;</span>
+</code></pre></div>
+<ul>
+<li>테스트: <code>src/components/auto/app/EIconTooltip/__tests__/iconTooltip.spec.ts</code></li>
+</ul>
+<h3 id="_4">화면 안에 다른 화면을 탭으로 넣기 (통합 로그 조회)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p><code>CmsLogInquiry</code> 는 로그 전용 화면 7개를 그대로 가져다 탭으로 보여 준다(전용 메뉴는 그대로). 같은 방식을 쓸 때 지킬 것:</p>
+<ul>
+<li>탭 전환은 <code>&lt;keep-alive&gt;</code> + <code>&lt;component :is&gt;</code> 로 한다. <code>&lt;e-card-tab&gt;</code> 은 탭 내용을 한꺼번에(eager) 띄우고 숨은 탭도 활성 상태라, 화면마다 들어 있는 <code>EContentLayout</code> 의 Alt 단축키가 모든 탭에서 같이 발화한다. keep-alive 는 숨는 탭을 <code>deactivated</code> 로 돌려 단축키를 뗀다. 작업 탭(<code>TabWorkspace</code>)의 keep-alive 와 이중이 돼도 숨은 안쪽 탭은 다시 붙지 않는다(<code>hotkeyActiveTab.spec.ts</code>).</li>
+<li>화면은 탭을 처음 고를 때 동적 <code>import()</code> 로 불러 전용 메뉴와 같은 청크를 쓴다. 다 불러온 뒤에 전환하고, 그동안은 보던 탭을 그대로 둔다(아래 <code>tabBar</code> 때문에 빈 화면이 끼면 제목과 탭 줄이 사라졌다 나타난다). 불러오기에 실패하면 탭 줄을 보이는 탭으로 되돌리고 다음에 누를 때 다시 불러온다. 첫 탭부터 실패하면 보이는 탭이 없어 탭 줄도 없으므로 그때만 바깥에 탭 줄을 띄운다.</li>
+<li>★공통코드: 라우터 가드(<code>router/guards.ts</code>)는 <strong>라우트 화면</strong>의 <code>codeData</code> 만 미리 받아 <code>codeMap</code> 으로 넘긴다. 탭 안 화면은 라우트가 아니라서 그대로 넣으면 <code>codeMap</code> 이 없어 <code>this.codeMap.X</code> 에서 죽는다. 탭을 띄울 때 그 화면의 <code>codeData()</code> 로 <code>CodeService.request</code> → <code>newBuilder</code> 해서 <code>codeMap</code> prop 으로 넘긴다(<code>$dialog</code> 팝업의 <code>plugins/dialog.ts</code> 와 같은 처리).</li>
+<li>안쪽 화면의 상단 제목줄과 버튼은 <strong>바깥 메뉴</strong> 것이다(<code>EContentLayout</code> 이 활성 메뉴 <code>activeTabMap</code> 을 읽는다). 탭마다 다르게 해야 하면 그 탭을 감싸 <code>provide('eContentLayoutTabOptions', {...})</code> 를 준다.<ul>
+<li><code>showCompany</code>: 주소가 <code>/cms</code>, <code>/mdm</code> 이어도 선사 선택을 보인다. 선사별로 조회하는 화면(EIR Response Log)을 <code>/cms</code> 메뉴 안에 넣을 때.</li>
+<li><code>mainButtonIds</code>: 메뉴에 등록된 상단 버튼 중 이 <code>BTN_ID</code> 만 보인다. 탭 화면이 받지 않는 버튼을 숨길 때(Azure 로그는 초기화가 없어 <code>[ 'btn-search' ]</code>).</li>
+<li><code>tabBar</code>: 탭 줄 컴포넌트. 레이아웃이 제목줄 바로 아래(검색 조건 위)에 그린다. 바깥 화면 위에 탭 줄을 두면 작업 탭 바로 밑에 탭 줄이 또 붙어 읽기 어렵다(Repair Code 처럼 제목 아래에 둔다).</li>
+<li>테스트: <code>src/components/auto/app/EContentLayout/__tests__/tabOptions.spec.ts</code>, 탭 전환은 <code>src/pages/cms/log/CmsLogInquiry/__tests__/tabSwitch.spec.ts</code></li>
+</ul>
+</li>
+</ul>
+<h3 id="e-attach-file-grid"><code>&lt;e-attach-file-grid&gt;</code> — 첨부 표준<a class="headerlink" href="#e-attach-file-grid" title="Permanent link">&para;</a></h3>
+<p>첨부 UI 는 이 컴포넌트로 일원화한다. 변형은 전부 props/이벤트로 처리하고, 화면에서 그리드를 다시 짜지 않는다.</p>
+<table>
+<thead>
+<tr>
+<th>props</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mngt-no</code></td>
+<td>파일 그룹 키. 값이 바뀌면 자동 조회하고, 비면 서버 호출 없이 목록만 비운다</td>
+</tr>
+<tr>
+<td><code>list-param</code></td>
+<td>조회 param 오버라이드. <strong>CRS 는 <code>DOC_TYPE:'RP'</code> + <code>COMP_CD</code> 가 필수</strong> — 백엔드가 이 둘로 레거시 <code>SKR_DOC_MST</code> UNION 쿼리로 분기한다. 다운로드, PDF 뷰어, 선택 다운로드는 행의 <code>(FILE_SN, MNGT_NO, COMP_CD)</code> 를 보낸다. <code>COMP_CD</code> 가 있어야 서버가 레거시 행을 그 선사의 옛 테이블에서 찾는다(2026-11-18 전에는 안 보내 레거시 행이 404 였다)</td>
+</tr>
+<tr>
+<td><code>upload-param</code></td>
+<td>업로드 추가 param(기본 <code>FILE_EXPL/MNGT_NO/CORP_CD/CUST_CD/COMP_CD</code> 에 병합)</td>
+</tr>
+<tr>
+<td><code>allowed-ext</code> / <code>upload-viewable-only</code></td>
+<td>업로드 확장자 제한. 후자는 뷰어 허용목록(공통코드 <code>FILE_EXT</code>)과 같게 묶는다</td>
+</tr>
+<tr>
+<td>(크기 제한)</td>
+<td>prop 없음. <strong>50MB 고정</strong>(운영 nginx <code>client_max_body_size</code>) — 아래 참고</td>
+</tr>
+<tr>
+<td><code>staging</code></td>
+<td>선택/드롭한 파일을 서버로 보내지 않고 <code>@files-added</code> 로 넘긴다. 모아뒀다 일괄 전송하는 화면용</td>
+</tr>
+<tr>
+<td><code>multi-select</code></td>
+<td>체크박스 다중선택(헤더로 전체 선택)과 <strong>선택 다운로드</strong> 버튼. 기본은 단일선택. 아래 참고</td>
+</tr>
+<tr>
+<td><code>readonly</code></td>
+<td><strong>조회 전용.</strong> 업로드·삭제 버튼과 드래그&amp;드롭이 모두 꺼지고 다운로드·뷰어만 남는다</td>
+</tr>
+<tr>
+<td><code>can-upload</code> / <code>can-delete</code> / <code>viewer</code> / <code>auto-load</code> / <code>columns</code> / <code>title</code></td>
+<td>노출·동작 제어</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>이벤트</th>
+<th>시점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@uploaded</code></td>
+<td>업로드 성공 후(목록 갱신은 컴포넌트가 이미 끝냄). 화면 후속 처리용</td>
+</tr>
+<tr>
+<td><code>@deleted</code></td>
+<td>삭제 성공 후. 인자로 삭제된 행을 넘긴다</td>
+</tr>
+<tr>
+<td><code>@loaded</code></td>
+<td>목록 조회 후</td>
+</tr>
+<tr>
+<td><code>@files-added</code></td>
+<td><code>staging</code> 모드에서 파일이 선택/드롭됐을 때. 확장자 필터를 통과한 파일만 넘어온다</td>
+</tr>
+</tbody>
+</table>
+<h4 id="multi-select">선택 다운로드와 다건 삭제 (<code>multi-select</code>)<a class="headerlink" href="#multi-select" title="Permanent link">&para;</a></h4>
+<p><code>multi-select</code> 를 켜면 체크박스 컬럼과 <strong>선택 다운로드</strong> 버튼(<code>mdi-download</code>)이 붙는다(Infra #123).</p>
+<ul>
+<li>
+<p><strong>고르기</strong>: 체크박스뿐 아니라 <strong>행을 눌러도</strong> 그 행 체크가 켜졌다 꺼진다(<code>rowMultiSelectWithClick</code>). 다른 행 체크는 그대로 남는다. ag-grid 기본은 누른 행만 남기고 나머지를 풀어서, 여러 장을 고르기에 불편했다.</p>
+<ul>
+<li>행 안의 Download, Viewer 버튼은 체크를 바꾸지 않는다(버튼 클릭에서 <code>stopPropagation</code>).</li>
+<li>삭제한 뒤 같은 자리의 행을 저절로 고르는 편의는 단일선택에서만 한다. 행 클릭이 체크를 더하는 방식이라, 저절로 체크된 행이 다음 삭제에 섞일 수 있어서다.</li>
+</ul>
+</li>
+<li>
+<p><strong>선택 다운로드</strong>: 2건 이상이면 서버가 zip 하나로 묶어 준다(<code>/api/file/downloadFiles</code>). 1건이면 행의 Download 와 같은 단건 다운로드다.</p>
+<ul>
+<li>zip 이름은 <strong>그리드에서 가장 위에 있는 선택 파일</strong>의 이름에서 확장자만 <code>.zip</code> 으로 바꾼 것이다("외 N건"은 붙이지 않는다). 누른 순서가 아니라 보이는 순서라 같은 파일을 고르면 이름도 같다.</li>
+<li>한 번에 <strong>100개, 200MB</strong> 까지다. 넘으면 서버가 받기 전에 문구로 거절한다(근거는 Infra #123: 지금 가장 큰 문서 76개, 176MB 와 Azure 입구 240초).</li>
+<li>NAS 에 실물이 없는 첨부는 빼고, zip 맨 끝 <code>MISSING_FILES.txt</code> 에 이름을 적는다. 받다가 끊기면 zip 전체를 실패로 본다(다시 받으면 될 수 있어서).</li>
+<li>받은 뒤 선택을 푼다. 고른 채로 휴지통을 누르는 실수를 줄이려는 것이다. 실패하면 선택을 남긴다.</li>
+<li><code>readonly</code> 에서도 보인다. <code>staging</code> 에서는 아직 서버에 없는 파일이라 뜨지 않는다. 파일이 없는 행(<code>FILE_PATH</code> 없음)은 뺀다.</li>
+</ul>
+</li>
+<li><strong>다건 삭제</strong>: 휴지통은 이 prop 이 아니라 <code>can-delete</code> / <code>readonly</code> 가 정한다. 누르면 "삭제하시겠습니까?"(<code>MSG000002</code>)를 물은 뒤 <strong>선택한 전부</strong>를 <code>/api/file/deleteFiles</code> 한 번에 보낸다.
+  DB 는 <code>WHERE FILE_SN IN (...)</code> 한 방이라 트랜잭션 하나로 원자적이고, FTP 는 롤백이 불가능하므로
+  삭제하지 못한 항목을 응답으로 돌려준다(컴포넌트가 경고로 알린다).</li>
+</ul>
+<p>기본값이 <code>false</code> 인 이유는 켜는 순간 그 화면의 행 선택 방식이 바뀌기 때문이다. 첨부가 여러 건 붙는
+화면(<code>CmsFileUploadPopup</code>, <code>CrsEstimate</code>, <code>CrsEstApproval</code>)만 켜져 있다.</p>
+<h4 id="50mb-200">업로드 사전검증 — 크기(50MB)와 개수(200장)<a class="headerlink" href="#50mb-200" title="Permanent link">&para;</a></h4>
+<p>상한이 둘이고 <strong>출처가 다르다.</strong></p>
+<table>
+<thead>
+<tr>
+<th>상한</th>
+<th>정본</th>
+<th>넘기면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>크기 50MB</strong></td>
+<td>운영 nginx <code>client_max_body_size 50m</code>(<code>frontend/nginx.conf</code>)</td>
+<td>nginx 가 <strong>413 을 HTML 로</strong> 끊는다</td>
+</tr>
+<tr>
+<td><strong>개수 200장</strong></td>
+<td>Tomcat <code>server.tomcat.max-part-count</code>(백엔드 210)</td>
+<td>Spring 이 <strong>"용량 초과" 로 둔갑시킨다</strong> ↓</td>
+</tr>
+</tbody>
+</table>
+<p>백엔드 <code>spring.servlet.multipart</code> 는 1000MB 지만 nginx 가 앞이라 실효값이 아니다.</p>
+<p>★<strong>개수 초과가 "Maximum upload size exceeded" 로 뜬다.</strong> Tomcat 의 <code>FileCountLimitExceededException</code> 을 Spring 이 메시지의 <code>count</code>·<code>limit</code>·<code>exceed</code> 를 보고 <code>MaxUploadSizeExceededException</code> 으로 바꾸기 때문이다. 2026-10-16 에 <code>FdsInvoice</code> 가 <strong>7MB</strong> 로 7건 막혔는데 용량 문제가 아니었다(같은 기간 단일 파일 49.7MB 는 정상). 사용자가 압축하거나 화질을 낮춰도 안 풀리므로 <strong>프론트에서 먼저 막아 사유를 제대로 알린다.</strong></p>
+<p>프론트 상한(200)은 서버(210)보다 <strong>항상 낮아야 한다</strong> — 본문은 <code>파일 N개 + param 1개</code> 이고, 서버가 먼저 걸리면 사유를 알 수 없는 에러가 된다.</p>
+<p>컴포넌트가 보내기 전에 거르는 것:</p>
+<table>
+<thead>
+<tr>
+<th>검증</th>
+<th>동작</th>
+<th>메시지</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>파일 1건 &gt; 50MB</td>
+<td>그 파일만 제외하고 나머지는 업로드</td>
+<td><code>MSG000432</code> (파일명 + 용량 나열)</td>
+</tr>
+<tr>
+<td>한 요청 합계 &gt; 50MB</td>
+<td>통째로 차단</td>
+<td><code>MSG000433</code> (합계 용량)</td>
+</tr>
+<tr>
+<td>한 요청 <strong>개수 &gt; 200</strong></td>
+<td>통째로 차단</td>
+<td><code>MSG000447</code> (상한 + 선택 장수)</td>
+</tr>
+</tbody>
+</table>
+<p>합계까지 보는 이유는 <code>FileService</code> 가 <strong>선택한 파일 전부를 하나의 multipart 요청</strong>으로 묶기 때문이다(<code>appendFile('files', file)</code> × N → <code>multipart()</code> 1회). 개별이 다 통과해도 합계가 넘으면 그대로 413 이다.</p>
+<p><code>staging</code> 모드에서는 <strong>파일 1건 검증만</strong> 돈다. 스테이징 화면(<code>CrsFileUploadPopup</code>)은 모아둔 파일을 1건씩 별도 요청으로 보내므로 합계가 상한에 걸리지 않는다.</p>
+<p><strong>컴포넌트를 안 거치는 업로드도 막힌다.</strong> 상한·문구는 <code>~/util/service/uploadSize</code> 한 곳에 있고(개수 검사는 <strong>크기보다 먼저</strong> 본다 — 장수가 많으면 합계도 같이 넘기 쉬운데 사용자가 손쓸 수 있는 건 개수 쪽이다), 최종 검증은 <strong><code>http.multipart</code></strong> 가 한다. 파일이 실리는 요청은 예외 없이 그 함수를 지나므로 — <code>FileService</code> 경유(첨부·매뉴얼)든 화면이 <code>$axios.multipart</code> 를 직접 부르는 경로(엑셀 업로드·환율·메일)든 — 한 곳으로 전부 덮인다. 호출부가 전부 <code>.catch(error =&gt; this.$message.error(error.message))</code> 라 문구가 그대로 뜬다.</p>
+<p>둘의 차이는 <strong>초과분 처리</strong>뿐이다. 컴포넌트는 파일을 고르는 시점이라 <strong>초과분만 빼고 나머지는 올리고</strong>, <code>http.multipart</code> 는 <code>FormData</code> 가 이미 만들어진 뒤라 <strong>통째로 막는다</strong>. 합계는 JSON 파트(<code>appendJson</code> 의 Blob)까지 더한다 — nginx 는 파트를 가리지 않고 본문 전체를 보기 때문이다.</p>
+<h4 id="_5">업로드 뒤 — 일부만 실패했을 때<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
+<p>백엔드는 <strong>성공한 파일만</strong> 돌려준다(BE #225). 종전엔 한 장이라도 전송에 실패하면 전부 롤백됐는데, 그러면 이미 NAS 에 올라간 파일이 <strong>고아</strong>로 남았다. 지금은 파일마다 전송 후 짧은 트랜잭션으로 커밋하므로 성공분이 그대로 남는다.</p>
+<p>⇒ 화면은 <strong>보낸 목록과 응답을 대조해</strong> 빠진 파일만 알려야 한다. 안 그러면 그리드에 행이 덜 붙은 채 성공처럼 보인다.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">missing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">notUploadedNames</span><span class="p">(</span><span class="w"> </span><span class="nx">files</span><span class="p">,</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">result</span><span class="p">.</span><span class="nx">data</span><span class="w"> </span><span class="p">)</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">missing</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">$message</span><span class="p">.</span><span class="nx">warning</span><span class="p">(</span><span class="w"> </span><span class="nx">notUploadedMessage</span><span class="p">(</span><span class="w"> </span><span class="nx">missing</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">)</span><span class="w">   </span><span class="c1">// MSG000448</span>
+</code></pre></div>
+<p>★<code>notUploadedNames</code> 는 <strong>개수로 상계</strong>한다(Set 이 아니라). 같은 이름의 파일을 여러 장 고를 수 있다.</p>
+<p>전부 실패하면 서버가 예외를 던지므로 <code>.catch</code> 로 간다 — <strong>한 장만 보내는 화면은 종전과 동작이 같다.</strong></p>
+<p>적용: <code>e-attach-file-grid</code>(다건을 한 요청에 싣는 곳. 함께 쓰던 <code>CmsDocumentPopup</code> 은 2026-10-20 삭제).</p>
+<h4 id="_6">루프로 올리는 화면은 동시 수를 묶는다<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h4>
+<p><code>CrsFileUploadPopup</code>(수리사진 자동매칭)은 <strong>파일 한 장당 별도 요청</strong>이다. 종전엔 <code>forEach</code> 안에서 <code>await</code> 없이 쏴 파일 수만큼 요청이 한꺼번에 나갔다 — 업로드 1건은 FTP 연결 <strong>2개</strong>(제어 + passive 데이터)를 새로 열므로 50장이면 순간 100개다.</p>
+<p>2026-10-19 운영 실측: 30초에 81건이 몰려 전송이 0.6초 → 1.3 → 3.8초로 밀리다 한 장이 <strong>16.6초</strong>에 실패했다(설정 타임아웃 어느 것과도 안 맞는다 — NAS 가 끊은 것). 버스트가 끝나자 <strong>381ms</strong> 로 복귀했다.</p>
+<p>워커 4개가 큐를 나눠 쓴다(<code>UPLOAD_CONCURRENCY</code>). 장당 0.4초대를 유지하므로 <strong>전체 소요는 오히려 짧아진다.</strong></p>
+<div class="admonition warning">
+<p class="admonition-title">포탈 미러(<code>SP_SET_FILE4PORTAL</code>)는 파일 단위가 아니다</p>
+<p><code>skr_doc_mst</code> 에서 그 <code>mngt_no</code> 행을 DELETE 하고(<strong>여기서 커밋</strong>) <code>tb_cms_atfile</code> 의 'RP' 첨부를 <strong>전량 다시 INSERT</strong> 한다. <code>p_file_nm</code> 은 로그에만 쓰인다.</p>
+<p>파일마다 부르면 ①같은 전량 재적재를 N 번 반복하고 ②DELETE 와 INSERT 사이 커밋 때문에 동시 호출이 겹치면 한쪽이 비운 사이 다른 쪽이 INSERT 해 <strong>미러가 어긋나며</strong> ③업로드 도중에 부르면 <strong>그 시점까지 올라간 파일만</strong> 실린다. 종전엔 셋 다 하고 있었다.</p>
+<p>⇒ <strong>그 견적의 마지막 장이 끝난 직후, 견적당 한 번</strong>만 부른다. 견적별 잔여 장수를 <code>Map</code> 으로 세고 0 이 되는 순간 호출한다.</p>
+<p>⚠️<strong>성공·실패를 가리지 않고 감소</strong>시켜야 한다. 실패분을 빼먹으면 한 장이라도 실패한 견적은 0 에 닿지 못해 영영 미러되지 않는다. 한 장도 못 올린 견적은 새로 실을 것이 없어 건너뛴다. 견적이 다르면 <code>mngt_no</code> 가 달라 DELETE/INSERT 가 겹치지 않으므로 동시에 돌아도 안전하다.</p>
+<p>ℹ️2026-10-19 에는 <strong>전부 올라간 뒤 한꺼번에</strong> 불렀다. 그러면 큰 배치 도중 흐름이 끊길 때 <strong>어느 견적도</strong> 미러되지 않는다(파일은 DB 에 있다). 2026-10-23 에 견적별 즉시 호출로 바꿔 노출 구간을 '그때 올라가던 견적'으로 좁혔다.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">업로드 도중 '창을 닫는다' — 팝업이 아니라 <strong>브라우저 탭</strong>이다</p>
+<p>팝업(다이얼로그)을 닫아도 업로드와 미러는 <strong>끝까지 돈다</strong>. Vue 컴포넌트를 unmount 해도 진행 중인 <code>async</code> 메서드는 멈추지 않고, <code>http</code> 에 <code>AbortController</code> 가 없어 요청도 취소되지 않는다(2026-10-23 확인).</p>
+<p>흐름을 끊는 것은 <strong>탭 닫기·새로고침·브라우저 종료</strong> 뿐이다. 그래서 업로드가 도는 동안만 <code>beforeunload</code> 를 걸어 브라우저 경고를 띄운다.</p>
+<p>⚠️<strong>경고 문구는 지정할 수 없다.</strong> 2016년 이후 모든 브라우저가 <code>returnValue</code> 를 무시하고 자체 문구만 보여준다 — 그래서 이 경고에는 MSG 코드를 쓰지 않는다.</p>
+</div>
+<blockquote>
+<p>★<strong>로컬은 nginx 를 거치지 않는다</strong>(4040 vite 프록시 → 백엔드 직결). 이 사전검증이 없으면 로컬에서만 되는 업로드가 생기고, 운영에서는 nginx 가 413 을 <strong>HTML</strong> 로 돌려줘 화면에 정상 문구조차 못 띄운다.</p>
+</blockquote>
+<p>크기 표기는 <strong>올림</strong>이다. 반올림하면 상한을 1바이트 넘긴 파일이 <code>50.0 MB</code> 로 찍혀 "50MB인데 왜 안 되냐"가 된다 — 거절 사유로 보여주는 숫자는 상한 이하로 보이면 안 된다.</p>
+<p>사전(<code>TB_CMS_DATA_DIC</code>)에 코드가 없으면 <code>$lang</code> 이 코드 문자열을 그대로 돌려주므로, 등록 전 배포에서 <code>MSG000432</code> 가 화면에 노출되지 않도록 <strong>영문 기본 문구로 폴백</strong>한다(<code>langOr</code>).</p>
+<h4 id="readonly">조회 전용 (<code>readonly</code>)<a class="headerlink" href="#readonly" title="Permanent link">&para;</a></h4>
+<p>첨부를 <strong>보기만</strong> 하는 화면(예: <code>CrsEstApproval</code> — 첨부 추가/삭제는 <code>CrsEstimate</code> 에서만 한다)은 <code>readonly</code> 로 쓴다.
+업로드 버튼·삭제 버튼·<code>&lt;input type=file&gt;</code> 이 사라지고 <code>onDrop</code> 도 막히며, 다운로드·뷰어 컬럼만 남는다.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">&lt;</span><span class="nt">e-attach-file-grid</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="na">readonly</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    <span class="na">:mngt-no</span><span class="o">=</span><span class="s">"main.ESTIMATE_NO || ''"</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="na">:list-param</span><span class="o">=</span><span class="s">"fileListParam"</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="p">/&gt;</span>
+</code></pre></div>
+<p>업로드가 막힌 상태(<code>readonly</code> 또는 <code>can-upload="false"</code>)에서는 <strong>드롭존 워터마크(구름 아이콘)도 감춘다.</strong>
+드롭을 권하는 그림인데 실제로는 아무 일도 일어나지 않아 사용자를 헷갈리게 하기 때문이다.
+<code>CrsEstimate</code> 처럼 조건부로 막는 화면에서는 올릴 수 있게 된 순간 구름이 나타나 상태 표시 역할도 한다.</p>
+<p>그리드 바로 아래에는 끌어다 놓아도 된다는 <strong>안내 문구</strong>(다국어 <code>MSG000455</code>)가 붙는다(FE #362). 워터마크와 같은 기준으로
+업로드가 가능할 때만 보인다. 두 가지를 기억할 것.</p>
+<ul>
+<li>문구가 <code>TB_CMS_DATA_DIC</code>(<code>DATA_DIV='2'</code>)에 없으면 <code>$lang</code> 이 코드 문자열을 그대로 돌려주므로, 컴포넌트가 그 경우를
+  빈 값으로 바꿔 화면에 <code>MSG000455</code> 가 노출되지 않게 한다. 환경에 문구를 넣지 않으면 줄이 아예 안 보일 뿐이다.</li>
+<li>이 줄은 드롭존 <code>div</code> <strong>바깥</strong>(<code>e-card-grid</code> 의 <code>gridFooter</code> 슬롯)이라 드롭 핸들러를 따로 달아 뒀다. 떼면
+  "여기에 끌어다 놓으세요"라고 써 있는 자리에 떨어뜨렸을 때 브라우저 기본 동작으로 그 파일이 열려 <strong>화면이 통째로 날아간다.</strong>
+  앱 전역 drop 가드는 없다.</li>
+</ul>
+<h4 id="_7">스테이징 모드<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h4>
+<p>첨부 목록이 아니라 <strong>올리기 전 파일 목록</strong>을 다루는 화면(예: <code>CrsFileUploadPopup</code> 의 견적서 일괄 매칭 업로드)은 <code>staging</code> 으로 쓴다. 서버 조회·업로드·삭제를 끄고 <strong>드롭존·워터마크·확장자 검증·총건수만</strong> 재사용한다.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">&lt;</span><span class="nt">e-attach-file-grid</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>    <span class="na">ref</span><span class="o">=</span><span class="s">"attachGrid"</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    <span class="na">staging</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>    <span class="na">:auto-load</span><span class="o">=</span><span class="s">"false"</span>     <span class="err">&lt;!</span><span class="na">--</span> <span class="na">서버</span> <span class="na">조회</span> <span class="na">안</span> <span class="na">함</span> <span class="na">--</span><span class="p">&gt;</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>    :can-delete="false"    <span class="cm">&lt;!-- 삭제 판단은 화면 몫 --&gt;</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>    :columns="fileColumns"
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>    upload-viewable-only
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>    @files-added="fnAttachFiles"
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>&gt;
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>    <span class="p">&lt;</span><span class="nt">template</span> <span class="err">#</span><span class="na">actions</span><span class="p">&gt;</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>        <span class="p">&lt;</span><span class="nt">e-grid-btn</span> <span class="na">button-type</span><span class="o">=</span><span class="s">"delete"</span> <span class="err">@</span><span class="na">click</span><span class="err">.</span><span class="na">stop</span><span class="o">=</span><span class="s">"fnDeleteRow"</span><span class="p">/&gt;</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>    <span class="p">&lt;/</span><span class="nt">template</span><span class="p">&gt;</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="p">&lt;/</span><span class="nt">e-attach-file-grid</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>행 조작은 <code>this.$refs.attachGrid.getAdapter()</code> 로 직접 한다. 총건수(<code>:total</code>)와 워터마크는 어댑터의 <code>getRowCount()</code> 를 읽는 반응형이라 화면이 행을 직접 넣어도 맞는다.</p>
+<p><strong>뷰어 판정의 정본은 공통코드 <code>TB_CMS_CD_DTL / MSTR_CD='FILE_EXT'</code>(화이트리스트)</strong> 다. 컴포넌트가 <code>/api/code/selectCommonCode</code> 로 모듈 단위 1회만 조회해 공유한다. 허용목록 밖이면 <code>MSG000400</code> 경고, <code>PDF</code> 는 <code>openPdfViewer</code>, 나머지(이미지·ZIP)는 캐러셀 새 창(<code>CmsImageCarouselPopup</code>)으로 연다. 확장자를 늘리려면 <strong>코드가 아니라 공통코드</strong>를 고친다.</p>
+<h3 id="fileserviceselect">화면이 직접 파일을 고를 때 — <code>FileService.select()</code><a class="headerlink" href="#fileserviceselect" title="Permanent link">&para;</a></h3>
+<p>첨부가 아니라 <strong>엑셀 업로드·템플릿 교체처럼 한 건짜리 업로드</strong>는 공통 컴포넌트를 쓰지 않는다. 이때 <strong>화면 템플릿에 <code>&lt;input type="file"&gt;</code> 을 두지 않는다.</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">FileService</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'~/util'</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="k">async</span><span class="w"> </span><span class="nx">fnExcelUpload</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">file</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">FileService</span><span class="p">.</span><span class="nx">select</span><span class="p">()</span><span class="w">          </span><span class="c1">// 고르지 않고 닫으면 null</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="o">!</span><span class="nx">file</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="k">return</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">form</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">FormBuilder</span><span class="p">().</span><span class="nx">append</span><span class="p">(</span><span class="w"> </span><span class="s1">'file'</span><span class="p">,</span><span class="w"> </span><span class="nx">file</span><span class="w"> </span><span class="p">).</span><span class="nx">append</span><span class="p">(</span><span class="w"> </span><span class="s1">'type'</span><span class="p">,</span><span class="w"> </span><span class="s1">'ESTIMATE'</span><span class="w"> </span><span class="p">).</span><span class="nx">build</span><span class="p">()</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="nx">$axios</span><span class="p">.</span><span class="nx">multipart</span><span class="p">(</span><span class="w"> </span><span class="s1">'/api/vms/comm/uploadExcel'</span><span class="p">,</span><span class="w"> </span><span class="nx">form</span><span class="w"> </span><span class="p">)...</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="p">}</span>
+</code></pre></div>
+<p><code>select()</code> 는 <strong>DOM 에 붙이지 않은</strong> <code>&lt;input&gt;</code> 을 그 자리에서 만들어 <code>.click()</code> 하고, 선택이 끝나면 버린다. 확장자를 제한하려면 인자로 넘긴다 — <code>FileService.select( 'application/vnd.ms-excel,...' )</code>. 여러 파일을 고를 때는 <code>FileService.select( { multiple: true, accept } )</code> 로 부르고, 고른 파일 전부가 배열로 온다(닫으면 빈 배열). <code>&lt;e-attach-file-grid&gt;</code> 의 폴더 버튼이 이렇게 쓴다.</p>
+<h4 id="input">왜 숨은 input 을 두지 않나<a class="headerlink" href="#input" title="Permanent link">&para;</a></h4>
+<p>종전엔 화면마다 <code>display:none</code> 인 input 을 심어두고 버튼이 <code>$refs.xxx.click()</code> 으로 선택창을 열었다. 그 input 이 DOM 에 남아 <strong>엉뚱한 input 이 잡혔다</strong> — <code>document.querySelector('input[type=file]')</code> 는 DOM 에서 먼저 나온 것을 집는다.</p>
+<p><code>select()</code> 로 바꾸면 집을 요소가 없다. 2026-10 기준 숨은 file input 은 <strong>0개</strong>다. 마지막으로 남아 있던 <code>&lt;e-attach-file-grid&gt;</code> 의 것도 <code>select( { multiple: true } )</code> 로 옮겼다(드래그&amp;드롭은 <code>drop</code> 이벤트의 <code>dataTransfer</code> 를 읽어 input 이 필요 없다).</p>
+<h4 id="_8">권한 구분은 메서드로 한다<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h4>
+<p>업무용과 관리자 전용을 <strong>DOM 요소가 아니라 호출 경로</strong>로 가른다.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>업무용</th>
+<th>관리자 전용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>메서드</td>
+<td><code>fnExcelUpload()</code></td>
+<td><code>fnUploadTemplate()</code></td>
+</tr>
+<tr>
+<td>버튼</td>
+<td>메뉴 버튼</td>
+<td><code>v-if="isAdmin"</code></td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>/api/vms/comm/uploadExcel</code></td>
+<td><code>/api/file/uploadFile</code> + <code>TYPE:'FORM'</code></td>
+</tr>
+</tbody>
+</table>
+<p>클라이언트 구분은 <strong>오발 방지</strong>이지 보안이 아니다. 권한의 관문은 서버의 <code>isAdminRole()</code> 이다.</p>
+<blockquote>
+<p>⚠️<code>select()</code> 는 브라우저 정책상 <strong>사용자 제스처(클릭) 안에서 호출</strong>해야 선택창이 열린다. 버튼 핸들러에서 바로 부르면 되고, <code>await</code> 뒤에서 부르면 막힌다.</p>
+<p>⚠️<code>v-show</code> 로 되돌리지 말 것. CSS 로 가릴 뿐 DOM 에 남는다.</p>
+</blockquote>
+<h2 id="ag-grid">ag-grid 렌더러/에디터<a class="headerlink" href="#ag-grid" title="Permanent link">&para;</a></h2>
+<p><code>src/components/manual/ag-grid/vue/</code> 에 그리드 셀용 렌더러·에디터가 있습니다 (<code>AgCheckBoxRender</code>, <code>AgCodeBoxEditor</code>, <code>AgNumberBoxEditor</code>, <code>AgButtonRender</code> 등). 그리드 컬럼 정의에서 이들을 지정해 셀 UI 를 구성합니다. ag-grid 는 <strong>25.3.0</strong> 으로 고정이며 이 버전의 <code>cellRendererFramework</code> API 가 유효합니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Sinokor Merchant Marine — 내부 기술 문서
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.indexes", "toc.follow", "content.code.copy", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
